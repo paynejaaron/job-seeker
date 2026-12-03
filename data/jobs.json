@@ -1,9 +1,9 @@
 {
- "lastRefresh": "2026-12-03T04:52:44Z",
+ "lastRefresh": "2026-12-03T04:56:50Z",
  "sources": {
-  "Himalayas": 53,
+  "Himalayas": 0,
   "Remotive": 0,
-  "USAJobs.gov": "skipped: no key"
+  "USAJobs.gov": 1
  },
  "jobs": [
   {
@@ -1491,6 +1491,25 @@
    ],
    "excerpt": "",
    "addedAt": "2026-12-03T04:52:44Z"
+  },
+  {
+   "id": "usajobs-gov-department-of-homeland-security-headquarters-deputy-program-manager",
+   "title": "Deputy Program Manager",
+   "company": "Department of Homeland Security Headquarters",
+   "source": "USAJobs.gov",
+   "url": "https://www.usajobs.gov:443/job/892209300",
+   "posted": "2026-11-05T00:00:00Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 125776.0,
+   "payMax": 197200.0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Department of Homeland Security"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:56:50Z"
   },
   {
    "id": "himalayas-darkroom-chief-of-staff-to-the-ceo",
