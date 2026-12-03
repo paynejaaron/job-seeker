@@ -10,12 +10,17 @@ function elev(t,lat,lon){const D=t/864e5+2440587.5-2451545,r=Math.PI/180,g=(357.
 let zone="UTC";try{zone=Intl.DateTimeFormat().resolvedOptions().timeZone||"UTC"}catch(e){}
 let loc=TZ[zone];if(!loc){loc=[35,-new Date().getTimezoneOffset()/4]}
 const isDay=t=>elev(t,loc[0],loc[1])>-0.833;
-function nextFlip(t){const s=isDay(t);for(let k=1;k<=2880;k++){const u=t+k*6e4;if(isDay(u)!==s)return u}return t+864e5}
-window.__sun=()=>{const n=new Date(),s=new Date(n.getFullYear(),n.getMonth(),n.getDate()).getTime();let rise=null,set=null,p=isDay(s);for(let k=1;k<=1440;k++){const u=s+k*6e4,c=isDay(u);if(c&&!p&&!rise)rise=u;if(!c&&p&&!set)set=u;p=c}return{rise,set,zone,polar:!rise&&!set?(isDay(s)?"day":"night"):""}};
+function scan(from,mins){const ev=[];let p=isDay(from);for(let k=1;k<=mins;k++){const u=from+k*6e4,c=isDay(u);if(c!==p)ev.push([u,c?"rise":"set"]);p=c}return{start:p0(from),ev}}
+function p0(t){return isDay(t)}
+function plan(){const now=new Date(),key=now.toISOString().slice(0,10);let P=null;try{P=JSON.parse(localStorage.getItem("js-sun")||"null")}catch(e){}
+if(!P||P.key!==key||P.zone!==zone){const from=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate());const r=scan(from,2880);P={key,zone,from,start:r.start,ev:r.ev};try{localStorage.setItem("js-sun",JSON.stringify(P))}catch(e){}}return P}
+function dayAt(t){const P=plan();let s=P.start;for(const [u,k] of P.ev){if(u<=t)s=k==="rise";else break}return s}
+function nextFlip(t){const P=plan();const n=P.ev.find(([u])=>u>t);return n?n[0]:t+864e5}
+window.__sun=()=>{const P=plan(),t=Date.now();const nx=k=>(P.ev.find(([u,kk])=>kk===k&&u>t)||[])[0]||null;const rise=nx("rise"),set=nx("set");return{rise,set,zone,polar:!rise&&!set?(dayAt(t)?"day":"night"):"",computed:new Date(P.from).toISOString()}};
 let ov=null;try{localStorage.removeItem("js-theme");ov=JSON.parse(localStorage.getItem("js-theme2")||"null")}catch(e){}
-function apply(){const now=Date.now();if(ov&&!(now<ov.until)){ov=null;try{localStorage.removeItem("js-theme2")}catch(e){}}const mode=ov?ov.mode:(isDay(now)?"light":"dark");d.dataset.mode=mode;d.style.colorScheme=mode;const tc=document.getElementById("tc");if(tc)tc.content=mode==="dark"?"#0B1230":"#A9DCFA"}
+function apply(){const now=Date.now();if(ov&&!(now<ov.until)){ov=null;try{localStorage.removeItem("js-theme2")}catch(e){}}const mode=ov?ov.mode:(dayAt(now)?"light":"dark");d.dataset.mode=mode;d.style.colorScheme=mode;const tc=document.getElementById("tc");if(tc)tc.content=mode==="dark"?"#0B1230":"#A9DCFA"}
 apply();setInterval(apply,60000);document.addEventListener("visibilitychange",apply);addEventListener("DOMContentLoaded",apply);
-window.__flip=()=>{const now=Date.now(),next=d.dataset.mode==="dark"?"light":"dark",auto=isDay(now)?"light":"dark";ov=next===auto?null:{mode:next,until:nextFlip(now)};try{ov?localStorage.setItem("js-theme2",JSON.stringify(ov)):localStorage.removeItem("js-theme2")}catch(e){}apply()}}</script>
+window.__flip=()=>{const now=Date.now(),next=d.dataset.mode==="dark"?"light":"dark",auto=dayAt(now)?"light":"dark";ov=next===auto?null:{mode:next,until:nextFlip(now)};try{ov?localStorage.setItem("js-theme2",JSON.stringify(ov)):localStorage.removeItem("js-theme2")}catch(e){}apply()}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Mountains+of+Christmas:wght@700&display=swap">
 <style>
@@ -307,7 +312,7 @@ $("sentinel").hidden=L.length<=st.n;
 const fresh=jobs.filter(j=>lastVisit&&ms(j.addedAt)>lastVisit).length,today=jobs.filter(j=>daysAgo(j.posted)===0).length,paid=jobs.filter(j=>annual(j)>0);
 const bySrc={};jobs.forEach(j=>bySrc[j.source]=(bySrc[j.source]||0)+1);
 const sun=window.__sun?window.__sun():null,tf=t=>t?new Date(t).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):"—";
-$("stats").innerHTML=(sun?`<div class="stat"><span>Daylight</span><b style="white-space:nowrap">${sun.polar?(sun.polar==="day"?"Sun up all day":"Sun down all day"):tf(sun.rise)+"–"+tf(sun.set)}</b></div>`:"")+`<div class="stat"><span>In feed</span><b>${jobs.length}</b></div><div class="stat"><span>Posted today</span><b>${today}</b></div><div class="stat"><span>New since last visit</span><b>${fresh}</b></div><div class="stat"><span>Median pay (stated)</span><b>${paid.length?money(paid.map(annual).sort((a,b)=>a-b)[Math.floor(paid.length/2)]):"—"}</b></div>`+Object.entries(bySrc).sort((a,b)=>b[1]-a[1]).map(([s,n])=>`<div class="stat"><span class="small">${esc(s)}</span><b class="small">${n}</b></div>`).join("");
+$("stats").innerHTML=(sun?(sun.polar?`<div class="stat"><span>Sun</span><b>${sun.polar==="day"?"Up all day":"Down all day"}</b></div>`:[["Next sunrise",sun.rise],["Next sunset",sun.set]].sort((x,y)=>(x[1]||9e15)-(y[1]||9e15)).map(([l,t])=>`<div class="stat"><span>${l}</span><b style="white-space:nowrap">${tf(t)}</b></div>`).join("")):"")+`<div class="stat"><span>In feed</span><b>${jobs.length}</b></div><div class="stat"><span>Posted today</span><b>${today}</b></div><div class="stat"><span>New since last visit</span><b>${fresh}</b></div><div class="stat"><span>Median pay (stated)</span><b>${paid.length?money(paid.map(annual).sort((a,b)=>a-b)[Math.floor(paid.length/2)]):"—"}</b></div>`+Object.entries(bySrc).sort((a,b)=>b[1]-a[1]).map(([s,n])=>`<div class="stat"><span class="small">${esc(s)}</span><b class="small">${n}</b></div>`).join("");
 $("trends").innerHTML=[...jobs].filter(j=>annual(j)>0&&marks[j.id]!=="hidden").sort((a,b)=>annual(b)-annual(a)).slice(0,5).map(j=>`<button class="trend" data-jump="${esc(j.id)}"><small>${esc(j.company)} · ${esc(payText(j))}</small><b>${esc(j.title)}</b></button>`).join("")||'<p class="small">No stated pay yet.</p>';
 $("filtersWide").innerHTML=filtersHTML();if($("sheet").classList.contains("open"))$("filtersSheet").innerHTML=filtersHTML()}
 let actx=null;
