@@ -1,9 +1,9 @@
 {
- "lastRefresh": "2026-12-03T04:56:50Z",
+ "lastRefresh": "2026-12-03T05:10:28Z",
  "sources": {
   "Himalayas": 0,
   "Remotive": 0,
-  "USAJobs.gov": 1
+  "USAJobs.gov": 0
  },
  "jobs": [
   {
@@ -27,7 +27,8 @@
     "Program Management Consultant"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/h5mspzj4zl9sh34td2iu3088ozpi"
   },
   {
    "id": "himalayas-green-dot-corporation-model-risk-and-ai-validation-analyst",
@@ -50,7 +51,8 @@
     "Risk Analyst"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/qb0u0bd7cchdxtg40wuqxt6j07a6"
   },
   {
    "id": "himalayas-connectwise-strategic-alliances-manager",
@@ -73,7 +75,8 @@
     "Business Development Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/4o0l0bn4tww1794d1m7mwdl30dum"
   },
   {
    "id": "himalayas-c-h-robinson-manager-global-service-delivery",
@@ -96,7 +99,8 @@
     "Logistics Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/3bil0jf7fmr3yzoooqjvf0ezpni0"
   },
   {
    "id": "himalayas-optiv-sr-ai-governance-specialist-remote-usa",
@@ -119,7 +123,8 @@
     "GRC Consultant"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/cekf9nwzzuow9njlr0xhirgzpzfa"
   },
   {
    "id": "himalayas-fortive-sr-product-operations-commercialization-manager",
@@ -141,7 +146,8 @@
     "Program Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/9e77ghsp5ecnrwa4kyxgufjonj1m"
   },
   {
    "title": "Operations Program Manager",
@@ -162,7 +168,8 @@
    ],
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
-   "id": "himalayas-jll-operations-program-manager"
+   "id": "himalayas-jll-operations-program-manager",
+   "logo": "https://cdn-images.himalayas.app/6xo512ort9byboluu48qm4z5zpr0"
   },
   {
    "id": "himalayas-wvu-medicine-project-manager-enterprise-population-health",
@@ -183,7 +190,8 @@
     "Program Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/np6jh9128gpwhqyauuekxnepd0i4"
   },
   {
    "id": "himalayas-merative-sr-consultant-quality-compliance",
@@ -206,7 +214,8 @@
     "Clinical Quality Consultant"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/66bqbt9997n5lckw78xo5egzwe6f"
   },
   {
    "id": "himalayas-lifelancer-director-ai-transformation",
@@ -227,7 +236,8 @@
     "Digital Transformation Director"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/ztdsyzatuliky237a5zq922sir0k"
   },
   {
    "id": "himalayas-yodo1-live-operations-manager",
@@ -247,7 +257,8 @@
     "Game Operations Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/migyy9kqecc0mjzmljkm35altxal"
   },
   {
    "id": "himalayas-mshs-pacific-power-group-project-manager-defense-government",
@@ -270,7 +281,8 @@
     "Technical Project Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/0tyh3j5mihsah1jzsx3b5orysszx"
   },
   {
    "id": "himalayas-rippling-program-manager-cx-enablement-onboarding",
@@ -292,7 +304,8 @@
     "Enablement Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/4jzfzphpljypl3gj915e8xubzmfl"
   },
   {
    "id": "himalayas-the-hartford-sr-analyst-model-risk-ai-model-governance",
@@ -315,7 +328,8 @@
     "AI Risk Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/21kzkmess4p4nycvxerfcyhqsh7d"
   },
   {
    "id": "himalayas-the-avalon-consulting-group-llc-senior-digital-program-manager-fully-remote-non-profit-fundraising",
@@ -338,7 +352,8 @@
     "Fundraising Campaign Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/dfb0m8cyvuwt79b2bqtfskxkpa18"
   },
   {
    "id": "himalayas-koniag-government-services-senior-program-manager",
@@ -359,7 +374,8 @@
     "Government Program Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/5npqyy16u4cs53u4noy4nbk8ji2j"
   },
   {
    "id": "himalayas-nfpa-it-project-manager",
@@ -381,7 +397,8 @@
     "IT Program Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/fojbekm8aea1vrc775ay9dpm0fi0"
   },
   {
    "id": "himalayas-data-meaning-delivery-manager",
@@ -404,7 +421,8 @@
     "Professional Services Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/6rc8s9thf2uw308eevzc7oprg2or"
   },
   {
    "id": "himalayas-bridgebio-oncology-therapeutics-senior-manager-business-development-and-operations",
@@ -427,7 +445,8 @@
     "Operations And Business Development Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/1wlawshmfpjactwfg195qr7gmc15"
   },
   {
    "id": "himalayas-binary-defense-senior-manager-of-revenue-operations-remote",
@@ -448,7 +467,8 @@
     "Business Operations Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/49obwf3v54s0zij68azi0m2eapnb"
   },
   {
    "id": "himalayas-walmart-internal-usa-director-technology-operations",
@@ -493,7 +513,8 @@
     "Government Program Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/q8zs0w5mfoqlfiiyp8relyb1uqw0"
   },
   {
    "id": "himalayas-axiom-path-cybersecurity-procedure-transformation-lead-grc-documentation-governance",
@@ -516,7 +537,8 @@
     "Cybersecurity Documentation Specialist"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/rn9359swoimgz16y83g0ibhpxioi"
   },
   {
    "id": "himalayas-zscaler-partner-strategy-analyst",
@@ -539,7 +561,8 @@
     "Sales Operations Analyst"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/znvz321u51d5ng6vwhl8ukcrxxst"
   },
   {
    "title": "Program Manager",
@@ -560,7 +583,8 @@
    ],
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
-   "id": "himalayas-initiate-government-solutions-llc-program-manager"
+   "id": "himalayas-initiate-government-solutions-llc-program-manager",
+   "logo": "https://cdn-images.himalayas.app/qz9hbwvaqeeczbxehxw89kaclwah"
   },
   {
    "id": "himalayas-sectigo-director-pricing-operations",
@@ -628,7 +652,8 @@
     "Technical Project Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/rwdjai0f0sqvnbjhuyok1atvot8x"
   },
   {
    "title": "Compliance Manager",
@@ -648,7 +673,8 @@
    ],
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
-   "id": "himalayas-brault-compliance-manager"
+   "id": "himalayas-brault-compliance-manager",
+   "logo": "https://cdn-images.himalayas.app/9f5t4tvuwndqyesy9ll0s448oi0e"
   },
   {
    "id": "himalayas-walmart-internal-senior-manager-operations-and-implementation-hourly-hiring-systems-transforma",
@@ -717,7 +743,8 @@
     "Access and Contracting Director"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/i8cl9j20su76gqpesoyvcmnnubjd"
   },
   {
    "title": "Director, Continuous Improvement, Strategic Programs & Analytics",
@@ -738,7 +765,8 @@
    ],
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
-   "id": "himalayas-dexcom-director-continuous-improvement-strategic-programs-analytics"
+   "id": "himalayas-dexcom-director-continuous-improvement-strategic-programs-analytics",
+   "logo": "https://cdn-images.himalayas.app/o2ynpcfh3yu6fehp8zs4qvi1c7uv"
   },
   {
    "id": "himalayas-tjx-senior-project-specialist-store-operations-technology",
@@ -761,7 +789,8 @@
     "Operations Project Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/ve3btonyr5x73g2mzoswosbl8h53"
   },
   {
    "id": "himalayas-servicetitan-manager-people-operations-excellence",
@@ -784,7 +813,8 @@
     "Operations Excellence Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/9o80c5rw8gdazzyggnhidf2tj5n5"
   },
   {
    "id": "himalayas-planet-depos-ai-enablement-manager",
@@ -807,7 +837,8 @@
     "Change Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/nat0vl4rop0ticqgmg5e2jod66mh"
   },
   {
    "id": "himalayas-centene-corporation-manager-operations",
@@ -830,7 +861,8 @@
     "Quality Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/tjx15wvbp0qhex64zscq23xzg6ct"
   },
   {
    "id": "himalayas-amerisourcebergen-dir-m-a-portfolio-lead",
@@ -853,7 +885,8 @@
     "Portfolio Management Director"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/aq2w4r9cfozdwlhf6xnk1q4y5bmq"
   },
   {
    "id": "himalayas-resource-pro-program-manager-tax",
@@ -875,7 +908,8 @@
     "Tax Operations Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/uz0a4jk5y3kci6vobg3l2o7k6jd3"
   },
   {
    "id": "himalayas-institute-for-healthcare-improvement-project-manager",
@@ -897,7 +931,8 @@
     "Project Coordinator"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/1jss9x3oh7zzluqsxd83m64ljdap"
   },
   {
    "id": "himalayas-ge-vernova-senior-ehs-training-strategy-deployment-leader",
@@ -920,7 +955,8 @@
     "Learning Governance Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/a6uhyybu4nq9a266pw45omhxui7w"
   },
   {
    "id": "himalayas-skyepoint-decisions-enterprise-cybersecurity-risk-governance-specialist",
@@ -943,7 +979,8 @@
     "Cybersecurity Compliance Specialist"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/l3t5273of3jj4qsdijcf699rcmkv"
   },
   {
    "id": "himalayas-skyepoint-decisions-cybersecurity-compliance-incident-response-specialist",
@@ -966,7 +1003,8 @@
     "Compliance Specialist"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/l3t5273of3jj4qsdijcf699rcmkv"
   },
   {
    "title": "Sr. Director, Program Management",
@@ -1029,7 +1067,8 @@
     "IT Risk Analyst"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/061vn59nd7pu8psee5ozj50izhuy"
   },
   {
    "title": "Deployment Manager",
@@ -1093,7 +1132,8 @@
     "IT Compliance Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/061vn59nd7pu8psee5ozj50izhuy"
   },
   {
    "id": "himalayas-higherring-client-specialist-business-operations-non-profit-for-profit",
@@ -1140,7 +1180,8 @@
     "Executive Chief Of Staff"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/8ub8wtihrfrm3vfivlkcojai4np3"
   },
   {
    "id": "himalayas-processunity-grc-analyst",
@@ -1185,7 +1226,8 @@
     "Security Compliance Analyst"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/7vqq10r39xo6xj500cyti1ksan5z"
   },
   {
    "id": "himalayas-revolution-medicines-executive-director-chief-global-commercialization-officer-operations",
@@ -1230,7 +1272,8 @@
     "GRC Consultant"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/nsixpccoyt97tat8696tzp6kgte3"
   },
   {
    "title": "Chief of Staff",
@@ -1272,7 +1315,8 @@
    ],
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
-   "id": "himalayas-granicus-director-strategic-programs"
+   "id": "himalayas-granicus-director-strategic-programs",
+   "logo": "https://cdn-images.himalayas.app/b9xa2kpcbe58nt2o1ptqax3bw4qm"
   },
   {
    "title": "VP of Strategic Programs",
@@ -1293,7 +1337,8 @@
    ],
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
-   "id": "himalayas-truecomp-vp-of-strategic-programs"
+   "id": "himalayas-truecomp-vp-of-strategic-programs",
+   "logo": "https://cdn-images.himalayas.app/s1hjeyvqv51yhxzj80pz2bk5n5eo"
   },
   {
    "title": "Strategic Business Operations & CEO Communications Director",
@@ -1336,7 +1381,8 @@
     "Executive Project Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/hhlzxwyjl994xboiie3oimqrxzm9"
   },
   {
    "id": "himalayas-viewline-ventures-chief-of-staff",
@@ -1359,7 +1405,8 @@
     "Executive Operations Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/nk8ike7ftn4cgwgpwfqy00fy7ucx"
   },
   {
    "title": "Chief of Staff to the CEO",
@@ -1380,7 +1427,8 @@
    ],
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
-   "id": "himalayas-vikingcloud-chief-of-staff-to-the-ceo"
+   "id": "himalayas-vikingcloud-chief-of-staff-to-the-ceo",
+   "logo": "https://cdn-images.himalayas.app/v7kiid8ako8yo7rlolix69pi0ytc"
   },
   {
    "title": "Technical Chief of Staff to the CTO",
@@ -1401,7 +1449,8 @@
    ],
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
-   "id": "himalayas-clover-health-technical-chief-of-staff-to-the-cto"
+   "id": "himalayas-clover-health-technical-chief-of-staff-to-the-cto",
+   "logo": "https://cdn-images.himalayas.app/yeescvgcr1wms90vzqcwbso0e597"
   },
   {
    "title": "Director, Chief of Staff to the CXO",
@@ -1468,7 +1517,8 @@
     "Internal Controls Manager"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/i48z1nnj21ax5qzvo9v2czh1u83w"
   },
   {
    "id": "himalayas-refold-ai-chief-of-staff",
@@ -1530,7 +1580,8 @@
     "Executive Chief Of Staff"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "logo": "https://cdn-images.himalayas.app/zir5bg4e46y031xclwqmqjm2ek7t"
   }
  ]
 }
