@@ -72,7 +72,7 @@ def money(s):
     return min(nums), max(nums), unit
 
 
-def job(src, title, company, url, posted, jtype, lo, hi, unit, tags):
+def job(src, title, company, url, posted, jtype, lo, hi, unit, tags, logo=""):
     fam = classify(title)
     if not fam or not url or not str(url).startswith("https://") or not posted:
         return None
@@ -83,6 +83,7 @@ def job(src, title, company, url, posted, jtype, lo, hi, unit, tags):
         "type": "contract" if re.search(r"contract|freelance|temp", (jtype or "").lower()) else "full-time",
         "payMin": lo or 0, "payMax": hi or 0, "payUnit": unit or "year",
         "remoteScope": "Remote (US)", "tags": [t.replace("-", " ") for t in (tags or [])][:6], "excerpt": "",
+        "logo": logo if str(logo or "").startswith("https://") else "",
     }
 
 
@@ -99,7 +100,7 @@ def himalayas():
             per = (j.get("salaryPeriod") or "annual").lower()
             r = job("Himalayas", j.get("title", ""), j.get("companyName"), link, iso(j.get("pubDate")),
                     j.get("employmentType"), j.get("minSalary"), j.get("maxSalary"),
-                    "hour" if "hour" in per else "year", j.get("categories"))
+                    "hour" if "hour" in per else "year", j.get("categories"), j.get("companyLogo"))
             if r:
                 out.append(r)
         time.sleep(1.5)
@@ -116,7 +117,7 @@ def remotive():
                 continue
             lo, hi, unit = money(j.get("salary"))
             r = job("Remotive", j.get("title", ""), j.get("company_name"), j.get("url"), iso(j.get("publication_date")),
-                    j.get("job_type"), lo, hi, unit, j.get("tags"))
+                    j.get("job_type"), lo, hi, unit, j.get("tags"), j.get("company_logo"))
             if r:
                 out.append(r)
         time.sleep(1.5)
@@ -171,6 +172,8 @@ def main():
                 j["addedAt"] = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
                 have[j["id"]] = j
                 added += 1
+            elif j.get("logo") and not have[j["id"]].get("logo"):
+                have[j["id"]]["logo"] = j["logo"]
         status[label] = added
     cutoff = NOW - timedelta(days=KEEP_DAYS)
     jobs = [j for j in have.values() if datetime.fromisoformat(j["posted"].replace("Z", "+00:00")) >= cutoff]
