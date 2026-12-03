@@ -141,7 +141,7 @@ html[data-mode=light] .orn:hover .swing{transform:rotate(-6deg)}
 .act:hover{background:var(--soft);color:var(--ink)}
 .act[aria-pressed=true]{color:var(--acc)}
 .act[aria-pressed=true] svg{fill:currentColor}
-.apply{margin-left:auto;display:inline-flex;align-items:center;height:38px;padding:0 16px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;font-size:14px;text-decoration:none;box-shadow:inset 0 -2px 0 rgba(0,0,0,.15)}
+.apply{margin-left:auto;display:inline-flex;align-items:center;height:38px;padding:0 16px;white-space:nowrap;border-radius:999px;background:var(--red);color:#fff;font-weight:700;font-size:14px;text-decoration:none;box-shadow:inset 0 -2px 0 rgba(0,0,0,.15)}
 .apply:hover{filter:brightness(1.08)}
 @media(max-width:420px){.act span{display:none}.act{padding:0 11px}}
 .chipset{display:flex;flex-wrap:wrap;gap:8px}
@@ -288,7 +288,7 @@ ${j.sc.hit.length?`<p class="tags">${j.sc.hit.slice(0,5).map(h=>"#"+esc(h.replac
 <button class="act" data-a="why" aria-pressed="${!!st.open[j.id]}" aria-label="Why this matches">${I.why}<span>Why</span></button>
 <button class="act" data-a="share" aria-label="Share">${I.share}<span>Share</span></button>
 <button class="act" data-a="hide" aria-pressed="${j.mk==="hidden"}" aria-label="${j.mk==="hidden"?"Unhide":"Hide"}">${I.hide}<span>${j.mk==="hidden"?"Unhide":"Hide"}</span></button>
-${url?`<a class="apply" href="${esc(url)}" target="_blank" rel="noopener">Apply</a>`:""}</div></article>`}
+${url?`<a class="apply" href="${esc(url)}" target="_blank" rel="noopener">View Posting</a>`:""}</div></article>`}
 function filtersHTML(){return`<h2>Match profile</h2><div class="chipset">${PROFILE.map(([k,l])=>`<button class="chip" data-skill="${k}" aria-pressed="${st.skills.has(k)}">${l}</button>`).join("")}</div><p class="small" style="margin:6px 0 0">Turn a skill off to stop it counting toward the match score.</p>
 <h2>Job type</h2><div class="chipset">${TYPES.map(([k,l])=>`<button class="chip" data-type="${k}" aria-pressed="${st.types.has(k)}">${l}</button>`).join("")}</div>
 <h2>Show</h2><div class="chipset">${[["all","Feed"],["saved","Saved"],["hidden","Hidden"]].map(([k,l])=>`<button class="chip" data-view="${k}" aria-pressed="${(st.view||"all")===k}">${l}</button>`).join("")}</div>
