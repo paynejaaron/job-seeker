@@ -190,7 +190,8 @@ function pay(s){s=String(s||"");const k=/\dk\b/i.test(s);let n=(s.match(/\d[\d,]
 const USLOC=/usa|united states|\bus\b|americas|north america|worldwide|anywhere|^remote$|^$/;
 function mk(src,id,title,company,url,posted,jt,lo,hi,u,tags,logo){const fam=classify(title);if(!fam||!/^https:\/\//i.test(url||""))return null;const p=new Date(posted);if(isNaN(p))return null;
 return{id:src.toLowerCase().replace(/\W+/g,"")+"-"+id,title:String(title).trim(),company:String(company||"").trim(),source:src,url,posted:p.toISOString(),addedAt:p.toISOString(),family:fam,type:/contract|freelance|temp/i.test(jt||"")?"contract":"full-time",payMin:+lo||0,payMax:+hi||0,payUnit:u||"year",remoteScope:"Remote (US)",tags:(tags||[]).slice(0,6).map(String),excerpt:"",logo:/^https:\/\//i.test(logo||"")?logo:"",live:true}}
-async function getJSON(u){const r=await fetch(u);if(!r.ok)throw 0;return r.json()}
+function tsig(ms){try{return AbortSignal.timeout(ms)}catch(e){const c=new AbortController();setTimeout(()=>c.abort(),ms);return c.signal}}
+async function getJSON(u){const r=await fetch(u,{signal:tsig(6000)});if(!r.ok)throw 0;return r.json()}
 async function remotive(){const out=[];await Promise.all(["program manager","chief of staff","compliance","operations","risk"].map(async q=>{try{const d=await getJSON("https://remotive.com/api/remote-jobs?limit=50&search="+encodeURIComponent(q));
 (d.jobs||[]).forEach(x=>{if(!USLOC.test(String(x.candidate_required_location||"").toLowerCase().trim()))return;const [lo,hi,u]=pay(x.salary);const j=mk("Remotive",x.id,x.title,x.company_name,x.url,x.publication_date,x.job_type,lo,hi,u,x.tags,x.company_logo);if(j)out.push(j)})}catch(e){}}));return out}
 async function remoteok(){const out=[];try{const d=await getJSON("https://remoteok.com/api");(d||[]).slice(1).forEach(x=>{if(!USLOC.test(String(x.location||"").toLowerCase().trim()))return;const j=mk("Remote OK",x.id,x.position,x.company,x.url,x.date,(x.tags||[]).join(" "),x.salary_min,x.salary_max,"year",x.tags,x.company_logo||x.logo);if(j)out.push(j)})}catch(e){}return out}
@@ -266,10 +267,12 @@ $("q").addEventListener("blur",()=>{if(!st.q)$("searchBox").classList.remove("op
 const mq=matchMedia("(max-width:640px)");const sb=()=>{$("searchBtn").style.display=mq.matches?"grid":"none"};mq.addEventListener("change",sb);sb();
 new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)&&!$("sentinel").hidden){st.n+=25;render()}},{rootMargin:"600px"}).observe($("sentinel"));
 function stamp(t){return new Date(t).toLocaleString([],{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York"})+" ET"}
+function merge(lists){const seen=new Set();const out=[];for(const j of lists.flat()){if(!j||!j.title)continue;const k=norm(j.company)+"|"+norm(j.title);if(seen.has(k))continue;seen.add(k);out.push(j)}const cutoff=Date.now()-45*864e5;return out.filter(j=>ms(j.posted)>=cutoff)}
 async function load(manual){if(loading)return;loading=true;const r=$("reload").querySelector("svg");r.classList.add("spin");$("status").textContent="Checking for new posts…";
-const [base,live]=await Promise.all([fetch("data/jobs.json?t="+Date.now(),{cache:"no-store"}).then(x=>x.ok?x.json():{jobs:[]}).catch(()=>({jobs:[]})),liveSources()]);
-const seen=new Set();const out=[];for(const j of [...(base.jobs||[]),...live]){if(!j||!j.title)continue;const k=norm(j.company)+"|"+norm(j.title);if(seen.has(k))continue;seen.add(k);out.push(j)}
-const cutoff=Date.now()-45*864e5;const before=new Set(jobs.map(j=>j.id));jobs=out.filter(j=>ms(j.posted)>=cutoff);
+const before=new Set(jobs.map(j=>j.id));
+const base=await fetch("data/jobs.json?t="+Date.now(),{cache:"no-store",signal:tsig(10000)}).then(x=>x.ok?x.json():{jobs:[]}).catch(()=>({jobs:[]}));
+jobs=merge([base.jobs||[],jobs.filter(j=>j.live)]);render();$("status").textContent="Loaded "+jobs.length+" posts · checking live sources…";
+const live=await liveSources();jobs=merge([base.jobs||[],live]);
 const added=manual?jobs.filter(j=>!before.has(j.id)).length:0;
 $("status").textContent="Updated "+stamp(Date.now())+" · "+jobs.length+" posts"+(live.length?" · "+live.length+" live":"");
 r.classList.remove("spin");loading=false;render();if(manual)toast(added?added+" new posts":"You're up to date")}
