@@ -335,7 +335,10 @@ if(b.id==="searchBtn"){$("searchBox").classList.add("open");$("q").focus();retur
 document.addEventListener("change",e=>{if(e.target.matches("[data-src]")){st.src=e.target.value;st.n=25;render()}});
 $("scrim").addEventListener("click",()=>sheet(false));
 document.querySelector(".village .orb").addEventListener("click",()=>window.__flip&&window.__flip());
-addEventListener("scroll",()=>{const t=$("top");if(scrollY>90)t.classList.add("mini");else if(scrollY<10)t.classList.remove("mini")},{passive:true});
+function fitRails(){document.querySelectorAll(".rail").forEach(r=>{if(r.offsetParent===null)return;const top=Math.max(r.getBoundingClientRect().top,0);r.style.maxHeight=Math.max(200,innerHeight-top-12)+"px"})}
+let fitQ=0;const fitSoon=()=>{if(!fitQ)fitQ=requestAnimationFrame(()=>{fitQ=0;fitRails()})};
+addEventListener("scroll",()=>{const t=$("top");if(scrollY>90)t.classList.add("mini");else if(scrollY<10)t.classList.remove("mini");fitSoon()},{passive:true});
+addEventListener("resize",fitSoon);$("top").addEventListener("transitionend",fitSoon);
 document.addEventListener("error",e=>{if(e.target.classList&&e.target.classList.contains("logo"))e.target.remove()},true);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){sheet(false);$("searchBox").classList.remove("open")}});
 $("q").addEventListener("input",e=>{st.q=e.target.value;st.n=25;render()});
@@ -351,7 +354,7 @@ jobs=merge([base.jobs||[],jobs.filter(j=>j.live)]);render();$("status").textCont
 const live=await liveSources();jobs=merge([base.jobs||[],live]);
 const added=manual?jobs.filter(j=>!before.has(j.id)).length:0;
 $("status").textContent="Updated "+stamp(Date.now())+" · "+jobs.length+" posts"+(live.length?" · "+live.length+" live":"");
-r.classList.remove("busy");loading=false;render();if(manual)toast(added?added+" new posts":"You're up to date")}
+r.classList.remove("busy");loading=false;render();fitSoon();if(manual)toast(added?added+" new posts":"You're up to date")}
 marks=ls.get("js-marks",{});{const sv=ls.get("js-skills",null);if(Array.isArray(sv))st.skills=new Set(sv.filter(k=>PROFILE.some(p=>p[0]===k)))}setSkills();lastVisit=ls.get("js-last-visit",0);
 addEventListener("pagehide",()=>ls.set("js-last-visit",Date.now()));
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")ls.set("js-last-visit",Date.now());else load()});
