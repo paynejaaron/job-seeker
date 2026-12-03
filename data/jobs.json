@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-03T19:14:27Z",
+ "lastRefresh": "2026-12-03T21:20:30Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -25,6 +25,101 @@
    "excerpt": "",
    "logo": "",
    "addedAt": "2026-12-03T16:39:13Z"
+  },
+  {
+   "id": "himalayas-humana-senior-enterprise-transformation-professional",
+   "title": "Senior Enterprise Transformation Professional",
+   "company": "Humana",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/humana/jobs/senior-enterprise-transformation-professional",
+   "posted": "2026-12-02T23:16:40Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 94900,
+   "payMax": 130500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Transformation Consultant",
+    "Business Analyst",
+    "Process Improvement Specialist",
+    "Continuous Improvement Consulting",
+    "Operations Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/1g3s0vd2kg0b6yshyfzsrs0lta7u",
+   "addedAt": "2026-12-03T21:20:30Z"
+  },
+  {
+   "id": "himalayas-ems-management-consultants-inc-senior-project-manager",
+   "title": "Senior Project Manager",
+   "company": "EMS Management & Consultants, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ems-management-consultants-inc/jobs/senior-project-manager",
+   "posted": "2026-12-02T22:59:30Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 80000,
+   "payMax": 90000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Project Management Office Manager",
+    "Program Manager",
+    "Change Management Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/0yvhgqa0c1yisjo5hjyktbv2s0dy",
+   "addedAt": "2026-12-03T21:20:30Z"
+  },
+  {
+   "id": "himalayas-culmen-international-deputy-project-manager-orr-case-coordination",
+   "title": "Deputy Project Manager - ORR Case Coordination",
+   "company": "Culmen International",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/culmen-international/jobs/deputy-project-manager-orr-case-coordination",
+   "posted": "2026-12-02T22:22:01Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Deputy Project Manager",
+    "Project Manager",
+    "Program Manager",
+    "Case Coordination",
+    "Social Services Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/hlgh1al2rha0gc16vmq4arlo6us7",
+   "addedAt": "2026-12-03T21:20:30Z"
+  },
+  {
+   "id": "himalayas-pluralsight-principal-solutions-portfolio-lead-ai",
+   "title": "Principal Solutions Portfolio Lead, AI",
+   "company": "Pluralsight",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/pluralsight/jobs/principal-solutions-portfolio-lead-ai",
+   "posted": "2026-12-02T22:21:22Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 133000,
+   "payMax": 175000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Solutions Portfolio Manager",
+    "Learning Product Manager",
+    "Technical Product Manager",
+    "Curriculum Development Manager",
+    "Product Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/oc8bawn0q8ewdcyvxpgs7bb8lgej",
+   "addedAt": "2026-12-03T21:20:30Z"
   },
   {
    "id": "himalayas-siho-insurance-services-project-manager",
