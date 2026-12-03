@@ -23,7 +23,7 @@ FAMILY = [
     ("pm", r"\b(program|project|pmo|portfolio|delivery|tpm|engagement manager|management analyst)\b"),
 ]
 DROP = r"\b(sales|account executive|account manager|marketing|engineer|developer|attorney|lawyer|counsel|nurse|clinical|physician|recruiter|designer|scientist|intern|teacher|driver|technician|mentor)\b"
-SENIOR_OK = r"\b(manager|director|lead|head|principal|chief|vp|vice president|senior|sr|analyst|advisor|specialist|officer)\b"
+SENIOR_OK = r"\b(manager|director|lead|head|principal|chief|vp|vice president|senior|sr|analyst|advisor|specialist|officer|auditor)\b"
 
 
 def get(url, headers=None):
@@ -138,7 +138,7 @@ def usajobs():
             pay = (d.get("PositionRemuneration") or [{}])[0]
             unit = "hour" if pay.get("RateIntervalCode") == "PH" else "year"
             sched = ", ".join(x.get("Name", "") for x in d.get("PositionSchedule") or [])
-            r = job("USAJobs.gov", d.get("PositionTitle", ""), d.get("OrganizationName"), d.get("PositionURI"),
+            r = job("USAJobs.gov", d.get("PositionTitle", ""), d.get("OrganizationName"), (d.get("PositionURI") or "").replace(":443/", "/"),
                     iso(d.get("PublicationStartDate")), "contract" if "temporary" in sched.lower() else "full-time",
                     float(pay.get("MinimumRange") or 0), float(pay.get("MaximumRange") or 0), unit,
                     [d.get("DepartmentName", "")] if d.get("DepartmentName") else [])

@@ -161,7 +161,7 @@ controls();render();
 try{marks=JSON.parse(localStorage.getItem("js-marks")||"{}")||{}}catch(e){}
 const FAMRX=[["grc",/\b(grc|governance|risk|compliance|audit|controls?|privacy|regulatory|sox|assurance)\b/],["ops",/\b(chief of staff|strategy|strategic|operations|business operations|transformation|operating rhythm|enablement)\b/],["pm",/\b(program|project|pmo|portfolio|delivery|tpm|engagement manager|management analyst)\b/]];
 const DROPRX=/\b(sales|account executive|account manager|marketing|engineer|developer|attorney|lawyer|counsel|nurse|clinical|physician|recruiter|designer|scientist|intern|teacher|driver|technician|mentor)\b/;
-const LEVELRX=/\b(manager|director|lead|head|principal|chief|vp|vice president|senior|sr|analyst|advisor|specialist|officer)\b/;
+const LEVELRX=/\b(manager|director|lead|head|principal|chief|vp|vice president|senior|sr|analyst|advisor|specialist|officer|auditor)\b/;
 function classify(t){t=String(t||"").toLowerCase();if(DROPRX.test(t)||!LEVELRX.test(t))return null;const f=FAMRX.find(x=>x[1].test(t));return f?f[0]:null}
 const key=j=>norm(j.company)+"|"+norm(j.title);
 function pay(s){s=String(s||"");const k=/\dk\b/i.test(s);let n=(s.match(/\d[\d,]*\.?\d*/g)||[]).map(x=>parseFloat(x.replace(/,/g,""))).filter(x=>x>0).map(x=>k&&x<1000?x*1000:x);if(!n.length)return[0,0,"year"];const hr=/\/\s*h|hour|hr/i.test(s);return[Math.min(...n),Math.max(...n),hr?"hour":"year"]}
