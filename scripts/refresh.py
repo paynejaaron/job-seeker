@@ -1,4 +1,4 @@
-"""Daily refresh for Job Seeker.
+"""Hourly refresh for Job Seeker.
 
 Pulls US-remote postings from Himalayas, Remotive and (with a key) USAJobs.gov,
 keeps program/project, strategy/ops/chief-of-staff and GRC/risk/audit roles,
@@ -6,7 +6,6 @@ merges them into data/jobs.json, newest first.
 
 Environment:
   USAJOBS_EMAIL, USAJOBS_KEY  optional; USAJobs is skipped without both.
-  FORCE=1                     run at any hour (manual runs).
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -155,13 +154,6 @@ def main():
             feed = json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
         feed = {"jobs": []}
-    if os.environ.get("FORCE") != "1":
-        now_et = datetime.now(ET)
-        last = feed.get("lastRefresh")
-        done_today = last and datetime.fromisoformat(last.replace("Z", "+00:00")).astimezone(ET).date() == now_et.date()
-        if now_et.hour < 11 or done_today:
-            print("Skipping: before 11:00 ET or already refreshed today (daylight-saving guard).")
-            return
     have = {j["id"]: j for j in feed.get("jobs", [])}
     status = {}
     for label, fn in [("Himalayas", himalayas), ("Remotive", remotive), ("USAJobs.gov", usajobs)]:
@@ -183,6 +175,9 @@ def main():
     cutoff = NOW - timedelta(days=KEEP_DAYS)
     jobs = [j for j in have.values() if datetime.fromisoformat(j["posted"].replace("Z", "+00:00")) >= cutoff]
     jobs.sort(key=lambda j: j["posted"], reverse=True)
+    if jobs == feed.get("jobs") and status == feed.get("sources"):
+        print("No changes; file left as is.")
+        return
     feed = {"lastRefresh": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "sources": status, "jobs": jobs}
     with open(OUT, "w") as f:
         json.dump(feed, f, indent=1, ensure_ascii=False)

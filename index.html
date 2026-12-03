@@ -159,9 +159,26 @@ $("src").addEventListener("change",e=>{st.src=e.target.value;render()});
 function mark(id,m){marks[id]=marks[id]===m?"":m;if(!marks[id])delete marks[id];render();try{localStorage.setItem("js-marks",JSON.stringify(marks))}catch(e){}}
 controls();render();
 try{marks=JSON.parse(localStorage.getItem("js-marks")||"{}")||{}}catch(e){}
-fetch("data/jobs.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{jobs=(d.jobs||[]).filter(j=>j&&j.title);
-if(d.lastRefresh){const t=new Date(d.lastRefresh);$("refresh").textContent="Last refresh: "+t.toLocaleString([],{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York"})+" ET"}else $("refresh").textContent="First refresh: next 12:00 ET";
-sources();render()}).catch(()=>{$("refresh").textContent="Feed could not load. Pull to refresh."});
+const FAMRX=[["grc",/\b(grc|governance|risk|compliance|audit|controls?|privacy|regulatory|sox|assurance)\b/],["ops",/\b(chief of staff|strategy|strategic|operations|business operations|transformation|operating rhythm|enablement)\b/],["pm",/\b(program|project|pmo|portfolio|delivery|tpm|engagement manager|management analyst)\b/]];
+const DROPRX=/\b(sales|account executive|account manager|marketing|engineer|developer|attorney|lawyer|counsel|nurse|clinical|physician|recruiter|designer|scientist|intern|teacher|driver|technician|mentor)\b/;
+const LEVELRX=/\b(manager|director|lead|head|principal|chief|vp|vice president|senior|sr|analyst|advisor|specialist|officer)\b/;
+function classify(t){t=String(t||"").toLowerCase();if(DROPRX.test(t)||!LEVELRX.test(t))return null;const f=FAMRX.find(x=>x[1].test(t));return f?f[0]:null}
+const key=j=>norm(j.company)+"|"+norm(j.title);
+function pay(s){s=String(s||"");const k=/\dk\b/i.test(s);let n=(s.match(/\d[\d,]*\.?\d*/g)||[]).map(x=>parseFloat(x.replace(/,/g,""))).filter(x=>x>0).map(x=>k&&x<1000?x*1000:x);if(!n.length)return[0,0,"year"];const hr=/\/\s*h|hour|hr/i.test(s);return[Math.min(...n),Math.max(...n),hr?"hour":"year"]}
+async function remotive(){const out=[];const now=new Date().toISOString();
+await Promise.all(["program manager","chief of staff","compliance","operations","risk"].map(async q=>{try{const r=await fetch("https://remotive.com/api/remote-jobs?limit=50&search="+encodeURIComponent(q));if(!r.ok)return;const d=await r.json();
+(d.jobs||[]).forEach(x=>{const loc=String(x.candidate_required_location||"").toLowerCase();if(!/usa|united states|\bus\b|americas|north america|worldwide|anywhere/.test(loc))return;const fam=classify(x.title);if(!fam||!/^https:\/\//.test(x.url||""))return;const [lo,hi,u]=pay(x.salary);
+out.push({id:"remotive-"+x.id,title:String(x.title).trim(),company:String(x.company_name||"").trim(),source:"Remotive",url:x.url,posted:new Date(x.publication_date+(/Z|[+-]\d\d:?\d\d$/.test(x.publication_date||"")?"":"Z")).toISOString(),family:fam,type:/contract|freelance/i.test(x.job_type||"")?"contract":"full-time",payMin:lo,payMax:hi,payUnit:u,remoteScope:"Remote (US)",tags:(x.tags||[]).slice(0,6).map(String),excerpt:"",live:true});out[out.length-1].addedAt=out[out.length-1].posted})}catch(e){}}));return out}
+function stamp(t){return new Date(t).toLocaleString([],{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York"})+" ET"}
+async function load(){$("refresh").textContent="Updating…";
+const [base,live]=await Promise.all([fetch("data/jobs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{jobs:[]}).catch(()=>({jobs:[]})),remotive()]);
+const seen=new Set();jobs=[];
+for(const j of [...(base.jobs||[]),...live]){if(!j||!j.title)continue;const k=key(j);if(seen.has(k))continue;seen.add(k);jobs.push(j)}
+const cutoff=Date.now()-45*864e5;jobs=jobs.filter(j=>(new Date(j.posted).getTime()||0)>=cutoff);
+$("refresh").textContent="Updated "+stamp(Date.now())+(live.length?" · "+live.length+" live from Remotive":"")+(base.lastRefresh?" · feed "+stamp(base.lastRefresh):"");
+sources();render()}
+load();
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load()});
 }
 </script>
 </body>
