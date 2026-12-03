@@ -129,10 +129,6 @@ select{width:100%;height:40px;border-radius:10px;border:1px solid var(--line);ba
 
 <div class="wrap">
 <aside class="rail left">
-<section class="panel">
-<div class="me"><div class="av">JS</div><div><b>Your match profile</b><div class="small">Remote (US) only</div></div></div>
-<div class="skills"><span>PMP</span><span>CSM</span><span>CISA</span><span>MBA, Analytics</span><span>FedRAMP</span><span>SOC 1/2</span><span>SOX</span><span>IT audit</span><span>Change mgmt</span></div>
-</section>
 <section class="panel" id="filtersWide"></section>
 </aside>
 
@@ -146,7 +142,7 @@ select{width:100%;height:40px;border-radius:10px;border:1px solid var(--line);ba
 <aside class="rail right">
 <section class="panel"><h2>Today</h2><div id="stats"></div></section>
 <section class="panel"><h2>Top paying right now</h2><div id="trends"></div></section>
-<p class="small" style="padding:0 6px">Score: role fit 35, skills 30, pay 20, recency 15. Saved and hidden posts stay on this device.</p>
+<p class="small" style="padding:0 6px">Score: role fit 35, skills you turned on 30, pay 20, recency 15. Saved and hidden posts stay on this device.</p>
 </aside>
 </div>
 
@@ -159,8 +155,9 @@ select{width:100%;height:40px;border-radius:10px;border:1px solid var(--line);ba
 const FAMS=[["pm","Program / Project","PM"],["ops","Strategy, Ops, CoS","SO"],["grc","GRC, Risk, Audit","GR"]];
 const TYPES=[["full-time","Full-time"],["contract","Contract"]];
 const TABS=[["foryou","For you"],["new","Latest"],["pay","Top pay"]];
-const SKILLS=["program","project","pmo","portfolio","stakeholder","cross-functional","strategy","operations","chief of staff","governance","risk","compliance","audit","controls","sox","soc 1","soc 2","soc2","fedramp","nist","iso 27001","privacy","regulatory","change management","transformation","agile","scrum","pmp","cisa","data analysis","executive","enablement","process improvement","security"];
-const st={q:"",view:"all",fam:"all",types:new Set(TYPES.map(t=>t[0])),tab:"foryou",src:"",n:25,open:{}};
+const PROFILE=[["pmp","PMP",["program","project","pmo","portfolio","delivery","pmp"]],["csm","CSM",["agile","scrum","csm"]],["cisa","CISA",["audit","controls","cisa"]],["mba","MBA, Analytics",["strategy","operations","chief of staff","executive","data analysis","analytics","mba"]],["fedramp","FedRAMP",["fedramp","nist","security"]],["soc","SOC 1/2",["soc 1","soc 2","soc2","assurance"]],["sox","SOX",["sox","regulatory","compliance"]],["itaudit","IT audit",["governance","risk","iso 27001","privacy","it audit"]],["change","Change mgmt",["change management","transformation","enablement","process improvement","stakeholder","cross-functional"]]];
+let SKILLS=[];function setSkills(){SKILLS=[...new Set(PROFILE.filter(p=>st.skills.has(p[0])).flatMap(p=>p[2]))]}
+const st={q:"",view:"all",fam:"all",skills:new Set(PROFILE.map(p=>p[0])),types:new Set(TYPES.map(t=>t[0])),tab:"foryou",src:"",n:25,open:{}};
 let jobs=[],marks={},lastVisit=0,loading=false;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -213,7 +210,8 @@ ${j.sc.hit.length?`<p class="tags">${j.sc.hit.slice(0,5).map(h=>"#"+esc(h.replac
 <button class="act" data-a="share" aria-label="Share">${I.share}<span>Share</span></button>
 <button class="act" data-a="hide" aria-pressed="${j.mk==="hidden"}" aria-label="${j.mk==="hidden"?"Unhide":"Hide"}">${I.hide}<span>${j.mk==="hidden"?"Unhide":"Hide"}</span></button>
 ${url?`<a class="apply" href="${esc(url)}" target="_blank" rel="noopener">Apply</a>`:""}</div></article>`}
-function filtersHTML(){return`<h2>Job type</h2><div class="chipset">${TYPES.map(([k,l])=>`<button class="chip" data-type="${k}" aria-pressed="${st.types.has(k)}">${l}</button>`).join("")}</div>
+function filtersHTML(){return`<h2>Match profile</h2><div class="chipset">${PROFILE.map(([k,l])=>`<button class="chip" data-skill="${k}" aria-pressed="${st.skills.has(k)}">${l}</button>`).join("")}</div><p class="small" style="margin:6px 0 0">Turn a skill off to stop it counting toward the match score.</p>
+<h2>Job type</h2><div class="chipset">${TYPES.map(([k,l])=>`<button class="chip" data-type="${k}" aria-pressed="${st.types.has(k)}">${l}</button>`).join("")}</div>
 <h2>Show</h2><div class="chipset">${[["all","Feed"],["saved","Saved"],["hidden","Hidden"]].map(([k,l])=>`<button class="chip" data-view="${k}" aria-pressed="${(st.view||"all")===k}">${l}</button>`).join("")}</div>
 <h2>Source</h2><select data-src aria-label="Source"><option value="">All sources</option>${[...new Set(jobs.map(j=>j.source))].sort().map(s=>`<option${s===st.src?" selected":""}>${esc(s)}</option>`).join("")}</select>`}
 function list(){const maxPay=Math.max(0,...jobs.map(annual));let L=jobs.map(j=>({...j,sc:score(j,maxPay),mk:marks[j.id]||""}));
@@ -241,6 +239,7 @@ function sheet(open){$("sheet").classList.toggle("open",open);$("scrim").classLi
 document.addEventListener("click",e=>{const b=e.target.closest("button,[data-src]");if(!b)return;
 if(b.dataset.tab){st.tab=b.dataset.tab;st.n=25;render();scrollTo({top:0,behavior:"smooth"});return}
 if(b.dataset.story){const k=b.dataset.story;if(k==="saved"){st.view=st.view==="saved"?"all":"saved";st.fam="all"}else{st.view="all";st.fam=k}st.n=25;render();return}
+if(b.dataset.skill){const k=b.dataset.skill;st.skills.has(k)?st.skills.delete(k):st.skills.add(k);ls.set("js-skills",[...st.skills]);setSkills();render();return}
 if(b.dataset.type){const k=b.dataset.type;st.types.has(k)?st.types.delete(k):st.types.add(k);if(!st.types.size)st.types.add(k);st.n=25;render();return}
 if(b.dataset.view){st.view=b.dataset.view;st.n=25;render();return}
 if(b.dataset.jump){const el=document.querySelector(`.post[data-id="${CSS.escape(b.dataset.jump)}"]`);if(el)el.scrollIntoView({behavior:"smooth",block:"center"});else{st.tab="pay";st.fam="all";st.view="all";render();setTimeout(()=>{const x=document.querySelector(`.post[data-id="${CSS.escape(b.dataset.jump)}"]`);x&&x.scrollIntoView({block:"center"})},50)}return}
@@ -265,7 +264,7 @@ const cutoff=Date.now()-45*864e5;const before=new Set(jobs.map(j=>j.id));jobs=ou
 const added=manual?jobs.filter(j=>!before.has(j.id)).length:0;
 $("status").textContent="Updated "+stamp(Date.now())+" · "+jobs.length+" posts"+(live.length?" · "+live.length+" live":"");
 r.classList.remove("spin");loading=false;render();if(manual)toast(added?added+" new posts":"You're up to date")}
-marks=ls.get("js-marks",{});lastVisit=ls.get("js-last-visit",0);
+marks=ls.get("js-marks",{});{const sv=ls.get("js-skills",null);if(Array.isArray(sv))st.skills=new Set(sv.filter(k=>PROFILE.some(p=>p[0]===k)))}setSkills();lastVisit=ls.get("js-last-visit",0);
 addEventListener("pagehide",()=>ls.set("js-last-visit",Date.now()));
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")ls.set("js-last-visit",Date.now());else load()});
 load();
