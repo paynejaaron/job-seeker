@@ -38,7 +38,7 @@ body::before,body::after{content:"";position:fixed;inset:-260px 0 0;pointer-even
 @media(prefers-color-scheme:dark){body::before,body::after{opacity:.4}}
 body::before{background-image:radial-gradient(2px 2px at 20px 30px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90px 70px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(2.5px 2.5px at 150px 20px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 60px 120px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(2px 2px at 170px 140px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 120px 100px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(2px 2px at 35px 85px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 185px 55px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(2.5px 2.5px at 105px 150px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 75px 10px,light-dark(#C9DDB8,#fff) 50%,transparent 51%);background-size:200px 160px}
 body::after{background-image:radial-gradient(1.5px 1.5px at 40px 40px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(2px 2px at 130px 90px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 200px 20px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(2px 2px at 15px 150px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 95px 190px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(2px 2px at 170px 170px,light-dark(#C9DDB8,#fff) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 230px 110px,light-dark(#C9DDB8,#fff) 50%,transparent 51%);background-size:250px 220px}
-.wrap{position:relative;z-index:1}
+.wrap{position:relative;z-index:1;padding-bottom:48px}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
@@ -335,7 +335,7 @@ if(b.id==="searchBtn"){$("searchBox").classList.add("open");$("q").focus();retur
 document.addEventListener("change",e=>{if(e.target.matches("[data-src]")){st.src=e.target.value;st.n=25;render()}});
 $("scrim").addEventListener("click",()=>sheet(false));
 document.querySelector(".village .orb").addEventListener("click",()=>window.__flip&&window.__flip());
-function fitRails(){document.querySelectorAll(".rail").forEach(r=>{if(r.offsetParent===null)return;const top=Math.max(r.getBoundingClientRect().top,0);r.style.maxHeight=Math.max(200,innerHeight-top-12)+"px"})}
+function fitRails(){document.querySelectorAll(".rail").forEach(r=>{if(r.offsetParent===null)return;const top=Math.max(r.getBoundingClientRect().top,0);r.style.maxHeight=Math.max(200,innerHeight-top-20)+"px"})}
 let fitQ=0;const fitSoon=()=>{if(!fitQ)fitQ=requestAnimationFrame(()=>{fitQ=0;fitRails()})};
 addEventListener("scroll",()=>{const t=$("top");if(scrollY>90)t.classList.add("mini");else if(scrollY<10)t.classList.remove("mini");fitSoon()},{passive:true});
 addEventListener("resize",fitSoon);$("top").addEventListener("transitionend",fitSoon);
