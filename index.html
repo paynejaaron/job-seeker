@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#F4FAEE" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0D170A" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#9BE22D" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1508" media="(prefers-color-scheme: dark)">
 <title>Job Seeker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
@@ -12,11 +12,12 @@
 /* VOICE: a calm social feed for one job search: every post is a job, every action is one tap.
    IDEA: the employer "posts" the role; the card shows who, what, pay, fit and freshness at a glance.
    PICTURE: the feed itself, full height, with a story-style filter row above it.
-   COLOUR and TYPE: holiday palette, bright green and Santa red on snowy white (deep pine at night), light snowfall; Inter throughout.
+   COLOUR and TYPE: holiday palette: chartreuse lead, Santa red, snowy white by day, deep pine by night, light snowfall; Inter throughout.
    LAYOUT: one centred feed column; on wide screens a profile/filter rail on the left and a trends rail on the right. */
 :root{color-scheme:light dark;
---bg:light-dark(#F4FAEE,#0D170A);--card:light-dark(#FFFFFF,#152212);--ink:light-dark(#18260F,#EEF7E6);--mute:light-dark(#4F6142,#A9BC9C);
---line:light-dark(#DCE9CF,#28391F);--soft:light-dark(#EDF6E3,#1C2D17);--acc:light-dark(#3F7D12,#8FD444);--accbg:light-dark(#E4F3D3,#213A14);--accink:light-dark(#2D5C0B,#BFF08A);
+--bg:light-dark(#F7FBEC,#0E1508);--card:light-dark(#FFFFFF,#161F0E);--ink:light-dark(#12200A,#EFF8E3);--mute:light-dark(#4E5F3F,#A3B497);
+--line:light-dark(#DDEBC6,#2A3A1C);--soft:light-dark(#F0F7E1,#1D2914);--acc:light-dark(#3D6B00,#B5F25A);--accbg:light-dark(#ECF9D3,#22340B);--accink:light-dark(#2F5300,#CDF58F);
+--chart:#9BE22D;--chartink:#12200A;
 --red:light-dark(#C1121F,#CC2B33);--redink:light-dark(#A30F1A,#FF8A8D);--redbg:light-dark(#FDE8E9,#3A1416);
 --warn:var(--redink);--warnbg:var(--redbg);--shadow:light-dark(0 1px 2px rgba(24,38,15,.07),0 1px 2px rgba(0,0,0,.45))}
 body::before{content:"";position:fixed;inset:-100px 0 0;pointer-events:none;z-index:0;opacity:light-dark(.55,.35);
@@ -31,22 +32,22 @@ button{cursor:pointer;background:none;border:0;padding:0}
 a{color:var(--acc)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:8px}
 svg{display:block}
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.top{position:sticky;top:0;z-index:20;background:light-dark(color-mix(in srgb,var(--chart) 94%,transparent),color-mix(in srgb,var(--bg) 90%,transparent));backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
 .bar{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-.02em;margin-right:auto}
 .logo i{width:30px;height:30px;border-radius:9px;background:var(--red);display:grid;place-items:center;color:#fff;box-shadow:inset 0 -3px 0 rgba(0,0,0,.15)}
-.logo em{font-style:normal;color:var(--acc)}
-.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:repeating-linear-gradient(-45deg,var(--red) 0 10px,light-dark(#fff,#EEF7E6) 10px 20px,var(--acc) 20px 30px,light-dark(#fff,#EEF7E6) 30px 40px)}
+.logo em{font-style:normal;color:light-dark(var(--ink),var(--chart))}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:repeating-linear-gradient(-45deg,var(--red) 0 10px,light-dark(#fff,#EEF7E6) 10px 20px,var(--chart) 20px 30px,light-dark(#fff,#EEF7E6) 30px 40px)}
 .icon{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--ink)}
-.icon:hover{background:var(--soft)}
+.icon:hover{background:light-dark(rgba(18,32,10,.08),var(--soft))}
 .search{flex:0 1 320px;position:relative}
 .search input{width:100%;height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);padding:0 14px 0 38px;font-size:16px}
 .search svg{position:absolute;left:12px;top:11px;color:var(--mute)}
 @media(max-width:640px){.search{display:none}.search.open{display:block;position:absolute;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 8px)}}
 .tabs{max-width:640px;margin:0 auto;display:flex}
-.tab{flex:1;height:44px;font-weight:600;color:var(--mute);position:relative}
+.tab{flex:1;height:44px;font-weight:600;color:light-dark(#3B5212,var(--mute));position:relative}
 .tab[aria-selected=true]{color:var(--ink)}
-.tab[aria-selected=true]::after{content:"";position:absolute;left:30%;right:30%;bottom:0;height:3px;border-radius:3px;background:var(--acc)}
+.tab[aria-selected=true]::after{content:"";position:absolute;left:30%;right:30%;bottom:0;height:3px;border-radius:3px;background:light-dark(var(--ink),var(--chart))}
 .wrap{max-width:1180px;margin:0 auto;padding:16px;display:grid;grid-template-columns:260px minmax(0,600px) 260px;gap:20px;justify-content:center;align-items:start}
 @media(max-width:1100px){.wrap{grid-template-columns:minmax(0,600px) 260px}.wrap>.left{display:none}}
 @media(max-width:860px){.wrap{grid-template-columns:minmax(0,600px);padding:10px}.wrap>.right{display:none}}
@@ -59,7 +60,7 @@ svg{display:block}
 .stories::-webkit-scrollbar{display:none}
 .story{flex:none;scroll-snap-align:start;width:76px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;font-weight:500;color:var(--mute);text-align:center;line-height:1.2}
 .ring{width:62px;height:62px;border-radius:50%;padding:3px;background:var(--line)}
-.story[aria-pressed=true] .ring{background:conic-gradient(var(--red),var(--acc),var(--red),var(--acc),var(--red))}
+.story[aria-pressed=true] .ring{background:conic-gradient(var(--red),var(--chart),var(--red),var(--chart),var(--red))}
 .story[aria-pressed=true]{color:var(--ink)}
 .ring span{width:100%;height:100%;border-radius:50%;background:var(--card);border:2px solid var(--card);display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--ink)}
 .new{display:flex;align-items:center;gap:10px;margin:4px 0 12px;font-size:13px;font-weight:600;color:var(--accink)}
@@ -78,7 +79,7 @@ svg{display:block}
 .pb h3{margin:0 0 6px;font-size:17px;line-height:1.3;letter-spacing:-.01em}
 .facts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
 .fact{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:var(--soft);font-size:12.5px;font-weight:500;white-space:nowrap}
-.fact.pay{background:var(--accbg);color:var(--accink);font-weight:700}
+.fact.pay{background:var(--chart);color:var(--chartink);font-weight:700}
 .fact.hot{background:var(--warnbg);color:var(--warn);font-weight:600}
 .tags{margin:10px 0 0;font-size:13.5px;color:var(--acc)}
 .why{margin:12px 16px 0;border-radius:12px;background:var(--soft);padding:12px;font-size:13px}
@@ -95,7 +96,7 @@ svg{display:block}
 @media(max-width:420px){.act span{display:none}.act{padding:0 11px}}
 .chipset{display:flex;flex-wrap:wrap;gap:8px}
 .chip{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:13px;font-weight:600;color:var(--mute)}
-.chip[aria-pressed=true]{background:var(--accbg);border-color:transparent;color:var(--accink)}
+.chip[aria-pressed=true]{background:var(--chart);border-color:transparent;color:var(--chartink)}
 select{width:100%;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 10px;font-size:16px}
 .stat{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}.stat:last-child{border:0}
 .stat b{font-variant-numeric:tabular-nums}
