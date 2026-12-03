@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Seeker</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* VOICE: calm, exact work tool; a daily briefing, not a marketing page.
+   IDEA: a morning dispatch board: newest remote postings, each scored against one person's record.
+   PICTURE: the live feed itself, at the top, under a modest title.
+   COLOUR and TYPE: ink #16181D header band, teal #0F6E66 action, amber accents; Space Grotesk titles, Inter body.
+   LAYOUT: filter rail left, feed right; rail stacks above the feed below 860px. */
+:root{color-scheme:light dark;--bg:light-dark(#F7F7F5,#121418);--card:light-dark(#FFFFFF,#1B1E24);--ink:light-dark(#16181D,#ECEEF1);--mute:light-dark(#555B66,#A7ADB8);--line:light-dark(#E3E4E8,#2C3038);--chip:light-dark(#EEF0F3,#262A32);--teal:light-dark(#0F6E66,#4FC3B5);--tealbg:light-dark(#E6F2F0,#16302D);--tealink:light-dark(#0A4F49,#8FE0D5);--amb:light-dark(#8A4605,#F2B46B);--ambbg:light-dark(#FDF0E1,#3A2814);--btn:light-dark(#0F6E66,#2E9C90)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;margin:0;line-height:1.15}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+header{background:#16181D;color:#F7F7F5;padding:16px max(4vw,16px);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+header .nm{font-family:"Space Grotesk",sans-serif;font-size:22px;font-weight:600}
+header .sub{font-size:13px;color:#C9CDD4;margin-left:10px}
+.pill{background:#0F6E66;color:#fff;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.hmeta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:13px;color:#C9CDD4}
+.wrap{max-width:1240px;margin:0 auto;padding:24px max(2vw,12px);display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+aside{flex:1 1 260px;max-width:320px;display:flex;flex-direction:column;gap:14px}
+main{flex:999 1 560px;display:flex;flex-direction:column;gap:12px}
+@media(max-width:860px){aside{max-width:none;flex-basis:100%}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.box h2{font-size:16px;margin-bottom:10px}
+.tg{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:44px;padding:8px 12px;margin-bottom:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--mute);text-align:left}
+.tg[aria-pressed=true]{border-color:var(--teal);background:var(--tealbg);color:var(--tealink);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.row .tg{width:auto;margin:0}
+input[type=search],select{width:100%;min-height:44px;font-size:16px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card)}
+.small{font-size:13px;color:var(--mute);margin:8px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{padding:3px 8px;border-radius:6px;background:var(--chip);font-size:12px;font-weight:600;white-space:nowrap}
+.chip.ap{background:var(--ambbg);color:var(--amb)}
+.chip.new{background:var(--tealbg);color:var(--tealink)}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.top h1{font-size:clamp(24px,3vw,32px);text-wrap:balance}
+.sorts{display:flex;gap:8px;flex-wrap:wrap}
+.sb{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:14px}
+.sb[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.job{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-wrap:wrap;gap:16px}
+.job .l{flex:999 1 360px;display:flex;flex-direction:column;gap:6px}
+.job .r{flex:1 1 170px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.job h3{font-size:18px;font-weight:600;font-family:Inter,sans-serif}
+.job .co{margin:0;font-size:14px;color:var(--mute)}
+.job .why{margin:0;font-size:13px;color:var(--mute)}
+.score{font-family:"Space Grotesk",sans-serif;font-size:28px;font-weight:600;color:var(--teal);line-height:1}
+.pay{font-weight:600;font-size:15px;white-space:nowrap}
+.bar{height:6px;width:100%;max-width:160px;background:var(--chip);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal)}
+.open{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:8px;background:var(--btn);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.ab{min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:13px}
+.ab[aria-pressed=true]{border-color:var(--teal);color:var(--tealink);background:var(--tealbg);font-weight:600}
+.empty{padding:28px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px}
+.note{font-size:13px;color:var(--mute);border:1px dashed var(--line);border-radius:12px;padding:12px 16px}
+dl.st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 0;font-size:13px}dl.st dd{margin:2px 0 0;font-weight:600;font-size:18px;color:var(--ink)}dl.st dt{color:var(--mute)}
+.more{min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);align-self:center}
+@media(prefers-reduced-motion:no-preference){.job{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1}}}
+</style>
+</head>
+<body>
+<header>
+<div><span class="nm">Job Seeker</span><span class="sub">Daily remote job feed</span></div>
+<div class="hmeta"><span id="refresh">Loading feed…</span><span class="pill">Remote (US) only</span></div>
+</header>
+<div class="wrap">
+<aside>
+<section class="box">
+<h2>Search</h2>
+<label for="q" class="small" style="display:block;margin:0 0 6px">Title, company or keyword</label>
+<input id="q" type="search" autocomplete="off">
+</section>
+<section class="box">
+<h2>Role families</h2>
+<div id="fams"></div>
+<h2 style="margin-top:14px">Job type</h2>
+<div class="row" id="types"></div>
+<p class="small">Hourly pay × 2080 = annual, for pay rank only.</p>
+</section>
+<section class="box">
+<h2>Show</h2>
+<div class="row" id="views"></div>
+<label for="src" class="small" style="display:block;margin:12px 0 6px">Source</label>
+<select id="src"><option value="">All sources</option></select>
+</section>
+<section class="box">
+<h2>Match profile</h2>
+<div class="chips"><span class="chip">PMP</span><span class="chip">CSM</span><span class="chip">CISA</span><span class="chip">MBA, Analytics</span><span class="chip">FedRAMP</span><span class="chip">SOC 1/2, SOX</span><span class="chip">IT audit</span><span class="chip">Change mgmt</span></div>
+<p class="small">Skills used for the match score.</p>
+</section>
+</aside>
+<main>
+<div class="top"><h1 id="h1">Job Seeker</h1><div class="sorts" id="sorts"></div></div>
+<p class="small" id="count" style="margin:0"></p>
+<div id="feed"></div>
+<button class="more" id="more" hidden>Show 25 more</button>
+<p class="note"><strong>Score (0–100).</strong> Role-family fit 35 · Resume skills and certifications in the posting 30 · Pay rank within today's feed 20 · Recency 15 (full on day 0, none after 30 days). A posting with no stated pay gets 0 for pay. Saved and hidden marks stay on this device only.</p>
+</main>
+</div>
+<script>
+{
+const FAMS=[["pm","Program / Project Mgmt"],["ops","Strategy, Ops, Chief of Staff"],["grc","GRC, Risk, Audit"]];
+const TYPES=[["full-time","Full-time"],["contract","Contract"]];
+const VIEWS=[["all","All"],["saved","Saved"],["hidden","Hidden"]];
+const SORTS=[["new","Newest first"],["score","Best match"],["pay","Highest pay"]];
+const SKILLS=["program","project","pmo","portfolio","stakeholder","cross-functional","strategy","operations","chief of staff","governance","risk","compliance","audit","controls","sox","soc 1","soc 2","soc2","fedramp","nist","iso 27001","privacy","regulatory","change management","transformation","agile","scrum","pmp","cisa","data analysis","executive","enablement","process improvement","security"];
+const st={q:"",fams:new Set(FAMS.map(f=>f[0])),types:new Set(TYPES.map(t=>t[0])),view:"all",sort:"new",src:"",n:25};
+let jobs=[],marks={};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s||"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+const STOP=new Set(["and","the","of","for","a","an","in","to","with","remote","us","sr","senior","ii","iv","manager","mgr","lead"]);
+const toks=s=>new Set(norm(s).split(" ").filter(w=>w.length>1&&!STOP.has(w)));
+function annual(j){const lo=+j.payMin||0,hi=+j.payMax||lo;if(!lo&&!hi)return 0;const m=(lo+(hi||lo))/2;return j.payUnit==="hour"?m*2080:m}
+function money(n){return n>=1000?"$"+Math.round(n/1000)+"K":"$"+Math.round(n)}
+function payText(j){const lo=+j.payMin,hi=+j.payMax;if(!lo&&!hi)return"Pay not stated";if(j.payUnit==="hour")return"$"+lo+(hi&&hi!==lo?"–$"+hi:"")+"/hr";return money(lo)+(hi&&hi!==lo?"–"+money(hi):"")}
+function daysAgo(iso){const d=new Date(iso);if(isNaN(d))return 99;return Math.max(0,Math.floor((Date.now()-d)/864e5))}
+function ago(iso){const n=daysAgo(iso);return n===99?"date unknown":n===0?"today":n===1?"1 day ago":n+" days ago"}
+function score(j,maxPay){const fam=FAMS.some(f=>f[0]===j.family)?35:0;const hay=norm([j.title,(j.tags||[]).join(" "),j.excerpt].join(" "));const hit=SKILLS.filter(k=>hay.includes(k));const sk=Math.min(30,hit.length*6);const a=annual(j);const pay=maxPay&&a?Math.round(20*a/maxPay):0;const rec=Math.round(15*Math.max(0,30-daysAgo(j.posted))/30);return{total:fam+sk+pay+rec,hit}}
+function chips(host,list,set,multi){host.innerHTML=list.map(([k,l])=>`<button class="tg" data-k="${k}" aria-pressed="${multi?set.has(k):set===k}"><span>${l}</span>${multi?`<span style="font-size:12px">${set.has(k)?"On":"Off"}</span>`:""}</button>`).join("")}
+function controls(){chips($("fams"),FAMS,st.fams,true);chips($("types"),TYPES,st.types,true);chips($("views"),VIEWS,st.view,false);$("sorts").innerHTML=SORTS.map(([k,l])=>`<button class="sb" data-k="${k}" aria-pressed="${st.sort===k}">${l}</button>`).join("")}
+function render(){
+const maxPay=Math.max(0,...jobs.map(annual));
+let list=jobs.map(j=>({...j,sc:score(j,maxPay),mk:marks[j.id]||""}));
+list=list.filter(j=>st.fams.has(j.family)&&st.types.has(j.type)&&(!st.src||j.source===st.src));
+if(st.view==="saved")list=list.filter(j=>j.mk==="saved");else if(st.view==="hidden")list=list.filter(j=>j.mk==="hidden");else list=list.filter(j=>j.mk!=="hidden");
+if(st.q){const q=norm(st.q);list=list.filter(j=>norm([j.title,j.company,(j.tags||[]).join(" ")].join(" ")).includes(q))}
+const t=j=>new Date(j.posted).getTime()||0;
+list.sort(st.sort==="score"?(a,b)=>b.sc.total-a.sc.total||t(b)-t(a):st.sort==="pay"?(a,b)=>annual(b)-annual(a)||t(b)-t(a):(a,b)=>t(b)-t(a));
+const fresh=jobs.filter(j=>daysAgo(j.addedAt)===0).length;
+$("count").textContent=list.length+" shown · "+jobs.length+" in feed · "+fresh+" added today";
+const shown=list.slice(0,st.n);
+$("feed").innerHTML=shown.length?shown.map(j=>{const fam=(FAMS.find(f=>f[0]===j.family)||[,""])[1];const url=/^https:\/\//.test(j.url||"")?j.url:"";
+return`<article class="job"><div class="l"><div class="chips"><span class="chip">${esc(j.source)}</span><span class="chip">${esc(fam)}</span><span class="chip">${j.type==="contract"?"Contract":"Full-time"}</span>${daysAgo(j.addedAt)===0?'<span class="chip new">New today</span>':""}</div>
+<h3>${esc(j.title)}</h3><p class="co">${esc(j.company)} · ${esc(j.remoteScope||"Remote (US)")} · Posted ${ago(j.posted)}</p>
+<p class="why">${j.sc.hit.length?"Matches: "+esc(j.sc.hit.slice(0,6).join(", ")):"No resume keywords found in the listing summary."}</p>
+<div class="acts"><button class="ab" data-m="saved" data-id="${esc(j.id)}" aria-pressed="${j.mk==="saved"}">${j.mk==="saved"?"Saved":"Save"}</button><button class="ab" data-m="hidden" data-id="${esc(j.id)}" aria-pressed="${j.mk==="hidden"}">${j.mk==="hidden"?"Unhide":"Hide"}</button></div></div>
+<div class="r"><span class="score">${j.sc.total}</span><div class="bar" aria-hidden="true"><i style="width:${j.sc.total}%"></i></div><span class="small" style="margin:0">Match score</span><span class="pay">${esc(payText(j))}</span>${url?`<a class="open" href="${esc(url)}" target="_blank" rel="noopener">Open posting</a>`:""}</div></article>`}).join(""):`<div class="empty">${jobs.length?"No postings match these filters.":"No postings yet. The feed fills at the next 12:00 ET refresh."}</div>`;
+$("more").hidden=list.length<=st.n;
+}
+function sources(){const s=[...new Set(jobs.map(j=>j.source))].sort();$("src").innerHTML='<option value="">All sources</option>'+s.map(x=>`<option${x===st.src?" selected":""}>${esc(x)}</option>`).join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+if(b.parentElement.id==="fams"){const k=b.dataset.k;st.fams.has(k)?st.fams.delete(k):st.fams.add(k)}
+else if(b.parentElement.id==="types"){const k=b.dataset.k;st.types.has(k)?st.types.delete(k):st.types.add(k)}
+else if(b.parentElement.id==="views")st.view=b.dataset.k;
+else if(b.parentElement.id==="sorts")st.sort=b.dataset.k;
+else if(b.id==="more"){st.n+=25;render();return}
+else if(b.dataset.m){mark(b.dataset.id,b.dataset.m);return}else return;
+st.n=25;controls();render()});
+$("q").addEventListener("input",e=>{st.q=e.target.value;st.n=25;render()});
+$("src").addEventListener("change",e=>{st.src=e.target.value;render()});
+function mark(id,m){marks[id]=marks[id]===m?"":m;if(!marks[id])delete marks[id];render();try{localStorage.setItem("js-marks",JSON.stringify(marks))}catch(e){}}
+controls();render();
+try{marks=JSON.parse(localStorage.getItem("js-marks")||"{}")||{}}catch(e){}
+fetch("data/jobs.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{jobs=(d.jobs||[]).filter(j=>j&&j.title);
+if(d.lastRefresh){const t=new Date(d.lastRefresh);$("refresh").textContent="Last refresh: "+t.toLocaleString([],{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York"})+" ET"}else $("refresh").textContent="First refresh: next 12:00 ET";
+sources();render()}).catch(()=>{$("refresh").textContent="Feed could not load. Pull to refresh."});
+}
+</script>
+</body>
+</html>

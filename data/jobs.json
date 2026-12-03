@@ -1,0 +1,321 @@
+{
+ "lastRefresh": "2026-12-03T04:17:20Z",
+ "sources": {
+  "Himalayas": 15,
+  "Remotive": "pending first run",
+  "USAJobs.gov": "skipped: no key"
+ },
+ "jobs": [
+  {
+   "title": "Operations Program Manager",
+   "company": "JLL",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/jll/jobs/operations-program-manager",
+   "posted": "2026-12-02T15:00:29Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 133000,
+   "payMax": 180000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Program Manager",
+    "Program Manager",
+    "Compliance Program Manager"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-jll-operations-program-manager"
+  },
+  {
+   "title": "Program Manager",
+   "company": "Initiate Government Solutions, LLC.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/initiate-government-solutions-llc/jobs/program-manager",
+   "posted": "2026-12-02T07:01:17Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "IT Program Manager",
+    "Program Manager Federal Contracts"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-initiate-government-solutions-llc-program-manager"
+  },
+  {
+   "title": "Compliance Manager",
+   "company": "Brault",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/brault/jobs/compliance-manager",
+   "posted": "2026-12-02T05:21:38Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 125000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Manager",
+    "Regulatory Compliance Manager"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-brault-compliance-manager"
+  },
+  {
+   "title": "Director, Continuous Improvement, Strategic Programs & Analytics",
+   "company": "Dexcom",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dexcom/jobs/director-continuous-improvement-strategic-programs-analytics",
+   "posted": "2026-12-02T03:50:20Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 164200,
+   "payMax": 273600,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Program Director",
+    "Director Operational Excellence",
+    "Transformation Director"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-dexcom-director-continuous-improvement-strategic-programs-analytics"
+  },
+  {
+   "title": "Sr. Director, Program Management",
+   "company": "Fiserv",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/fiserv/jobs/sr-director-program-management",
+   "posted": "2026-11-28T15:28:27Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Director Of Program Management"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-fiserv-sr-director-program-management"
+  },
+  {
+   "title": "Senior HR Project Manager",
+   "company": "Bright Horizons",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bright-horizons/jobs/senior-hr-project-manager",
+   "posted": "2026-11-28T14:39:30Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 99000,
+   "payMax": 110000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "HR Program Manager"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-bright-horizons-senior-hr-project-manager"
+  },
+  {
+   "title": "Deployment Manager",
+   "company": "Ciena",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ciena/jobs/deployment-manager",
+   "posted": "2026-11-28T13:56:12Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-ciena-deployment-manager"
+  },
+  {
+   "title": "Business Operations Manager",
+   "company": "Mursion",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/mursion/jobs/business-operations-manager",
+   "posted": "2026-11-28T12:29:09Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 125000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Operations Manager",
+    "Program Manager",
+    "Process Improvement Manager"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-mursion-business-operations-manager"
+  },
+  {
+   "title": "Chief of Staff",
+   "company": "Mosaic Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/mosaic-health/jobs/chief-of-staff",
+   "posted": "2026-11-24T07:36:47Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 124681,
+   "payMax": 187022,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Business Operations Manager",
+    "Strategy Consultant"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-mosaic-health-chief-of-staff"
+  },
+  {
+   "title": "Director - Strategic Programs",
+   "company": "Granicus",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/granicus/jobs/director-strategic-programs",
+   "posted": "2026-11-21T09:02:12Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 160000,
+   "payMax": 190000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Program Director",
+    "Corporate Strategy Director",
+    "Chief of Staff"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-granicus-director-strategic-programs"
+  },
+  {
+   "title": "VP of Strategic Programs",
+   "company": "TrueComp",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/truecomp/jobs/vp-of-strategic-programs",
+   "posted": "2026-11-21T07:48:50Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "VP Of Program Management",
+    "Chief of Staff",
+    "Strategic Program Director"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-truecomp-vp-of-strategic-programs"
+  },
+  {
+   "title": "Strategic Business Operations & CEO Communications Director",
+   "company": "Zayo Group",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/zayo-group/jobs/strategic-business-operations-ceo-communications-director",
+   "posted": "2026-11-19T20:33:30Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 107300,
+   "payMax": 165000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Operations Director",
+    "Chief of Staff",
+    "Strategy Director"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-zayo-group-strategic-business-operations-ceo-communications-director"
+  },
+  {
+   "title": "Chief of Staff to the CEO",
+   "company": "VikingCloud",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/vikingcloud/jobs/chief-of-staff-to-the-ceo",
+   "posted": "2026-11-19T16:41:33Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "PMO Director",
+    "Program Director"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-vikingcloud-chief-of-staff-to-the-ceo"
+  },
+  {
+   "title": "Technical Chief of Staff to the CTO",
+   "company": "Clover Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clover-health/jobs/technical-chief-of-staff-to-the-cto",
+   "posted": "2026-11-19T16:40:33Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 180000,
+   "payMax": 220000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Technical Program Manager",
+    "Product Operations Manager"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-clover-health-technical-chief-of-staff-to-the-cto"
+  },
+  {
+   "title": "Director, Chief of Staff to the CXO",
+   "company": "Guidehouse",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/guidehouse/jobs/director-chief-of-staff-to-the-cxo",
+   "posted": "2026-11-19T16:39:28Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 155000,
+   "payMax": 259000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Strategy Director",
+    "Transformation Director"
+   ],
+   "excerpt": "",
+   "addedAt": "2026-12-03T04:17:20Z",
+   "id": "himalayas-guidehouse-director-chief-of-staff-to-the-cxo"
+  }
+ ]
+}
