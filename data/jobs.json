@@ -1,11 +1,33 @@
 {
- "lastRefresh": "2026-12-03T05:10:28Z",
+ "lastRefresh": "2026-12-03T10:56:12Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-siho-insurance-services-project-manager",
+   "title": "Project Manager",
+   "company": "SIHO Insurance Services",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/siho-insurance-services/jobs/project-manager",
+   "posted": "2026-12-02T20:13:56Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Healthcare Project Manager",
+    "Insurance Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-03T10:56:12Z"
+  },
   {
    "id": "himalayas-pearson-senior-principal-program-management",
    "title": "Senior Principal, Program Management",
