@@ -165,17 +165,23 @@ const LEVELRX=/\b(manager|director|lead|head|principal|chief|vp|vice president|s
 function classify(t){t=String(t||"").toLowerCase();if(DROPRX.test(t)||!LEVELRX.test(t))return null;const f=FAMRX.find(x=>x[1].test(t));return f?f[0]:null}
 const key=j=>norm(j.company)+"|"+norm(j.title);
 function pay(s){s=String(s||"");const k=/\dk\b/i.test(s);let n=(s.match(/\d[\d,]*\.?\d*/g)||[]).map(x=>parseFloat(x.replace(/,/g,""))).filter(x=>x>0).map(x=>k&&x<1000?x*1000:x);if(!n.length)return[0,0,"year"];const hr=/\/\s*h|hour|hr/i.test(s);return[Math.min(...n),Math.max(...n),hr?"hour":"year"]}
-async function remotive(){const out=[];const now=new Date().toISOString();
-await Promise.all(["program manager","chief of staff","compliance","operations","risk"].map(async q=>{try{const r=await fetch("https://remotive.com/api/remote-jobs?limit=50&search="+encodeURIComponent(q));if(!r.ok)return;const d=await r.json();
-(d.jobs||[]).forEach(x=>{const loc=String(x.candidate_required_location||"").toLowerCase();if(!/usa|united states|\bus\b|americas|north america|worldwide|anywhere/.test(loc))return;const fam=classify(x.title);if(!fam||!/^https:\/\//.test(x.url||""))return;const [lo,hi,u]=pay(x.salary);
-out.push({id:"remotive-"+x.id,title:String(x.title).trim(),company:String(x.company_name||"").trim(),source:"Remotive",url:x.url,posted:new Date(x.publication_date+(/Z|[+-]\d\d:?\d\d$/.test(x.publication_date||"")?"":"Z")).toISOString(),family:fam,type:/contract|freelance/i.test(x.job_type||"")?"contract":"full-time",payMin:lo,payMax:hi,payUnit:u,remoteScope:"Remote (US)",tags:(x.tags||[]).slice(0,6).map(String),excerpt:"",live:true});out[out.length-1].addedAt=out[out.length-1].posted})}catch(e){}}));return out}
+const USLOC=/usa|united states|\bus\b|americas|north america|worldwide|anywhere|^remote$|^$/;
+function mk(src,id,title,company,url,posted,jt,lo,hi,u,tags){const fam=classify(title);if(!fam||!/^https:\/\//i.test(url||""))return null;const p=new Date(posted);if(isNaN(p))return null;
+return{id:src.toLowerCase().replace(/\W+/g,"")+"-"+id,title:String(title).trim(),company:String(company||"").trim(),source:src,url,posted:p.toISOString(),addedAt:p.toISOString(),family:fam,type:/contract|freelance|temp/i.test(jt||"")?"contract":"full-time",payMin:+lo||0,payMax:+hi||0,payUnit:u||"year",remoteScope:"Remote (US)",tags:(tags||[]).slice(0,6).map(String),excerpt:"",live:true}}
+async function getJSON(u){const r=await fetch(u);if(!r.ok)throw 0;return r.json()}
+async function remotive(){const out=[];await Promise.all(["program manager","chief of staff","compliance","operations","risk"].map(async q=>{try{const d=await getJSON("https://remotive.com/api/remote-jobs?limit=50&search="+encodeURIComponent(q));
+(d.jobs||[]).forEach(x=>{if(!USLOC.test(String(x.candidate_required_location||"").toLowerCase().trim()))return;const [lo,hi,u]=pay(x.salary);const j=mk("Remotive",x.id,x.title,x.company_name,x.url,x.publication_date,x.job_type,lo,hi,u,x.tags);if(j)out.push(j)})}catch(e){}}));return out}
+async function remoteok(){const out=[];try{const d=await getJSON("https://remoteok.com/api");(d||[]).slice(1).forEach(x=>{if(!USLOC.test(String(x.location||"").toLowerCase().trim()))return;const j=mk("Remote OK",x.id,x.position,x.company,x.url,x.date,(x.tags||[]).join(" "),x.salary_min,x.salary_max,"year",x.tags);if(j)out.push(j)})}catch(e){}return out}
+async function jobicy(){const K="js-jobicy";try{const c=JSON.parse(localStorage.getItem(K)||"null");if(c&&Date.now()-c.t<36e5)return c.jobs}catch(e){}
+const out=[];try{const d=await getJSON("https://jobicy.com/api/v2/remote-jobs?count=100&geo=usa");(d.jobs||[]).forEach(x=>{const j=mk("Jobicy",x.id,x.jobTitle,x.companyName,x.url,x.pubDate,(x.jobType||[]).join(" "),x.annualSalaryMin,x.annualSalaryMax,"year",x.jobIndustry);if(j)out.push(j)});try{localStorage.setItem(K,JSON.stringify({t:Date.now(),jobs:out}))}catch(e){}}catch(e){}return out}
+async function liveSources(){const r=await Promise.all([remotive(),remoteok(),jobicy()]);return r.flat()}
 function stamp(t){return new Date(t).toLocaleString([],{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York"})+" ET"}
 async function load(){$("refresh").textContent="Updating…";
-const [base,live]=await Promise.all([fetch("data/jobs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{jobs:[]}).catch(()=>({jobs:[]})),remotive()]);
+const [base,live]=await Promise.all([fetch("data/jobs.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{jobs:[]}).catch(()=>({jobs:[]})),liveSources()]);
 const seen=new Set();jobs=[];
 for(const j of [...(base.jobs||[]),...live]){if(!j||!j.title)continue;const k=key(j);if(seen.has(k))continue;seen.add(k);jobs.push(j)}
 const cutoff=Date.now()-45*864e5;jobs=jobs.filter(j=>(new Date(j.posted).getTime()||0)>=cutoff);
-$("refresh").textContent="Updated "+stamp(Date.now())+(live.length?" · "+live.length+" live from Remotive":"")+(base.lastRefresh?" · feed "+stamp(base.lastRefresh):"");
+$("refresh").textContent="Updated "+stamp(Date.now())+(live.length?" · "+live.length+" live":"")+(base.lastRefresh?" · feed "+stamp(base.lastRefresh):"");
 sources();render()}
 load();
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load()});
