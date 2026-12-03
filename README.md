@@ -21,3 +21,12 @@ Actions > Hourly job refresh > Run workflow.
 ## Sources and terms
 
 Listings from Himalayas, Remotive, Remote OK and Jobicy are shown for personal use, name their source, and link back to each posting on that site. They are not re-published to other job sites.
+
+## Last-known-good snapshots
+
+Before each major change, the current working version is saved as a branch:
+
+1. `last-known-good`: always the most recent snapshot.
+2. `lkg/YYYYMMDD-HHMM`: a dated snapshot that is never moved.
+
+To roll back, reset `main` to the snapshot: `git checkout main && git reset --hard origin/last-known-good && git push --force origin main`.
