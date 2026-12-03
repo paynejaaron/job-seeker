@@ -41,8 +41,8 @@ svg{display:block}
 .tab[aria-selected=true]{color:var(--ink)}
 .tab[aria-selected=true]::after{content:"";position:absolute;left:30%;right:30%;bottom:0;height:3px;border-radius:3px;background:var(--acc)}
 .wrap{max-width:1180px;margin:0 auto;padding:16px;display:grid;grid-template-columns:260px minmax(0,600px) 260px;gap:20px;justify-content:center;align-items:start}
-@media(max-width:1100px){.wrap{grid-template-columns:minmax(0,600px) 260px}.left{display:none}}
-@media(max-width:860px){.wrap{grid-template-columns:minmax(0,600px);padding:10px}.right{display:none}}
+@media(max-width:1100px){.wrap{grid-template-columns:minmax(0,600px) 260px}.wrap>.left{display:none}}
+@media(max-width:860px){.wrap{grid-template-columns:minmax(0,600px);padding:10px}.wrap>.right{display:none}}
 .rail{position:sticky;top:120px;display:flex;flex-direction:column;gap:14px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow)}
 .panel h2{font-size:15px;margin:0 0 10px}
