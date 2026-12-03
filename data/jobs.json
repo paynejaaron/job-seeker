@@ -1,11 +1,31 @@
 {
- "lastRefresh": "2026-12-03T13:31:11Z",
+ "lastRefresh": "2026-12-03T16:39:13Z",
  "sources": {
   "Himalayas": 0,
   "Remotive": 0,
-  "USAJobs.gov": 0
+  "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "usajobs-gov-veterans-health-administration-psychology-program-manager",
+   "title": "Psychology Program Manager",
+   "company": "Veterans Health Administration",
+   "source": "USAJobs.gov",
+   "url": "https://www.usajobs.gov/job/895061600",
+   "posted": "2026-12-03T09:02:41Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 159042.0,
+   "payMax": 206760.0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Department of Veterans Affairs"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-03T16:39:13Z"
+  },
   {
    "id": "himalayas-siho-insurance-services-project-manager",
    "title": "Project Manager",
