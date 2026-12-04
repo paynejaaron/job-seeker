@@ -1,11 +1,59 @@
 {
- "lastRefresh": "2026-12-04T22:10:22Z",
+ "lastRefresh": "2026-12-04T23:13:58Z",
  "sources": {
   "Himalayas": 7,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-dormakaba-project-manager-usa-remote-us",
+   "title": "Project Manager (USA Remote, US)",
+   "company": "dormakaba",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dormakaba/jobs/project-manager-usa-remote-us",
+   "posted": "2026-12-04T22:17:32Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 85000,
+   "payMax": 95000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Implementation Project Manager",
+    "Program Manager",
+    "Project Management Consultant",
+    "IT Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/yys0s1rov1wlbllb2i19v4nswq7s",
+   "addedAt": "2026-12-04T23:13:58Z"
+  },
+  {
+   "id": "himalayas-dell-advisor-services-project-program-management",
+   "title": "Advisor, Services Project/Program Management",
+   "company": "dell",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dell/jobs/advisor-services-project-program-management-8258751520",
+   "posted": "2026-12-04T22:14:15Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager Advisor",
+    "Program Management Advisor",
+    "Project Manager",
+    "Program Manager",
+    "PMO Advisor"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-04T23:13:58Z"
+  },
   {
    "id": "himalayas-signifyd-senior-technical-program-manager",
    "title": "Senior Technical Program Manager",
@@ -28,6 +76,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/x9oqv2rrgki3csf29gxw38nnky6s",
    "addedAt": "2026-12-04T22:10:22Z"
+  },
+  {
+   "id": "himalayas-lifelancer-project-manager-oncology-us-canada-remote",
+   "title": "Project Manager - Oncology - US/Canada - Remote",
+   "company": "Lifelancer",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lifelancer/jobs/project-manager-oncology-us-canada-remote",
+   "posted": "2026-12-04T20:45:25Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 112000,
+   "payMax": 222000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Clinical Project Manager",
+    "Project Manager",
+    "Oncology Project Manager",
+    "Clinical Operations Manager",
+    "Clinical Trial Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ztdsyzatuliky237a5zq922sir0k",
+   "addedAt": "2026-12-04T23:13:58Z"
   },
   {
    "id": "himalayas-lifelancer-program-delivery-manager-ip-administration",
@@ -101,6 +173,29 @@
    "addedAt": "2026-12-04T22:10:22Z"
   },
   {
+   "id": "himalayas-powerhouse-project-manager-commercial-construction",
+   "title": "Project Manager - Commercial Construction",
+   "company": "Powerhouse",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/powerhouse/jobs/project-manager-commercial-construction",
+   "posted": "2026-12-04T20:01:11Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Construction Project Manager",
+    "Commercial Construction Project Manager",
+    "Construction Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/00s1rtxeuww9ay88i1unr5nhdezr",
+   "addedAt": "2026-12-04T23:13:58Z"
+  },
+  {
    "id": "himalayas-qualus-project-manager-utility-telecom",
    "title": "Project Manager - Utility Telecom",
    "company": "Qualus",
@@ -148,6 +243,28 @@
    "addedAt": "2026-12-04T22:10:22Z"
   },
   {
+   "id": "himalayas-commonlit-project-manager-curriculum-adoption",
+   "title": "Project Manager, Curriculum Adoption",
+   "company": "CommonLit",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/commonlit/jobs/project-manager-curriculum-adoption",
+   "posted": "2026-12-04T19:32:13Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 80000,
+   "payMax": 100000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Educational Project Manager",
+    "Compliance Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-04T23:13:58Z"
+  },
+  {
    "id": "himalayas-lifelancer-sr-program-manager-digital-supply-chain",
    "title": "Sr. Program Manager - Digital Supply Chain",
    "company": "Lifelancer",
@@ -170,6 +287,53 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ztdsyzatuliky237a5zq922sir0k",
    "addedAt": "2026-12-04T22:10:22Z"
+  },
+  {
+   "id": "himalayas-lifelancer-lab-operations-manager",
+   "title": "Lab Operations Manager",
+   "company": "Lifelancer",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lifelancer/jobs/lab-operations-manager",
+   "posted": "2026-12-04T18:52:48Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Lab Operations Management",
+    "Laboratory Manager",
+    "Clinical Research Operations Manager",
+    "Laboratory Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ztdsyzatuliky237a5zq922sir0k",
+   "addedAt": "2026-12-04T23:13:58Z"
+  },
+  {
+   "id": "himalayas-albert-b-sabin-vaccine-institute-inc-cmc-project-manager-senior-cmc-project-manager-research-development",
+   "title": "CMC Project Manager / Senior CMC Project Manager, Research & Development",
+   "company": "Albert B. Sabin Vaccine Institute, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/albert-b-sabin-vaccine-institute-inc/jobs/cmc-project-manager-senior-cmc-project-manager-research-development",
+   "posted": "2026-12-04T18:38:14Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 108000,
+   "payMax": 164000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "CMC Project Management",
+    "Project Manager",
+    "Pharmaceutical Project Manager",
+    "Biologics Project Manager",
+    "R&D Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/85ypwx3froqeljbehbvp2572wb0e",
+   "addedAt": "2026-12-04T23:13:58Z"
   },
   {
    "id": "himalayas-technergetics-software-project-manager-iii",
