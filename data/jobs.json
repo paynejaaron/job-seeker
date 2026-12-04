@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-04T18:16:18Z",
+ "lastRefresh": "2026-12-04T19:33:46Z",
  "sources": {
-  "Himalayas": 18,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-technergetics-software-project-manager-iii",
+   "title": "Software Project Manager III",
+   "company": "Technergetics",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/technergetics/jobs/software-project-manager-iii",
+   "posted": "2026-12-04T18:17:39Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 150000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Software Project Manager",
+    "Technical Project Manager",
+    "Project Manager",
+    "IT Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/m9om9w75tpohmg8gnhkny4xqkpql",
+   "addedAt": "2026-12-04T19:33:46Z"
+  },
   {
    "id": "himalayas-lifelancer-senior-project-manager-associate-director-cns-us-canada",
    "title": "Senior Project Manager / Associate Director - CNS (US/Canada)",
@@ -75,6 +99,53 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/c7yz6jwzpjyqrzhewdqjumuexb6i",
    "addedAt": "2026-12-04T18:16:18Z"
+  },
+  {
+   "id": "himalayas-general-dynamics-information-technology-resource-management-analyst",
+   "title": "Resource Management Analyst",
+   "company": "General Dynamics Information Technology",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/resource-management-analyst",
+   "posted": "2026-12-04T17:45:49Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 72250,
+   "payMax": 97750,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Resource Management Analyst",
+    "Workforce Planning Analyst",
+    "Program Analyst",
+    "Business Operations Analyst",
+    "Resource Planning Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ohvfbvkyra12vuhjr53nbj4t1ets",
+   "addedAt": "2026-12-04T19:33:46Z"
+  },
+  {
+   "id": "himalayas-rtx-director-product-cybersecurity-supply-chain-risk-management",
+   "title": "Director - Product Cybersecurity Supply Chain Risk Management",
+   "company": "RTX",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rtx/jobs/director-product-cybersecurity-supply-chain-risk-management",
+   "posted": "2026-12-04T17:32:35Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 186200,
+   "payMax": 353800,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Cybersecurity",
+    "Director Of Product Security",
+    "Supply Chain Risk Management Director",
+    "Supply Chain Security Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/x5w7ff5sveyxb57w8jli1v0tu1bx",
+   "addedAt": "2026-12-04T19:33:46Z"
   },
   {
    "id": "himalayas-stn-incorporated-technical-project-manager-services",
@@ -286,6 +357,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/95gzgg20hqvtq04pae5z2598mdmo",
    "addedAt": "2026-12-04T18:16:18Z"
+  },
+  {
+   "id": "himalayas-yipitdata-privacy-analyst",
+   "title": "Privacy Analyst",
+   "company": "YipitData",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/yipitdata/jobs/privacy-analyst",
+   "posted": "2026-12-04T16:31:05Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 135000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Privacy Analyst",
+    "Data Protection Analyst",
+    "Privacy Specialist",
+    "Privacy Operations",
+    "Compliance Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4ou6thwql1calbrwk9sh10g64a6o",
+   "addedAt": "2026-12-04T19:33:46Z"
   },
   {
    "id": "himalayas-core-states-group-electrical-power-systems-project-manager",
