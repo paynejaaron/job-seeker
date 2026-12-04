@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-04T10:25:24Z",
+ "lastRefresh": "2026-12-04T12:23:05Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -73,6 +73,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/wrwjjejxt406bwtydu0acmhx0lhh",
    "addedAt": "2026-12-04T08:42:19Z"
+  },
+  {
+   "id": "himalayas-mainspring-energy-senior-operations-program-manager-change-implementation",
+   "title": "Senior Operations Program Manager, Change Implementation",
+   "company": "Mainspring Energy",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/mainspring-energy/jobs/senior-operations-program-manager-change-implementation",
+   "posted": "2026-12-04T08:03:54Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 156000,
+   "payMax": 184000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Program Manager",
+    "Change Management and Implementation Leader",
+    "Manufacturing Program Management",
+    "Product Change Manager",
+    "NPI Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/hllffj535gxf1iexclzk18jjqwla",
+   "addedAt": "2026-12-04T12:23:05Z"
   },
   {
    "id": "himalayas-lemonedge-security-analyst-grc-security-operations",
