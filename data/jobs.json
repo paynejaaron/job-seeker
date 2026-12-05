@@ -1,11 +1,153 @@
 {
- "lastRefresh": "2026-12-05T00:14:43Z",
+ "lastRefresh": "2026-12-05T01:52:36Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 7,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-higharc-client-strategy-manager",
+   "title": "Client Strategy Manager",
+   "company": "Higharc",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/higharc/jobs/client-strategy-manager-6912370690",
+   "posted": "2026-12-05T01:41:58Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Client Strategy Manager",
+    "Client Strategy Specialist",
+    "Customer Strategy Manager",
+    "Client and Product Strategy Manager",
+    "Client Strategist",
+    "Strategy Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/bs14yb5cw1otfbor2k1pmvpaeojo",
+   "addedAt": "2026-12-05T01:52:36Z"
+  },
+  {
+   "id": "himalayas-commonspirit-health-it-sr-project-manager",
+   "title": "IT Sr Project Manager",
+   "company": "CommonSpirit Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/commonspirit-health/jobs/it-sr-project-manager",
+   "posted": "2026-12-05T01:22:34Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Project Manager",
+    "Technical Project Manager",
+    "IT Program Manager",
+    "Project Manager",
+    "PMO Lead"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-05T01:52:36Z"
+  },
+  {
+   "id": "himalayas-swyfft-project-manager-p-c-insurance",
+   "title": "Project Manager (P&C Insurance)",
+   "company": "Swyfft",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/swyfft/jobs/project-manager-p-c-insurance-8086374075",
+   "posted": "2026-12-05T01:21:15Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Technical Project Manager",
+    "IT Project Manager",
+    "Program Manager",
+    "Insurance Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/58lpcyaq1i51l6n5iuhqyyc81q9h",
+   "addedAt": "2026-12-05T01:52:36Z"
+  },
+  {
+   "id": "himalayas-oruka-therapeutics-senior-manager-regulatory-cmc-biologics",
+   "title": "Senior Manager, Regulatory CMC (Biologics)",
+   "company": "Oruka Therapeutics",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/oruka-therapeutics/jobs/senior-manager-regulatory-cmc-biologics",
+   "posted": "2026-12-05T00:34:01Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 161000,
+   "payMax": 187000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Regulatory Affairs Manager",
+    "Regulatory CMC Manager",
+    "Regulatory Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/u5m53u33n9bsvhduvmxuin9bj4er",
+   "addedAt": "2026-12-05T01:52:36Z"
+  },
+  {
+   "id": "himalayas-chainguard-sr-technical-program-manager",
+   "title": "Sr. Technical Program Manager",
+   "company": "Chainguard",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/chainguard/jobs/sr-technical-program-manager",
+   "posted": "2026-12-05T00:24:45Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 169000,
+   "payMax": 198500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Program Manager",
+    "Program Manager",
+    "Product Program Manager",
+    "Engineering Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/cblprjrc2s0jwadb7dv9ncjgll3v",
+   "addedAt": "2026-12-05T01:52:36Z"
+  },
+  {
+   "id": "himalayas-humana-program-delivery-lead",
+   "title": "Program Delivery Lead",
+   "company": "Humana",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/humana/jobs/program-delivery-lead-7313976244",
+   "posted": "2026-12-04T23:56:23Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 115200,
+   "payMax": 158400,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Delivery Lead",
+    "Program Lead",
+    "Program Director",
+    "Portfolio Manager",
+    "Business Transformation Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/1g3s0vd2kg0b6yshyfzsrs0lta7u",
+   "addedAt": "2026-12-05T01:52:36Z"
+  },
   {
    "id": "himalayas-dormakaba-project-manager-usa-remote-us",
    "title": "Project Manager (USA Remote, US)",
@@ -124,6 +266,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ztdsyzatuliky237a5zq922sir0k",
    "addedAt": "2026-12-04T22:10:22Z"
+  },
+  {
+   "id": "himalayas-baldwin-risk-partners-llc-client-relations-team-specialist-private-risk-management",
+   "title": "Client Relations Team Specialist, Private Risk Management",
+   "company": "Baldwin Risk Partners, LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/baldwin-risk-partners-llc/jobs/client-relations-team-specialist-private-risk-management",
+   "posted": "2026-12-04T20:14:25Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Client Relations Specialist",
+    "Insurance Customer Service Representative",
+    "Account Services Representative",
+    "Personal Lines Account Manager",
+    "Insurance Operations Specialist"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-05T01:52:36Z"
   },
   {
    "id": "himalayas-lifelancer-services-engagement-manager-development-cloud",
