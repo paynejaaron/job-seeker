@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-05T18:00:22Z",
+ "lastRefresh": "2026-12-05T19:16:01Z",
  "sources": {
-  "Himalayas": 15,
+  "Himalayas": 6,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -29,6 +29,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/s9yzmdftq8yb44iwc8opryo37yw3",
    "addedAt": "2026-12-05T18:00:22Z"
+  },
+  {
+   "id": "himalayas-cushman-wakefield-senior-estimator-project-development-services",
+   "title": "Senior Estimator, Project & Development Services",
+   "company": "Cushman & Wakefield",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cushman-wakefield/jobs/senior-estimator-project-development-services",
+   "posted": "2026-12-05T17:48:46Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 136000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Estimator",
+    "Construction Estimator",
+    "Cost Estimator",
+    "Quantity Surveyor",
+    "Project Controls Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/l99ajoifddyoghtiroduuhrqpn1y",
+   "addedAt": "2026-12-05T19:16:01Z"
   },
   {
    "id": "himalayas-initiative-for-a-competitive-inner-city-director-business-transformation-team",
@@ -171,6 +195,30 @@
    "addedAt": "2026-12-05T18:00:22Z"
   },
   {
+   "id": "himalayas-first-citizens-senior-compliance-officer-ai-program",
+   "title": "Senior Compliance Officer - AI Program",
+   "company": "First Citizens",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/first-citizens/jobs/senior-compliance-officer-ai-program",
+   "posted": "2026-12-05T16:19:59Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 170000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Officer",
+    "AI Compliance Specialist",
+    "AI Governance Specialist",
+    "Model Risk Compliance Officer",
+    "Regulatory Risk Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/61f72fcpwa6iwurxump9955ikayo",
+   "addedAt": "2026-12-05T19:16:01Z"
+  },
+  {
    "id": "himalayas-centurylink-external-communications-operations-senior-manager-remote-us",
    "title": "External Communications Operations Senior Manager (Remote, US)",
    "company": "CenturyLink",
@@ -217,6 +265,30 @@
    "addedAt": "2026-12-05T18:00:22Z"
   },
   {
+   "id": "himalayas-lifelancer-sr-manager-business-performance-digital-enablement-remote",
+   "title": "Sr Manager Business Performance & Digital Enablement - Remote",
+   "company": "Lifelancer",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lifelancer/jobs/sr-manager-business-performance-digital-enablement-remote",
+   "posted": "2026-12-05T15:49:49Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Senior Manager",
+    "Performance Manager",
+    "Digital Transformation Manager",
+    "Business Enablement Manager",
+    "Technology Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ztdsyzatuliky237a5zq922sir0k",
+   "addedAt": "2026-12-05T19:16:01Z"
+  },
+  {
    "id": "himalayas-lifelancer-creative-operations-lead",
    "title": "Creative Operations Lead",
    "company": "Lifelancer",
@@ -239,6 +311,29 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ztdsyzatuliky237a5zq922sir0k",
    "addedAt": "2026-12-05T18:00:22Z"
+  },
+  {
+   "id": "himalayas-usa-today-sr-director-ai-strategy-and-growth",
+   "title": "Sr. Director, AI Strategy and Growth",
+   "company": "USA TODAY",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/usa-today/jobs/sr-director-ai-strategy-and-growth",
+   "posted": "2026-12-05T15:35:19Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 155000,
+   "payMax": 175000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "AI Strategy Director",
+    "Director Of AI Transformation",
+    "AI Partnerships Manager",
+    "Director Of AI Growth"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/8nao2bo6287lwcf0lezf4wbi77p9",
+   "addedAt": "2026-12-05T19:16:01Z"
   },
   {
    "id": "himalayas-abc-fitness-senior-client-success-enablement-manager",
@@ -289,6 +384,30 @@
    "addedAt": "2026-12-05T18:00:22Z"
   },
   {
+   "id": "himalayas-baldwin-risk-partners-llc-relationship-manager-private-risk-management",
+   "title": "Relationship Manager, Private Risk Management",
+   "company": "Baldwin Risk Partners, LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/baldwin-risk-partners-llc/jobs/relationship-manager-private-risk-management",
+   "posted": "2026-12-05T15:18:54Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Relationship Manager",
+    "Insurance Account Manager",
+    "Insurance Advisor",
+    "Risk Management Consultant",
+    "Insurance Broker"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-05T19:16:01Z"
+  },
+  {
    "id": "himalayas-gannett-senior-program-manager-ai-enabled-delivery",
    "title": "Senior Program Manager, AI-Enabled Delivery",
    "company": "Gannett",
@@ -309,6 +428,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/jx9pok2lddosknw1xah20y6vi5xn",
    "addedAt": "2026-12-05T18:00:22Z"
+  },
+  {
+   "id": "himalayas-goodleap-director-servicing-ai-strategic-projects",
+   "title": "Director, Servicing AI & Strategic Projects",
+   "company": "Goodleap",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/goodleap/jobs/director-servicing-ai-strategic-projects",
+   "posted": "2026-12-05T15:12:53Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 145000,
+   "payMax": 155000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of AI And Automation",
+    "Strategic Projects Director",
+    "Director Of AI Transformation",
+    "Program Management Director",
+    "Servicing Technology Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jfdctzxpczxvls851jirkktmtz0t",
+   "addedAt": "2026-12-05T19:16:01Z"
   },
   {
    "id": "himalayas-netsmart-senior-project-manager",
