@@ -1,11 +1,59 @@
 {
- "lastRefresh": "2026-12-06T01:35:06Z",
+ "lastRefresh": "2026-12-06T03:11:08Z",
  "sources": {
-  "Himalayas": 14,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-servbank-deposit-operations-specialist",
+   "title": "Deposit Operations Specialist",
+   "company": "Servbank",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/servbank/jobs/deposit-operations-specialist",
+   "posted": "2026-12-06T03:08:38Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Deposit Operations",
+    "Payment Operations Specialist",
+    "Banking Operations Analyst",
+    "Treasury Operations Analyst",
+    "Fraud Investigation Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/txwf572nmvh40uj2dkarjd53yjxn",
+   "addedAt": "2026-12-06T03:11:08Z"
+  },
+  {
+   "id": "himalayas-nonviolent-peaceforce-program-director",
+   "title": "Program Director",
+   "company": "Nonviolent Peaceforce",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nonviolent-peaceforce/jobs/program-director",
+   "posted": "2026-12-06T01:25:34Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 97937,
+   "payMax": 119920,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Director",
+    "Program Manager",
+    "Program Development Manager",
+    "Peacebuilding Programme Manager",
+    "Humanitarian Program Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/p153qyzi4n9iluf245tvtmjcdzax",
+   "addedAt": "2026-12-06T03:11:08Z"
+  },
   {
    "id": "himalayas-diaconia-llc-risk-management-analyst-journeyman",
    "title": "Risk Management Analyst Journeyman",
