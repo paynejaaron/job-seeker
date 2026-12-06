@@ -1,11 +1,56 @@
 {
- "lastRefresh": "2026-12-06T06:12:59Z",
+ "lastRefresh": "2026-12-06T07:36:50Z",
  "sources": {
-  "Himalayas": 10,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-zbeta-consulting-senior-physical-security-project-manager",
+   "title": "Senior Physical Security Project Manager",
+   "company": "ZBETA Consulting",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/zbeta-consulting/jobs/senior-physical-security-project-manager",
+   "posted": "2026-12-06T06:33:35Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Security Project Manager",
+    "Security Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/9wthwt80x54lua4u9omh6wbduwy8",
+   "addedAt": "2026-12-06T07:36:50Z"
+  },
+  {
+   "id": "himalayas-airbus-us-space-defense-manager-program-planning-controls",
+   "title": "Manager (Program Planning & Controls)",
+   "company": "Airbus US Space & Defense",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/airbus-us-space-defense/jobs/manager-program-planning-controls",
+   "posted": "2026-12-06T06:20:00Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Control Manager",
+    "Project Controls Manager",
+    "Program Manager",
+    "Schedule Manager",
+    "Risk Management Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/xiah8jwszfjoan09xwqnrq3wsqer",
+   "addedAt": "2026-12-06T07:36:50Z"
+  },
   {
    "id": "himalayas-wellhive-program-manager-customer-delivery",
    "title": "Program Manager, Customer Delivery",
