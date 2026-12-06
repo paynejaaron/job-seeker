@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-06T19:15:57Z",
+ "lastRefresh": "2026-12-06T20:13:37Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 6,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -31,6 +31,29 @@
    "addedAt": "2026-12-06T18:00:05Z"
   },
   {
+   "id": "himalayas-200510503z-thermo-fisher-scientific-pte-ltd-regulatory-fsp-director-cmc-lead-remote-based-in-the-us",
+   "title": "Regulatory FSP Director CMC Lead - Remote based in the US",
+   "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/regulatory-fsp-director-cmc-lead-remote-based-in-the-us",
+   "posted": "2026-12-06T17:01:22Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Regulatory Affairs Director",
+    "CMC Regulatory Director",
+    "Regulatory Services Manager",
+    "Regulatory Affairs Consultant"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-06T20:13:37Z"
+  },
+  {
    "id": "himalayas-harkcon-foia-project-manager",
    "title": "FOIA Project Manager",
    "company": "Harkcon",
@@ -53,6 +76,98 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ir3631l3t2srkl6a6i3us2558xa4",
    "addedAt": "2026-12-06T18:00:05Z"
+  },
+  {
+   "id": "himalayas-iren-technical-project-manager-software-and-platform-us",
+   "title": "Technical Project Manager - Software and Platform - US",
+   "company": "IREN",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/iren/jobs/technical-project-manager-software-and-platform-us",
+   "posted": "2026-12-06T16:03:04Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 115000,
+   "payMax": 115000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Project Manager",
+    "Software Project Manager",
+    "Platform Project Manager",
+    "Technical Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4yqn3fiyyfyp0n197s40el6381rl",
+   "addedAt": "2026-12-06T20:13:37Z"
+  },
+  {
+   "id": "himalayas-metasource-senior-project-manager-remote-part-time-1099",
+   "title": "Senior Project Manager (Remote, Part Time, 1099)",
+   "company": "MetaSource",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/metasource/jobs/senior-project-manager-remote-part-time-1099",
+   "posted": "2026-12-06T15:30:58Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 40,
+   "payMax": 50,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Implementation Project Manager",
+    "Technical Project Manager",
+    "Program Manager",
+    "Client Implementation Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/cjqa7fwumt6i1b14u9ea22kge55b",
+   "addedAt": "2026-12-06T20:13:37Z"
+  },
+  {
+   "id": "himalayas-rws-group-program-manager",
+   "title": "Program Manager",
+   "company": "RWS Group",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rws-group/jobs/program-manager",
+   "posted": "2026-12-06T15:10:01Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 120000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "AI Program Manager",
+    "Technical Program Manager",
+    "Program Delivery Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/eqkc17i518p47nv7k2unqdjksj0g",
+   "addedAt": "2026-12-06T20:13:37Z"
+  },
+  {
+   "id": "himalayas-zbeta-consulting-physical-security-project-manager-design",
+   "title": "Physical Security Project Manager, Design",
+   "company": "ZBETA Consulting",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/zbeta-consulting/jobs/physical-security-project-manager-design",
+   "posted": "2026-12-06T14:46:49Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Security Project Manager",
+    "Design Project Manager",
+    "Physical Security Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/9wthwt80x54lua4u9omh6wbduwy8",
+   "addedAt": "2026-12-06T20:13:37Z"
   },
   {
    "id": "himalayas-abbvie-associate-director-field-enablement-lead",
@@ -120,6 +235,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/7y8wffphb4iqxy05fwjggp08m7ix",
    "addedAt": "2026-12-06T18:00:05Z"
+  },
+  {
+   "id": "himalayas-mazzetti-medical-equipment-project-manager",
+   "title": "Medical Equipment Project Manager",
+   "company": "Mazzetti",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/mazzetti/jobs/medical-equipment-project-manager",
+   "posted": "2026-12-06T14:06:12Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Medical Device Project Manager",
+    "Healthcare Technology Project Manager",
+    "Medical Equipment Planning",
+    "Design Project Manager",
+    "Equipment Planning Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/b2ddeb1qkhgucmvg2dxgf1lkmt1k",
+   "addedAt": "2026-12-06T20:13:37Z"
   },
   {
    "id": "himalayas-apexanalytix-head-grc",
