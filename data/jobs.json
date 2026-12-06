@@ -1,11 +1,153 @@
 {
- "lastRefresh": "2026-12-06T12:04:19Z",
+ "lastRefresh": "2026-12-06T13:22:19Z",
  "sources": {
-  "Himalayas": 14,
+  "Himalayas": 8,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-apexanalytix-head-grc",
+   "title": "Head - GRC",
+   "company": "apexanalytix",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/apexanalytix/jobs/head-grc",
+   "posted": "2026-12-06T13:20:32Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Governance Risk And Compliance",
+    "Chief Risk Officer",
+    "Head of Information Security",
+    "Chief Information Security Officer"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/g40sguojh6564r2aoi7048kj8yry",
+   "addedAt": "2026-12-06T13:22:19Z"
+  },
+  {
+   "id": "himalayas-dalberg-advisors-government-audit-compliance-lead",
+   "title": "Government Audit & Compliance Lead",
+   "company": "Dalberg Advisors",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dalberg-advisors/jobs/government-audit-compliance-lead",
+   "posted": "2026-12-06T12:40:13Z",
+   "family": "grc",
+   "type": "contract",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Government Audit",
+    "Audit and Compliance Lead",
+    "Grants Compliance Manager",
+    "Public Sector Audit Manager",
+    "Compliance Audit Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/6l066bwemkm17wodl4fqaprke2lo",
+   "addedAt": "2026-12-06T13:22:19Z"
+  },
+  {
+   "id": "himalayas-icf-senior-environmental-planner-project-manager-mining-team",
+   "title": "Senior Environmental Planner/Project Manager – Mining Team",
+   "company": "ICF",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/icf/jobs/senior-environmental-planner-project-manager-mining-team-2410640365",
+   "posted": "2026-12-06T12:36:24Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 98614,
+   "payMax": 167644,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Environmental Planner",
+    "Environmental Project Manager",
+    "Project Manager",
+    "Mining Project Manager",
+    "NEPA Project Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jduduh5ao9nkg59dqaxj2d0yvx2g",
+   "addedAt": "2026-12-06T13:22:19Z"
+  },
+  {
+   "id": "himalayas-200510503z-thermo-fisher-scientific-pte-ltd-sr-project-manager-non-interventional-trials-team-remote-based-in-",
+   "title": "(Sr) Project Manager, Non-Interventional Trials Team - Remote based in the US",
+   "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/sr-project-manager-non-interventional-trials-team-remote-based-in-the-us",
+   "posted": "2026-12-06T12:28:38Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Clinical Trial Project Manager",
+    "Clinical Research Project Manager",
+    "Non Interventional Trials Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-06T13:22:19Z"
+  },
+  {
+   "id": "himalayas-greystar-data-operations-manager",
+   "title": "Data Operations Manager",
+   "company": "Greystar",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/greystar/jobs/data-operations-manager",
+   "posted": "2026-12-06T12:23:47Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 130000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Data Operations Manager",
+    "Data Operations Specialist",
+    "Technical Support Manager",
+    "Junior Data Support Analyst",
+    "Business Systems Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/k1pz9y4gyaao793t4ispllkyhg2n",
+   "addedAt": "2026-12-06T13:22:19Z"
+  },
+  {
+   "id": "himalayas-aurora-healthcare-project-manager-quality-reporting-reputation-programs",
+   "title": "Project Manager Quality Reporting & Reputation Programs",
+   "company": "Aurora Healthcare",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aurora-healthcare/jobs/project-manager-quality-reporting-reputation-programs",
+   "posted": "2026-12-06T12:03:47Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 35.5,
+   "payMax": 53.25,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Healthcare Quality Manager",
+    "Quality Reporting Specialist",
+    "Reputation Programs Manager",
+    "Clinical Quality Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ymfvspu9vcby7wuyoluj96p4irua",
+   "addedAt": "2026-12-06T13:22:19Z"
+  },
   {
    "id": "himalayas-jll-senior-project-manager-pds-projects",
    "title": "Senior Project Manager, PDS Projects",
@@ -195,6 +337,29 @@
    "addedAt": "2026-12-06T12:04:19Z"
   },
   {
+   "id": "himalayas-amgen-scientific-director-project-toxicologist",
+   "title": "Scientific Director - Project Toxicologist",
+   "company": "Amgen",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/amgen/jobs/scientific-director-project-toxicologist",
+   "posted": "2026-12-06T09:18:15Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 211407.75,
+   "payMax": 286022.25,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Scientific Director",
+    "Director of Toxicology",
+    "Project Toxicologist",
+    "Nonclinical Safety Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ygg1esm3yk1c2zkiz3q48u0exbfh",
+   "addedAt": "2026-12-06T13:22:19Z"
+  },
+  {
    "id": "himalayas-act-power-services-nerc-compliance-manager",
    "title": "NERC Compliance Manager",
    "company": "ACT Power Services",
@@ -286,6 +451,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/3dlhn0q4j5q3ax2oqnoh9nstwpza",
    "addedAt": "2026-12-06T12:04:19Z"
+  },
+  {
+   "id": "himalayas-sage-revenue-transformation-lead",
+   "title": "Revenue Transformation Lead",
+   "company": "Sage",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/sage/jobs/revenue-transformation-lead",
+   "posted": "2026-12-06T08:22:10Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Revenue Transformation Leader",
+    "Revenue Accounting Manager",
+    "Revenue Recognition",
+    "Finance Transformation Lead",
+    "Finance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/l0uq4hh9ahye8gm4v63tf5n45d7k",
+   "addedAt": "2026-12-06T13:22:19Z"
   },
   {
    "id": "himalayas-opendoor-homes-project-manager",
