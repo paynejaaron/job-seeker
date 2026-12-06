@@ -1,11 +1,126 @@
 {
- "lastRefresh": "2026-12-06T15:04:00Z",
+ "lastRefresh": "2026-12-06T18:00:05Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 5,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-aretec-program-manager",
+   "title": "Program Manager",
+   "company": "Aretec",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aretec/jobs/program-manager",
+   "posted": "2026-12-06T17:11:33Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "IT Program Manager",
+    "IT Service Desk Manager",
+    "Service Delivery Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/8eg0grtu5gekqq1srr9g8xpqe61r",
+   "addedAt": "2026-12-06T18:00:05Z"
+  },
+  {
+   "id": "himalayas-harkcon-foia-project-manager",
+   "title": "FOIA Project Manager",
+   "company": "Harkcon",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/harkcon/jobs/foia-project-manager",
+   "posted": "2026-12-06T16:12:23Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 125000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "FOIA Project Manager",
+    "Project Manager",
+    "Privacy and Compliance Program Manager",
+    "Records Management Project Manager",
+    "Information Governance Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ir3631l3t2srkl6a6i3us2558xa4",
+   "addedAt": "2026-12-06T18:00:05Z"
+  },
+  {
+   "id": "himalayas-abbvie-associate-director-field-enablement-lead",
+   "title": "Associate Director, Field Enablement Lead",
+   "company": "AbbVie",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/abbvie/jobs/associate-director-field-enablement-lead",
+   "posted": "2026-12-06T14:42:43Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 141500,
+   "payMax": 268500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Medical Affairs Director",
+    "Field Enablement Lead",
+    "Medical Affairs Operations Manager",
+    "Medical Affairs Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/kfge4z8cvd7atx3yyf2mdwi3ptl1",
+   "addedAt": "2026-12-06T18:00:05Z"
+  },
+  {
+   "id": "himalayas-engage-fi-program-manager-conversions",
+   "title": "Program Manager – Conversions",
+   "company": "Engage Fi",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/engage-fi/jobs/program-manager-conversions",
+   "posted": "2026-12-06T14:40:59Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 85000,
+   "payMax": 115000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Project Manager",
+    "Conversion Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/wjdgbpwlqj3ukww3zwk4v4qtrgm0",
+   "addedAt": "2026-12-06T18:00:05Z"
+  },
+  {
+   "id": "himalayas-atorchard-llc-program-manager",
+   "title": "Program Manager",
+   "company": "AtOrchard LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/atorchard-llc/jobs/program-manager",
+   "posted": "2026-12-06T14:25:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Federal Program Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/7y8wffphb4iqxy05fwjggp08m7ix",
+   "addedAt": "2026-12-06T18:00:05Z"
+  },
   {
    "id": "himalayas-apexanalytix-head-grc",
    "title": "Head - GRC",
