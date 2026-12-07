@@ -1,11 +1,106 @@
 {
- "lastRefresh": "2026-12-06T23:59:45Z",
+ "lastRefresh": "2026-12-07T01:41:52Z",
  "sources": {
-  "Himalayas": 3,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-minimed-senior-technical-sourcing-program-manager",
+   "title": "Senior Technical Sourcing Program Manager",
+   "company": "MiniMed",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/minimed/jobs/senior-technical-sourcing-program-manager",
+   "posted": "2026-12-07T00:57:34Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 124000,
+   "payMax": 210000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Sourcing Program Manager",
+    "Strategic Sourcing Manager",
+    "Supply Chain Program Manager",
+    "Procurement Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-07T01:41:52Z"
+  },
+  {
+   "id": "himalayas-quantum-sky-agile-delivery-lead-cybersecurity-cloud-managed-services",
+   "title": "Agile Delivery Lead, Cybersecurity & Cloud Managed Services",
+   "company": "Quantum Sky",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/quantum-sky/jobs/agile-delivery-lead-cybersecurity-cloud-managed-services",
+   "posted": "2026-12-07T00:44:42Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 120000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Agile Delivery Lead",
+    "Scrum Master",
+    "Kanban Manager",
+    "DevSecOps Program Manager",
+    "Technical Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ph0adma484jvfydhy8v2fbzehu5g",
+   "addedAt": "2026-12-07T01:41:52Z"
+  },
+  {
+   "id": "himalayas-accenture-public-service-state-government-consulting-manager-transformation",
+   "title": "Public Service - State Government Consulting Manager - Transformation",
+   "company": "Accenture",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/accenture/jobs/public-service-state-government-consulting-manager-transformation",
+   "posted": "2026-12-07T00:14:10Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 80400,
+   "payMax": 293800,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Consulting Manager",
+    "Transformation Consultant",
+    "ERP Consultant",
+    "Public Sector Consultant",
+    "Functional Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/2il7pw0pz79q3orcrnv84jhhhjw2",
+   "addedAt": "2026-12-07T01:41:52Z"
+  },
+  {
+   "id": "himalayas-roche-senior-design-quality-assurance-specialist",
+   "title": "Senior Design Quality Assurance Specialist",
+   "company": "Roche",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/roche/jobs/senior-design-quality-assurance-specialist",
+   "posted": "2026-12-07T00:13:59Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 85000,
+   "payMax": 170000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Design QA Specialist",
+    "Quality and Regulatory Specialist",
+    "Medical Device Quality Specialist",
+    "Software QA Specialist",
+    "Regulatory Affairs Specialist"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/becnmii5osfyl5ninbqgqydwe2en",
+   "addedAt": "2026-12-07T01:41:52Z"
+  },
   {
    "id": "himalayas-walmart-internal-usa-senior-manager-technology-operations-ai-insights-recommendations-air",
    "title": "(USA) Senior Manager, Technology Operations - AI Insights & Recommendations (AIR",
