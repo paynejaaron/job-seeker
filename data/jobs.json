@@ -1,11 +1,82 @@
 {
- "lastRefresh": "2026-12-06T23:03:20Z",
+ "lastRefresh": "2026-12-06T23:59:45Z",
  "sources": {
-  "Himalayas": 6,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-walmart-internal-usa-senior-manager-technology-operations-ai-insights-recommendations-air",
+   "title": "(USA) Senior Manager, Technology Operations - AI Insights & Recommendations (AIR",
+   "company": "Walmart - Internal",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/usa-senior-manager-technology-operations-ai-insights-recommendations-air",
+   "posted": "2026-12-06T23:28:30Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 216000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technology Operations Manager",
+    "Technology Program Manager",
+    "Product Strategy Manager",
+    "Business Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-06T23:59:45Z"
+  },
+  {
+   "id": "himalayas-accenture-finance-transformation-sr-manager-resources-industry",
+   "title": "Finance Transformation Sr Manager - Resources Industry",
+   "company": "Accenture",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/accenture/jobs/finance-transformation-sr-manager-resources-industry",
+   "posted": "2026-12-06T23:12:46Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 112900,
+   "payMax": 338300,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Finance Transformation Manager",
+    "CFO Advisory",
+    "Finance Transformation Consultant",
+    "Digital Finance Consulting",
+    "Management Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/2il7pw0pz79q3orcrnv84jhhhjw2",
+   "addedAt": "2026-12-06T23:59:45Z"
+  },
+  {
+   "id": "himalayas-coalfire-technical-project-manager-cloud-and-compliance",
+   "title": "Technical Project Manager (Cloud and Compliance)",
+   "company": "Coalfire",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/coalfire/jobs/technical-project-manager-cloud-and-compliance",
+   "posted": "2026-12-06T23:10:18Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 80000,
+   "payMax": 134000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Project Manager",
+    "Cloud Project Manager",
+    "Cyber Security Project Manager",
+    "Compliance Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/b23w64u1p7znu4idl4vhu0l1s014",
+   "addedAt": "2026-12-06T23:59:45Z"
+  },
   {
    "id": "himalayas-watlow-recruitment-team-global-esg-environmental-social-and-governance-program-manager",
    "title": "Global ESG (Environmental, Social, and Governance) Program Manager",
