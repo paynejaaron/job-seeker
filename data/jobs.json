@@ -1,11 +1,81 @@
 {
- "lastRefresh": "2026-12-07T17:21:47Z",
+ "lastRefresh": "2026-12-07T19:47:03Z",
  "sources": {
-  "Himalayas": 7,
+  "Himalayas": 6,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-vsp-vision-program-manager",
+   "title": "Program Manager",
+   "company": "VSP Vision",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/vsp-vision/jobs/program-manager",
+   "posted": "2026-12-07T19:29:34Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 84000,
+   "payMax": 141750,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Project Management Office Manager",
+    "Project Manager",
+    "Program Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/qdbcj6l66q45f7l3wcdgcr4ub3pn",
+   "addedAt": "2026-12-07T19:47:03Z"
+  },
+  {
+   "id": "himalayas-usaa-director-claims-operations",
+   "title": "Director, Claims Operations",
+   "company": "USAA",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/usaa/jobs/director-claims-operations",
+   "posted": "2026-12-07T19:17:38Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 143320,
+   "payMax": 257970,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Claims Operations",
+    "Claims Operations Manager",
+    "Property Claims Manager",
+    "Insurance Claims Director",
+    "Claims Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/avhvqj7eeikdfppzcmkojvo6gdvl",
+   "addedAt": "2026-12-07T19:47:03Z"
+  },
+  {
+   "id": "himalayas-walmart-internal-senior-manager-technology-operations-pricing",
+   "title": "Senior Manager, Technology Operations - Pricing",
+   "company": "Walmart - Internal",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/senior-manager-technology-operations-pricing",
+   "posted": "2026-12-07T17:50:34Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 180000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technology Operations Manager",
+    "IT Program Manager",
+    "Program Manager",
+    "Technology Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-07T19:47:03Z"
+  },
   {
    "id": "himalayas-leidos-epc-project-manager",
    "title": "EPC Project Manager",
@@ -29,6 +99,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/xvs9cfj7xl5w40ttgh25x1hxg46b",
    "addedAt": "2026-12-07T17:21:47Z"
+  },
+  {
+   "id": "himalayas-jpm-unternehmensgruppe-virtual-community-manager-financial-health-delivery-tempe-az",
+   "title": "Virtual Community Manager - Financial Health Delivery - Tempe, AZ",
+   "company": "JPM Unternehmensgruppe",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/jpm-unternehmensgruppe/jobs/virtual-community-manager-financial-health-delivery-tempe-az",
+   "posted": "2026-12-07T15:49:23Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Community Manager",
+    "Virtual Community Manager",
+    "Financial Wellness Program Manager",
+    "Community Engagement Manager",
+    "Financial Education Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/zia3tw2pi4r34pugmtqdx0nnza07",
+   "addedAt": "2026-12-07T19:47:03Z"
   },
   {
    "id": "himalayas-flagler-technologies-project-manager",
@@ -149,6 +243,30 @@
    "addedAt": "2026-12-07T17:21:47Z"
   },
   {
+   "id": "himalayas-talent-shift-senior-regulation-w-compliance-consultant",
+   "title": "Senior Regulation W Compliance Consultant",
+   "company": "Talent Shift",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/talent-shift/jobs/senior-regulation-w-compliance-consultant",
+   "posted": "2026-12-07T14:11:59Z",
+   "family": "grc",
+   "type": "contract",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Regulation W",
+    "Banking Compliance Consultant",
+    "Regulatory Compliance Consultant",
+    "Banking Regulation Consultant",
+    "Financial Services Compliance Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/i89pfegb6roeg0rqmvkqnxyz7dsd",
+   "addedAt": "2026-12-07T19:47:03Z"
+  },
+  {
    "id": "himalayas-lighthouse-review-program-manager",
    "title": "Review Program Manager",
    "company": "Lighthouse",
@@ -171,6 +289,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/70pat1wi9f6l5cq8tvb4bk927coc",
    "addedAt": "2026-12-07T17:21:47Z"
+  },
+  {
+   "id": "himalayas-assyst-privacy-management-specialist",
+   "title": "Privacy Management Specialist",
+   "company": "ASSYST",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/assyst/jobs/privacy-management-specialist",
+   "posted": "2026-12-07T13:44:59Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Privacy Management",
+    "Privacy and Compliance Program Manager",
+    "Privacy Compliance Specialist",
+    "Privacy Analyst",
+    "Data Governance Specialist"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/uv2470zlxji5kutucmizeshnv2ev",
+   "addedAt": "2026-12-07T19:47:03Z"
   },
   {
    "id": "himalayas-mainspring-energy-senior-project-manager-c-i",
