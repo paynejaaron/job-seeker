@@ -1,9 +1,9 @@
 {
- "lastRefresh": "2026-12-08T17:25:47Z",
+ "lastRefresh": "2026-12-08T19:23:41Z",
  "sources": {
-  "Himalayas": 7,
+  "Himalayas": 0,
   "Remotive": 0,
-  "USAJobs.gov": 0
+  "USAJobs.gov": 1
  },
  "jobs": [
   {
@@ -171,6 +171,26 @@
    "excerpt": "",
    "logo": "",
    "addedAt": "2026-12-08T17:25:47Z"
+  },
+  {
+   "id": "usajobs-gov-veterans-benefits-administration-management-analyst",
+   "title": "Management Analyst",
+   "company": "Veterans Benefits Administration",
+   "source": "USAJobs.gov",
+   "url": "https://www.usajobs.gov/job/895738100",
+   "posted": "2026-12-08T12:27:08Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 63795.0,
+   "payMax": 82938.0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Department of Veterans Affairs"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-08T19:23:41Z"
   },
   {
    "id": "himalayas-together-for-girls-project-manager-data-to-advocacy",
