@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-08T01:41:06Z",
+ "lastRefresh": "2026-12-08T03:20:36Z",
  "sources": {
-  "Himalayas": 7,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-humana-associate-director-consumer-service-operations",
+   "title": "Associate Director, Consumer Service Operations",
+   "company": "Humana",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/humana/jobs/associate-director-consumer-service-operations",
+   "posted": "2026-12-08T02:14:52Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 104000,
+   "payMax": 143000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Associate Director",
+    "Director Of Customer Service Operations",
+    "Service Operations Director",
+    "Director of Operations",
+    "Healthcare Operations Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/1g3s0vd2kg0b6yshyfzsrs0lta7u",
+   "addedAt": "2026-12-08T03:20:36Z"
+  },
   {
    "id": "himalayas-swivel-transactions-llc-compliance-analyst",
    "title": "Compliance Analyst",
