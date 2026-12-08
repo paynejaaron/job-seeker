@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-08T22:14:47Z",
+ "lastRefresh": "2026-12-08T23:21:40Z",
  "sources": {
-  "Himalayas": 8,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -100,6 +100,30 @@
    "addedAt": "2026-12-08T22:14:47Z"
   },
   {
+   "id": "himalayas-pmo-strategies-global-transformation-group-pmo-analyst-us",
+   "title": "PMO Analyst - US",
+   "company": "PMO Strategies / Global Transformation Group",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/pmo-strategies-global-transformation-group/jobs/pmo-analyst-us",
+   "posted": "2026-12-08T21:09:14Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "PMO Analyst",
+    "Strategy And Transformation",
+    "Portfolio Management",
+    "Project Management",
+    "Consulting"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/8440nnb24v1wjbga83wrr7bzm0bx",
+   "addedAt": "2026-12-08T23:21:40Z"
+  },
+  {
    "id": "himalayas-rtx-supply-chain-program-manager-trident-mk8-development-program",
    "title": "Supply Chain Program Manager - TRIDENT MK8 Development Program",
    "company": "RTX",
@@ -191,6 +215,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/6jo5q9nua35jgtdfm41nq6b7ocqf",
    "addedAt": "2026-12-08T22:14:47Z"
+  },
+  {
+   "id": "himalayas-world-fuel-services-senior-analyst-ai-transformation-back-office-operations",
+   "title": "Senior Analyst, AI Transformation, Back-Office Operations",
+   "company": "World Fuel Services",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/world-fuel-services/jobs/senior-analyst-ai-transformation-back-office-operations",
+   "posted": "2026-12-08T17:13:31Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Analyst",
+    "AI Analyst",
+    "Data Analyst",
+    "Business Intelligence Analyst",
+    "Finance Transformation Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jgnyuozs7ht1iplg0kf0znm1x55u",
+   "addedAt": "2026-12-08T23:21:40Z"
   },
   {
    "id": "himalayas-walmart-internal-usa-senior-manager-business-strategy-network-strategy-enablement",
