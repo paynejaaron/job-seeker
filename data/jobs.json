@@ -1,11 +1,56 @@
 {
- "lastRefresh": "2026-12-08T11:18:29Z",
+ "lastRefresh": "2026-12-08T13:39:48Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-together-for-girls-project-manager-data-to-advocacy",
+   "title": "Project Manager, Data to Advocacy",
+   "company": "Together for Girls",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/together-for-girls/jobs/project-manager-data-to-advocacy",
+   "posted": "2026-12-08T11:15:25Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 72000,
+   "payMax": 84000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "Program Officer"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/vx37s9wzm0azoqdhmw0faf3yftwe",
+   "addedAt": "2026-12-08T13:39:48Z"
+  },
+  {
+   "id": "himalayas-usa-today-senior-program-manager-ai-enabled-delivery",
+   "title": "Senior Program Manager, AI-Enabled Delivery",
+   "company": "USA TODAY",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/usa-today/jobs/senior-program-manager-ai-enabled-delivery",
+   "posted": "2026-12-08T09:42:58Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 80000,
+   "payMax": 100000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Project Program Manager",
+    "AI Program Manager",
+    "Project Management Office Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/8nao2bo6287lwcf0lezf4wbi77p9",
+   "addedAt": "2026-12-08T13:39:48Z"
+  },
   {
    "id": "himalayas-paradigm-information-services-inc-associate-project-manager",
    "title": "Associate Project Manager",
