@@ -1,11 +1,126 @@
 {
- "lastRefresh": "2026-12-08T05:24:20Z",
+ "lastRefresh": "2026-12-08T09:32:31Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 5,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-paradigm-information-services-inc-associate-project-manager",
+   "title": "Associate Project Manager",
+   "company": "Paradigm Information Services, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/paradigm-information-services-inc/jobs/associate-project-manager",
+   "posted": "2026-12-08T09:07:27Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 30,
+   "payMax": 32,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Paralegal",
+    "Legal Operations Specialist",
+    "Claims Administrator"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-08T09:32:31Z"
+  },
+  {
+   "id": "himalayas-isn-corporation-dhs-senior-program-anaylst",
+   "title": "DHS Senior Program Anaylst",
+   "company": "ISN Corporation",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/isn-corporation/jobs/dhs-senior-program-anaylst",
+   "posted": "2026-12-08T08:48:42Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 145000,
+   "payMax": 155000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Analyst",
+    "PMO Analyst",
+    "Government Program Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/e549tyny6nurmz0yitrdxg4xr708",
+   "addedAt": "2026-12-08T09:32:31Z"
+  },
+  {
+   "id": "himalayas-culmen-international-project-manager-orr-case-coordination",
+   "title": "Project Manager - ORR Case Coordination",
+   "company": "Culmen International",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/culmen-international/jobs/project-manager-orr-case-coordination",
+   "posted": "2026-12-08T08:33:57Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "Child Welfare Manager",
+    "Social Services Program Manager",
+    "Case Management Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/hlgh1al2rha0gc16vmq4arlo6us7",
+   "addedAt": "2026-12-08T09:32:31Z"
+  },
+  {
+   "id": "himalayas-general-dynamics-mission-systems-program-finance-manager",
+   "title": "Program Finance Manager",
+   "company": "General Dynamics Mission Systems",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/general-dynamics-mission-systems/jobs/program-finance-manager",
+   "posted": "2026-12-08T05:02:19Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Finance Manager",
+    "Finance Manager",
+    "FP&A Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/15q9rb9hg3osr2llyua3o4qe74qt",
+   "addedAt": "2026-12-08T09:32:31Z"
+  },
+  {
+   "id": "himalayas-walmart-internal-senior-manager-technology-operations",
+   "title": "Senior Manager, Technology Operations",
+   "company": "Walmart - Internal",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/senior-manager-technology-operations-2278219257",
+   "posted": "2026-12-08T03:36:57Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 234000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technology Operations Manager",
+    "Program Manager",
+    "Program Operations Manager",
+    "eCommerce Operations Manager",
+    "Supply Chain Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-08T09:32:31Z"
+  },
   {
    "id": "himalayas-humana-associate-director-consumer-service-operations",
    "title": "Associate Director, Consumer Service Operations",
