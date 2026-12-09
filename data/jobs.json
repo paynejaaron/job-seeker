@@ -1,11 +1,34 @@
 {
- "lastRefresh": "2026-12-09T21:27:03Z",
+ "lastRefresh": "2026-12-09T23:28:14Z",
  "sources": {
-  "Himalayas": 5,
+  "Himalayas": 7,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-shake-shack-development-project-manager",
+   "title": "Development Project Manager",
+   "company": "Shake Shack",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/shake-shack/jobs/development-project-manager",
+   "posted": "2026-12-09T21:12:12Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 103050,
+   "payMax": 135300,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Development Manager",
+    "Construction Project Manager",
+    "Real Estate Project Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/dh306fwsk8nkhiki1pt8qetoij86",
+   "addedAt": "2026-12-09T23:28:14Z"
+  },
   {
    "id": "himalayas-ahead-program-manager",
    "title": "Program Manager",
@@ -76,6 +99,99 @@
    "addedAt": "2026-12-09T21:27:03Z"
   },
   {
+   "id": "himalayas-higherring-client-specialist-business-operations",
+   "title": "Client Specialist - Business Operations",
+   "company": "HigherRing",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/higherring/jobs/client-specialist-business-operations",
+   "posted": "2026-12-09T20:42:17Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 25,
+   "payMax": 27,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Executive Assistant",
+    "Business Operations Manager",
+    "Operations Manager",
+    "Administrative Assistant",
+    "Project Coordinator"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-09T23:28:14Z"
+  },
+  {
+   "id": "himalayas-health-care-service-corporation-project-manager",
+   "title": "Project Manager",
+   "company": "Health Care Service Corporation",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/health-care-service-corporation/jobs/project-manager",
+   "posted": "2026-12-09T20:18:02Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 76600,
+   "payMax": 138500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Vendor Management Project Manager",
+    "Operations Project Manager",
+    "Compliance Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/cj6oju7tz2azr9sg41smgzojw9vq",
+   "addedAt": "2026-12-09T23:28:14Z"
+  },
+  {
+   "id": "himalayas-cortico-x-llc-associate-principal-business-strategy",
+   "title": "Associate Principal, Business Strategy",
+   "company": "Cortico-X LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cortico-x-llc/jobs/associate-principal-business-strategy",
+   "posted": "2026-12-09T20:17:38Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 200000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Strategy Consultant",
+    "Management Consultant",
+    "Strategy Director",
+    "Transformation Consultant",
+    "Operating Model Design"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/im511uz4kezwmflitdto5etgpf8v",
+   "addedAt": "2026-12-09T23:28:14Z"
+  },
+  {
+   "id": "himalayas-merjent-air-quality-project-manager",
+   "title": "Air Quality Project Manager",
+   "company": "Merjent",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/merjent/jobs/air-quality-project-manager",
+   "posted": "2026-12-09T19:21:21Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 125900,
+   "payMax": 193700,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Environmental Project Manager",
+    "Environmental Consultant",
+    "Environmental Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/2d482je5lh624kmok4xx3bt6qxdr",
+   "addedAt": "2026-12-09T23:28:14Z"
+  },
+  {
    "id": "himalayas-spinquest-release-live-operations-manager",
    "title": "Release & Live Operations Manager",
    "company": "SpinQuest",
@@ -98,6 +214,51 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ze94i8z7tooxesw8lxezzg8gewfw",
    "addedAt": "2026-12-09T21:27:03Z"
+  },
+  {
+   "id": "himalayas-aecom-senior-archaeologist-project-manager",
+   "title": "Senior Archaeologist/Project Manager",
+   "company": "AECOM",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aecom/jobs/senior-archaeologist-project-manager",
+   "posted": "2026-12-09T18:40:29Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 125000,
+   "payMax": 150000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Archaeologist",
+    "Archaeology Project Manager",
+    "Cultural Resource Manager",
+    "Environmental Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/2agpjxi3doq2kjfg733opcy1zvtz",
+   "addedAt": "2026-12-09T23:28:14Z"
+  },
+  {
+   "id": "himalayas-quanta-services-assistant-project-manager-ii",
+   "title": "Assistant Project Manager II",
+   "company": "Quanta Services",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/quanta-services/jobs/assistant-project-manager-ii",
+   "posted": "2026-12-09T17:22:30Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 85000,
+   "payMax": 125000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Assistant Project Manager",
+    "Construction Project Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-09T23:28:14Z"
   },
   {
    "id": "himalayas-belden-inc-sap-project-analyst-test-management-cutover-planning-mid-level-remote-ca",
