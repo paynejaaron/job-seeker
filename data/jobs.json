@@ -1,11 +1,58 @@
 {
- "lastRefresh": "2026-12-09T11:57:17Z",
+ "lastRefresh": "2026-12-09T14:04:47Z",
  "sources": {
-  "Himalayas": 11,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-artemis-connection-project-program-manager-with-experience-implementing-docebo-learning-management",
+   "title": "Project/Program Manager with Experience implementing Docebo Learning Management",
+   "company": "Artemis Connection",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/artemis-connection/jobs/project-program-manager-with-experience-implementing-docebo-learning-management",
+   "posted": "2026-12-09T13:26:56Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 65,
+   "payMax": 85,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "Learning Management System Consultant",
+    "Strategy Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/w7nzs3uzsznskgy31fwfl7ktujgx",
+   "addedAt": "2026-12-09T14:04:47Z"
+  },
+  {
+   "id": "himalayas-dechra-pharmaceuticals-limited-principal-professional-project-management",
+   "title": "Principal Professional Project Management",
+   "company": "Dechra Pharmaceuticals Limited",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dechra-pharmaceuticals-limited/jobs/principal-professional-project-management",
+   "posted": "2026-12-09T12:50:07Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "R&D Project Manager",
+    "Project Management Office Manager",
+    "Pharmaceutical Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/hqx5zkty5ac57gzoii91w247b7j7",
+   "addedAt": "2026-12-09T14:04:47Z"
+  },
   {
    "id": "himalayas-scan-configuration-program-lead-payment-policy-health-plan",
    "title": "Configuration Program Lead – Payment Policy, Health Plan",
