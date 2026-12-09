@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-09T15:58:44Z",
+ "lastRefresh": "2026-12-09T17:49:42Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-sezzle-privacy-manager",
+   "title": "Privacy Manager",
+   "company": "Sezzle",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/sezzle/jobs/privacy-manager",
+   "posted": "2026-12-09T16:57:45Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 125000,
+   "payMax": 190000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Privacy Manager",
+    "Data Privacy",
+    "Regulatory Compliance",
+    "Privacy Program Management",
+    "Privacy Engineering"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/msn8v1zvo0nlp8wuupf8ev3axelq",
+   "addedAt": "2026-12-09T17:49:42Z"
+  },
   {
    "id": "himalayas-artemis-connection-project-program-manager-with-experience-implementing-docebo-learning-management",
    "title": "Project/Program Manager with Experience implementing Docebo Learning Management",
