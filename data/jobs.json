@@ -1,11 +1,106 @@
 {
- "lastRefresh": "2026-12-09T01:42:23Z",
+ "lastRefresh": "2026-12-09T03:39:33Z",
  "sources": {
-  "Himalayas": 9,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-fs-studio-hr-operations-recruiting-specialist-part-time",
+   "title": "HR Operations & Recruiting Specialist Part Time",
+   "company": "FS Studio",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/fs-studio/jobs/hr-operations-recruiting-specialist-part-time-2219539563",
+   "posted": "2026-12-09T03:05:49Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "HR Operations Specialist",
+    "HR Operations Coordinator",
+    "HR Operations Generalist",
+    "People Operations Associate",
+    "Talent Acquisition Operations Specialist",
+    "HR Support Specialist"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/bgg0h9vrlj1vrklemna8b7k0a6p0",
+   "addedAt": "2026-12-09T03:39:33Z"
+  },
+  {
+   "id": "himalayas-hc1-project-manager-solution-implementation",
+   "title": "Project Manager, Solution Implementation",
+   "company": "hc1",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/hc1/jobs/project-manager-solution-implementation",
+   "posted": "2026-12-09T02:13:56Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Implementation Project Manager",
+    "Technical Project Manager",
+    "Healthcare Implementation Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/t5n79euamt9h3t37r6wpuhcoz06s",
+   "addedAt": "2026-12-09T03:39:33Z"
+  },
+  {
+   "id": "himalayas-five-sigma-project-manager-claims-platform",
+   "title": "Project Manager / Claims Platform",
+   "company": "Five Sigma",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/five-sigma/jobs/project-manager-claims-platform",
+   "posted": "2026-12-09T01:57:50Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 160000,
+   "payMax": 180000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Implementation Project Manager",
+    "Technical Project Manager",
+    "SaaS Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/v4ufxgca7gmgkznsbw47rdam4kpa",
+   "addedAt": "2026-12-09T03:39:33Z"
+  },
+  {
+   "id": "himalayas-fleet-data-centers-technical-program-manager-scheduler",
+   "title": "Technical Program Manager, Scheduler",
+   "company": "Fleet Data Centers",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/fleet-data-centers/jobs/technical-program-manager-scheduler",
+   "posted": "2026-12-09T00:56:12Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 115000,
+   "payMax": 135000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Schedulers",
+    "Construction Project Scheduler",
+    "Technical Program Manager",
+    "Infrastructure Program Manager",
+    "Construction Planner"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-09T03:39:33Z"
+  },
   {
    "id": "himalayas-caci-international-inc-project-manager-submarine-industrial-support-program",
    "title": "Project Manager - Submarine Industrial Support Program",
