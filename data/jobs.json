@@ -1,11 +1,128 @@
 {
- "lastRefresh": "2026-12-09T19:28:24Z",
+ "lastRefresh": "2026-12-09T21:27:03Z",
  "sources": {
-  "Himalayas": 1,
+  "Himalayas": 5,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-ahead-program-manager",
+   "title": "Program Manager",
+   "company": "AHEAD",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ahead/jobs/program-manager",
+   "posted": "2026-12-09T21:04:26Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Partner Program Manager",
+    "Partner Operations Manager",
+    "Channel Programs Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/sc2hy6b0gpn5faimowb6apgbrm0t",
+   "addedAt": "2026-12-09T21:27:03Z"
+  },
+  {
+   "id": "himalayas-avum-inc-senior-program-manager",
+   "title": "Senior Program Manager",
+   "company": "Avum Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/avum-inc/jobs/senior-program-manager",
+   "posted": "2026-12-09T21:04:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "IT Program Manager",
+    "Project Manager",
+    "Federal Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/atliuou8k9c41bzuob7retio3d5i",
+   "addedAt": "2026-12-09T21:27:03Z"
+  },
+  {
+   "id": "himalayas-richardson-sales-performance-program-manager-us",
+   "title": "Program Manager (US)",
+   "company": "Richardson Sales Performance",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/richardson-sales-performance/jobs/program-manager-us",
+   "posted": "2026-12-09T20:48:57Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Implementation Manager",
+    "Project Manager",
+    "Client Services Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jcjsgzlxd6ozj7zuvdbnqesqno7t",
+   "addedAt": "2026-12-09T21:27:03Z"
+  },
+  {
+   "id": "himalayas-spinquest-release-live-operations-manager",
+   "title": "Release & Live Operations Manager",
+   "company": "SpinQuest",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/spinquest/jobs/release-live-operations-manager",
+   "posted": "2026-12-09T18:50:23Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 130000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Release Manager",
+    "Release Operations Specialist",
+    "LiveOps Manager",
+    "Mobile Release Management",
+    "Technical Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ze94i8z7tooxesw8lxezzg8gewfw",
+   "addedAt": "2026-12-09T21:27:03Z"
+  },
+  {
+   "id": "himalayas-belden-inc-sap-project-analyst-test-management-cutover-planning-mid-level-remote-ca",
+   "title": "SAP Project Analyst - Test Management & Cutover Planning (Mid-level, remote) (Ca",
+   "company": "Belden, Inc",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/belden-inc/jobs/sap-project-analyst-test-management-cutover-planning-mid-level-remote-ca-7579796830",
+   "posted": "2026-12-09T16:59:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 101400,
+   "payMax": 152100,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Sap Analyst",
+    "Project Analyst",
+    "SAP Program Analyst",
+    "IT Project Manager",
+    "Test Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/5nb2c1tdg48ejhbxpwecyp6wtyn4",
+   "addedAt": "2026-12-09T21:27:03Z"
+  },
   {
    "id": "himalayas-sezzle-privacy-manager",
    "title": "Privacy Manager",
