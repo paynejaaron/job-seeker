@@ -1,5 +1,5 @@
 {
- "lastRefresh": "2026-12-09T17:49:42Z",
+ "lastRefresh": "2026-12-09T19:28:24Z",
  "sources": {
   "Himalayas": 1,
   "Remotive": 0,
@@ -29,6 +29,30 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/msn8v1zvo0nlp8wuupf8ev3axelq",
    "addedAt": "2026-12-09T17:49:42Z"
+  },
+  {
+   "id": "himalayas-pindrop-senior-security-governance-analyst",
+   "title": "Senior Security Governance Analyst",
+   "company": "Pindrop",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/pindrop/jobs/senior-security-governance-analyst",
+   "posted": "2026-12-09T16:56:27Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 105000,
+   "payMax": 127000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Security Governance Analyst",
+    "Risk and Compliance (GRC) Analyst",
+    "AI Governance Analyst",
+    "Security Compliance Analyst",
+    "GRC Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/3s71g0cdrvh8yahsxoz9w98k6vpz",
+   "addedAt": "2026-12-09T19:28:24Z"
   },
   {
    "id": "himalayas-artemis-connection-project-program-manager-with-experience-implementing-docebo-learning-management",
