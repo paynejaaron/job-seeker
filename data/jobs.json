@@ -1,11 +1,152 @@
 {
- "lastRefresh": "2026-12-10T18:43:49Z",
+ "lastRefresh": "2026-12-10T20:42:58Z",
  "sources": {
-  "Himalayas": 7,
+  "Himalayas": 8,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-zillow-communications-strategy-and-insights-manager",
+   "title": "Communications Strategy and Insights Manager",
+   "company": "Zillow",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/zillow/jobs/communications-strategy-and-insights-manager",
+   "posted": "2026-12-10T20:39:39Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 107200,
+   "payMax": 180200,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategy and Insights Manager",
+    "Communications Insights Manager",
+    "PR Analytics Manager",
+    "Corporate Communications Manager",
+    "Marketing Measurement Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-10T20:42:58Z"
+  },
+  {
+   "id": "himalayas-aurora-healthcare-philanthropy-governance-director",
+   "title": "Philanthropy Governance Director",
+   "company": "Aurora Healthcare",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aurora-healthcare/jobs/philanthropy-governance-director",
+   "posted": "2026-12-10T19:41:38Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 59,
+   "payMax": 88.5,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Governance Director",
+    "Director Of Philanthropy",
+    "Foundation Operations Director",
+    "Fundraising Strategy Director",
+    "Grantmaking Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ymfvspu9vcby7wuyoluj96p4irua",
+   "addedAt": "2026-12-10T20:42:58Z"
+  },
+  {
+   "id": "himalayas-onesource-virtual-sr-director-ai-strategy-enablement",
+   "title": "Sr. Director, AI Strategy & Enablement",
+   "company": "OneSource Virtual",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/onesource-virtual/jobs/sr-director-ai-strategy-enablement",
+   "posted": "2026-12-10T17:01:26Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "AI Strategy Director",
+    "Head Of AI Strategy",
+    "Director Of Artificial Intelligence",
+    "Director Of AI Transformation"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/5690q0xefn08zobszzkxf0yzdsg8",
+   "addedAt": "2026-12-10T20:42:58Z"
+  },
+  {
+   "id": "himalayas-ge-healthcare-cardiology-program-manager-strategy-growth",
+   "title": "Cardiology Program Manager- Strategy & Growth",
+   "company": "GE HealthCare",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ge-healthcare/jobs/cardiology-program-manager-strategy-growth",
+   "posted": "2026-12-10T16:48:38Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 145600,
+   "payMax": 218400,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Product Manager",
+    "Product Marketing Manager",
+    "Marketing Strategy Manager",
+    "Commercial Strategy Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/osoon1pewm898snf9jspqkt8eyyz",
+   "addedAt": "2026-12-10T20:42:58Z"
+  },
+  {
+   "id": "himalayas-bracco-director-human-resources-bracco-imaging-operations",
+   "title": "Director, Human Resources - Bracco Imaging Operations",
+   "company": "Bracco",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bracco/jobs/director-human-resources-bracco-imaging-operations",
+   "posted": "2026-12-10T16:29:17Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 200000,
+   "payMax": 220000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Human Resources Director",
+    "HR Director",
+    "HR Manager",
+    "HR Business Partner"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/nvmacys7cue5xayzyjfp11872jgm",
+   "addedAt": "2026-12-10T20:42:58Z"
+  },
+  {
+   "id": "himalayas-dekra-information-security-program-lead",
+   "title": "Information Security Program Lead",
+   "company": "DEKRA",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dekra/jobs/information-security-program-lead",
+   "posted": "2026-12-10T16:26:45Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 130000,
+   "payMax": 155000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Information Security Program Lead",
+    "Information Security Auditor",
+    "Auditor",
+    "Information Security Manager",
+    "Compliance Lead"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-10T20:42:58Z"
+  },
   {
    "id": "himalayas-transaction-network-services-project-manager",
    "title": "Project Manager",
@@ -31,6 +172,30 @@
    "addedAt": "2026-12-10T18:43:49Z"
   },
   {
+   "id": "himalayas-general-dynamics-information-technology-sr-medicaid-program-integrity-sme",
+   "title": "Sr. Medicaid Program Integrity SME",
+   "company": "General Dynamics Information Technology",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/sr-medicaid-program-integrity-sme",
+   "posted": "2026-12-10T16:06:13Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 97968,
+   "payMax": 132250,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Integrity Specialist",
+    "Healthcare Fraud Investigator",
+    "Medicaid Compliance",
+    "Healthcare Analytics Consultant",
+    "Medicaid Subject Matter Expert"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ohvfbvkyra12vuhjr53nbj4t1ets",
+   "addedAt": "2026-12-10T20:42:58Z"
+  },
+  {
    "id": "himalayas-onesource-virtual-project-manager-i",
    "title": "Project Manager I",
    "company": "OneSource Virtual",
@@ -51,6 +216,29 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/5690q0xefn08zobszzkxf0yzdsg8",
    "addedAt": "2026-12-10T18:43:49Z"
+  },
+  {
+   "id": "himalayas-med-metrix-director-transformation-services-revenue-integrity",
+   "title": "Director, Transformation Services - Revenue Integrity",
+   "company": "Med-Metrix",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/med-metrix/jobs/director-transformation-services-revenue-integrity-2737656782",
+   "posted": "2026-12-10T15:28:19Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Revenue Integrity Director",
+    "Revenue Cycle Director",
+    "Revenue Cycle Transformation Director",
+    "Healthcare Consulting Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ccvzd2iuzxmqve27gt58161n2ltv",
+   "addedAt": "2026-12-10T20:42:58Z"
   },
   {
    "id": "himalayas-aecom-project-manager-transmission-distribution",
