@@ -1,11 +1,127 @@
 {
- "lastRefresh": "2026-12-10T12:52:07Z",
+ "lastRefresh": "2026-12-10T15:07:52Z",
  "sources": {
-  "Himalayas": 16,
+  "Himalayas": 5,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-e4-health-audit-client-engagement-manager",
+   "title": "Audit & Client Engagement Manager",
+   "company": "e4.health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/e4-health/jobs/audit-client-engagement-manager",
+   "posted": "2026-12-10T15:05:34Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Audit Manager",
+    "Client Engagement Manager",
+    "Coding Audit Manager",
+    "Revenue Cycle Manager",
+    "Health Information Management Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/0r4e8cn4v15vj0k6rsj2jhhokv8a",
+   "addedAt": "2026-12-10T15:07:52Z"
+  },
+  {
+   "id": "himalayas-otsuka-pharmaceutical-director-medical-device-samd-project-manager",
+   "title": "Director, Medical Device (SaMD) Project Manager",
+   "company": "Otsuka Pharmaceutical",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/otsuka-pharmaceutical/jobs/director-medical-device-samd-project-manager",
+   "posted": "2026-12-10T14:52:01Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 186489,
+   "payMax": 278875,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Product Development",
+    "Medical Device Project Manager",
+    "Director Of Product Management",
+    "Regulatory Affairs Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/dijz9le68jju3uqx6xt3ogfcdtd5",
+   "addedAt": "2026-12-10T15:07:52Z"
+  },
+  {
+   "id": "himalayas-life360-staff-technical-program-manager-ai-native",
+   "title": "Staff Technical Program Manager (AI Native)",
+   "company": "Life360",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/life360/jobs/staff-technical-program-manager-ai-native",
+   "posted": "2026-12-10T14:18:20Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 112500,
+   "payMax": 209000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Program Manager",
+    "Program Manager",
+    "Technical Program Lead"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/xblykny75lt3pf5uwjt5m2dhi76w",
+   "addedAt": "2026-12-10T15:07:52Z"
+  },
+  {
+   "id": "himalayas-otsuka-pharmaceutical-senior-manager-it-compliance",
+   "title": "Senior Manager, IT Compliance",
+   "company": "Otsuka Pharmaceutical",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/otsuka-pharmaceutical/jobs/senior-manager-it-compliance",
+   "posted": "2026-12-10T13:04:01Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 134615,
+   "payMax": 201250,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Compliance Manager",
+    "GxP Compliance Manager",
+    "QA Manager",
+    "Validation Manager",
+    "IT Quality Assurance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/dijz9le68jju3uqx6xt3ogfcdtd5",
+   "addedAt": "2026-12-10T15:07:52Z"
+  },
+  {
+   "id": "himalayas-cavu-senior-project-manager",
+   "title": "Senior Project Manager",
+   "company": "CAVU",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cavu/jobs/senior-project-manager",
+   "posted": "2026-12-10T12:30:57Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 125000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Capital Projects Manager",
+    "Construction Project Manager",
+    "Owner'S Representative"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/pede8sbgt0exmspzgvdvuifvt149",
+   "addedAt": "2026-12-10T15:07:52Z"
+  },
   {
    "id": "himalayas-oruka-therapeutics-senior-associate-manager-cmc-project-management-operations",
    "title": "Senior Associate/Manager – CMC Project Management & Operations",
