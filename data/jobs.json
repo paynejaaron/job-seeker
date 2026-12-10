@@ -1,11 +1,104 @@
 {
- "lastRefresh": "2026-12-10T16:54:43Z",
+ "lastRefresh": "2026-12-10T18:43:49Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 7,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-transaction-network-services-project-manager",
+   "title": "Project Manager",
+   "company": "Transaction Network Services",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/transaction-network-services/jobs/project-manager-7754933344",
+   "posted": "2026-12-10T16:16:23Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 135000,
+   "payMax": 165000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "Technical Project Manager",
+    "Agile Project Manager",
+    "Delivery Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/zmpi6jza2b16811wn5yqg0lux9g4",
+   "addedAt": "2026-12-10T18:43:49Z"
+  },
+  {
+   "id": "himalayas-onesource-virtual-project-manager-i",
+   "title": "Project Manager I",
+   "company": "OneSource Virtual",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/onesource-virtual/jobs/project-manager-i",
+   "posted": "2026-12-10T15:33:02Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Coordinator",
+    "Implementation Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/5690q0xefn08zobszzkxf0yzdsg8",
+   "addedAt": "2026-12-10T18:43:49Z"
+  },
+  {
+   "id": "himalayas-aecom-project-manager-transmission-distribution",
+   "title": "Project Manager –Transmission & Distribution",
+   "company": "AECOM",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aecom/jobs/project-manager-transmission-distribution",
+   "posted": "2026-12-10T15:19:31Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 100000,
+   "payMax": 145000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Electrical Project Manager",
+    "Transmission Project Manager",
+    "Construction Project Manager",
+    "Engineering Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/2agpjxi3doq2kjfg733opcy1zvtz",
+   "addedAt": "2026-12-10T18:43:49Z"
+  },
+  {
+   "id": "himalayas-general-dynamics-information-technology-sr-scrum-master-project-manager",
+   "title": "Sr. Scrum Master/ Project Manager",
+   "company": "General Dynamics Information Technology",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/sr-scrum-master-project-manager",
+   "posted": "2026-12-10T15:12:28Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 119000,
+   "payMax": 161000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Scrum Master",
+    "Project Manager",
+    "Agile Program Manager",
+    "Technical Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ohvfbvkyra12vuhjr53nbj4t1ets",
+   "addedAt": "2026-12-10T18:43:49Z"
+  },
   {
    "id": "himalayas-e4-health-audit-client-engagement-manager",
    "title": "Audit & Client Engagement Manager",
@@ -54,6 +147,53 @@
    "addedAt": "2026-12-10T15:07:52Z"
   },
   {
+   "id": "himalayas-centurylink-lead-business-operations-manager-remote-us",
+   "title": "Lead Business Operations Manager (Remote, US)",
+   "company": "CenturyLink",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/centurylink/jobs/lead-business-operations-manager-remote-us",
+   "posted": "2026-12-10T14:27:49Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 82969,
+   "payMax": 121688,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Operations Manager",
+    "Business Operations Lead",
+    "Strategic Program Manager",
+    "Chief of Staff"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/osqrrufwljt595myhntnoip8puic",
+   "addedAt": "2026-12-10T18:43:49Z"
+  },
+  {
+   "id": "himalayas-bullfrog-ai-holdings-inc-project-manager-alliance-manager",
+   "title": "Project Manager / Alliance Manager",
+   "company": "BullFrog AI Holdings, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bullfrog-ai-holdings-inc/jobs/project-manager-alliance-manager",
+   "posted": "2026-12-10T14:20:27Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 130000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Alliance Manager",
+    "Life Science Project Manager",
+    "Client Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jgfamvb7lmhbpmxzd8x0ksttjte1",
+   "addedAt": "2026-12-10T18:43:49Z"
+  },
+  {
    "id": "himalayas-life360-staff-technical-program-manager-ai-native",
    "title": "Staff Technical Program Manager (AI Native)",
    "company": "Life360",
@@ -74,6 +214,28 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/xblykny75lt3pf5uwjt5m2dhi76w",
    "addedAt": "2026-12-10T15:07:52Z"
+  },
+  {
+   "id": "himalayas-american-express-company-manager-portfolio-management",
+   "title": "Manager - Portfolio Management",
+   "company": "American Express Company",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/american-express-company/jobs/manager-portfolio-management",
+   "posted": "2026-12-10T13:58:50Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Portfolio Manager",
+    "Program Manager",
+    "Project Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/raoajusonvlpv7iuekd9pe4fvjal",
+   "addedAt": "2026-12-10T18:43:49Z"
   },
   {
    "id": "himalayas-otsuka-pharmaceutical-senior-manager-it-compliance",
