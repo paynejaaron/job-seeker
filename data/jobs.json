@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-10T20:42:58Z",
+ "lastRefresh": "2026-12-10T22:35:50Z",
  "sources": {
-  "Himalayas": 8,
+  "Himalayas": 6,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-carlisle-companies-incorporated-strategic-accounts-program-manager-i-cam",
+   "title": "Strategic Accounts Program Manager I - CAM",
+   "company": "Carlisle Companies Incorporated",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/carlisle-companies-incorporated/jobs/strategic-accounts-program-manager-i-cam",
+   "posted": "2026-12-10T21:43:30Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Strategic Account Manager",
+    "Sales Operations Manager",
+    "Project Manager",
+    "Program Account Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ykpzldehjyfbhyklmp7gi8bvxkhi",
+   "addedAt": "2026-12-10T22:35:50Z"
+  },
   {
    "id": "himalayas-zillow-communications-strategy-and-insights-manager",
    "title": "Communications Strategy and Insights Manager",
@@ -31,6 +55,75 @@
    "addedAt": "2026-12-10T20:42:58Z"
   },
   {
+   "id": "himalayas-broadridge-senior-project-manager-tax-contract-remote",
+   "title": "Senior Project Manager - TAX (CONTRACT) REMOTE",
+   "company": "Broadridge",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/broadridge/jobs/senior-project-manager-tax-contract-remote",
+   "posted": "2026-12-10T20:36:33Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 110,
+   "payMax": 130,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Implementation Project Manager",
+    "SaaS Project Manager",
+    "Technical Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/3x152f6svvhk57yl1i5ue3lvvpl0",
+   "addedAt": "2026-12-10T22:35:50Z"
+  },
+  {
+   "id": "himalayas-amerisourcebergen-manager-enterprise-risk-management",
+   "title": "Manager, Enterprise Risk Management",
+   "company": "AmerisourceBergen",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/amerisourcebergen/jobs/manager-enterprise-risk-management",
+   "posted": "2026-12-10T20:36:01Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 76200,
+   "payMax": 119460,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Enterprise Risk Manager",
+    "Operational Risk Manager",
+    "Risk Management Manager",
+    "Risk And Compliance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/aq2w4r9cfozdwlhf6xnk1q4y5bmq",
+   "addedAt": "2026-12-10T22:35:50Z"
+  },
+  {
+   "id": "himalayas-empower-senior-project-manager-epw-strategic-initiatives",
+   "title": "Senior Project Manager - EPW Strategic Initiatives",
+   "company": "Empower",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/empower-com/jobs/senior-project-manager-epw-strategic-initiatives",
+   "posted": "2026-12-10T20:02:53Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 107800,
+   "payMax": 152275,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "IT Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/8qpevewx2nondxcde3mmvnxvqzzn",
+   "addedAt": "2026-12-10T22:35:50Z"
+  },
+  {
    "id": "himalayas-aurora-healthcare-philanthropy-governance-director",
    "title": "Philanthropy Governance Director",
    "company": "Aurora Healthcare",
@@ -53,6 +146,53 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ymfvspu9vcby7wuyoluj96p4irua",
    "addedAt": "2026-12-10T20:42:58Z"
+  },
+  {
+   "id": "himalayas-alight-solutions-technology-transformation-program-manager-virtual",
+   "title": "Technology Transformation Program Manager - Virtual",
+   "company": "Alight Solutions",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/alight-solutions/jobs/technology-transformation-program-manager-virtual",
+   "posted": "2026-12-10T19:21:31Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 145000,
+   "payMax": 168000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technology Transformation Program Manager",
+    "IT Program Manager",
+    "Technical Program Manager",
+    "Enterprise Transformation Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ce1gjdqbxsxetvgkt7rr3qk6mpd1",
+   "addedAt": "2026-12-10T22:35:50Z"
+  },
+  {
+   "id": "himalayas-kinetix-cybersecurity-and-compliance-manager",
+   "title": "Cybersecurity and Compliance Manager",
+   "company": "Kinetix",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/kinetix/jobs/cybersecurity-and-compliance-manager-3053649785",
+   "posted": "2026-12-10T19:01:38Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 120000,
+   "payMax": 120000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Cybersecurity and Compliance",
+    "Security Compliance Manager",
+    "Information Security Compliance Manager",
+    "Cybersecurity Governance Risk and Compliance Manager",
+    "Security Risk Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/kyizkzy715td9onboneg8r6snnml",
+   "addedAt": "2026-12-10T22:35:50Z"
   },
   {
    "id": "himalayas-onesource-virtual-sr-director-ai-strategy-enablement",
