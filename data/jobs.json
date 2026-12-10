@@ -1,11 +1,149 @@
 {
- "lastRefresh": "2026-12-10T06:02:35Z",
+ "lastRefresh": "2026-12-10T08:26:39Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 6,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-solv-energy-hv-assistant-preconstruction-project-manager",
+   "title": "HV Assistant Preconstruction Project Manager",
+   "company": "SOLV Energy",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/solv-energy/jobs/hv-assistant-preconstruction-project-manager",
+   "posted": "2026-12-10T07:45:13Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 99960,
+   "payMax": 124950,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Pre Construction Manager",
+    "Construction Project Manager",
+    "Electrical Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/sxmkui79dn090bl16nltct3gsza2",
+   "addedAt": "2026-12-10T08:26:39Z"
+  },
+  {
+   "id": "himalayas-metrea-head-of-special-training-and-operations",
+   "title": "Head of Special Training and Operations",
+   "company": "Metrea",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/metrea/jobs/head-of-special-training-and-operations",
+   "posted": "2026-12-10T07:34:46Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 180000,
+   "payMax": 230000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director of Operations",
+    "Head of Operations"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/88th14u5svh4po8fstqkkdinrsrt",
+   "addedAt": "2026-12-10T08:26:39Z"
+  },
+  {
+   "id": "himalayas-geha-health-pharmacy-benefit-strategy-operations-advisor",
+   "title": "Pharmacy Benefit Strategy & Operations Advisor",
+   "company": "GEHA Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/geha-health/jobs/pharmacy-benefit-strategy-operations-advisor",
+   "posted": "2026-12-10T06:41:47Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 130310,
+   "payMax": 164850,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Pharmacy Benefit Advisor",
+    "Pharmacy Operations Specialist",
+    "Healthcare Operations Analyst",
+    "Utilization Management Specialist",
+    "Pharmacy Program Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/7888j3e5r9gz34hns6bsuvubkpy9",
+   "addedAt": "2026-12-10T08:26:39Z"
+  },
+  {
+   "id": "himalayas-revamp-engineering-inc-program-manager",
+   "title": "Program Manager",
+   "company": "Revamp Engineering, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/revamp-engineering-inc/jobs/program-manager",
+   "posted": "2026-12-10T05:22:44Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Technical Program Manager",
+    "Project Manager",
+    "Product Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/y83jxvohad9ncks7g9zliqjevfct",
+   "addedAt": "2026-12-10T08:26:39Z"
+  },
+  {
+   "id": "himalayas-otsuka-pharmaceutical-associate-director-risk-based-quality-management-rbqm",
+   "title": "Associate Director, Risk Based Quality Management (RBQM)",
+   "company": "Otsuka Pharmaceutical",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/otsuka-pharmaceutical/jobs/associate-director-risk-based-quality-management-rbqm",
+   "posted": "2026-12-10T04:47:09Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 169222,
+   "payMax": 253000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Quality Assurance Director",
+    "Clinical Operations Director",
+    "Risk Management Director",
+    "Clinical Quality Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/dijz9le68jju3uqx6xt3ogfcdtd5",
+   "addedAt": "2026-12-10T08:26:39Z"
+  },
+  {
+   "id": "himalayas-nimble-solutions-transformation-project-manager",
+   "title": "Transformation Project Manager",
+   "company": "Nimble Solutions",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nimblercm/jobs/transformation-project-manager",
+   "posted": "2026-12-10T04:36:28Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Transformation Project Manager",
+    "Project Manager",
+    "Program Manager",
+    "PMO Manager",
+    "Transformation Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/p58l30e96y70m9omzu55621vnr1q",
+   "addedAt": "2026-12-10T08:26:39Z"
+  },
   {
    "id": "himalayas-mercury-insurance-sr-project-manager-agency-engagement",
    "title": "Sr Project Manager, Agency Engagement",
