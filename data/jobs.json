@@ -1,11 +1,105 @@
 {
- "lastRefresh": "2026-12-11T04:57:50Z",
+ "lastRefresh": "2026-12-11T06:56:19Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 7,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-fhi-360-senior-program-officer-global-health-security",
+   "title": "Senior Program Officer, Global Health Security",
+   "company": "FHI 360",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/fhi-360/jobs/senior-program-officer-global-health-security",
+   "posted": "2026-12-11T05:31:54Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 74000,
+   "payMax": 102000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Officer",
+    "Project Manager",
+    "Global Health Program Manager",
+    "Health Program Officer",
+    "International Development Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/7xrq0i0ofj3tjpjfjvd7wn89t7th",
+   "addedAt": "2026-12-11T06:56:19Z"
+  },
+  {
+   "id": "himalayas-wevote-chief-of-staff-political-data-1",
+   "title": "Chief of Staff - Political Data 1",
+   "company": "WeVote",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/wevote/jobs/chief-of-staff-political-data-1",
+   "posted": "2026-12-11T04:53:08Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Political Data Director",
+    "Political Strategy Director",
+    "Program Strategy Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/xcjgt35nyu2lieuj7x3b4ztl0m6u",
+   "addedAt": "2026-12-11T06:56:19Z"
+  },
+  {
+   "id": "himalayas-wevote-project-manager-human-resources-1",
+   "title": "Project Manager, Human Resources 1",
+   "company": "WeVote",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/wevote/jobs/project-manager-human-resources-1",
+   "posted": "2026-12-11T04:30:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Human Resources Project Manager",
+    "HR Project Manager",
+    "Volunteer Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/xcjgt35nyu2lieuj7x3b4ztl0m6u",
+   "addedAt": "2026-12-11T06:56:19Z"
+  },
+  {
+   "id": "himalayas-ahead-senior-project-manager-servicenow",
+   "title": "Senior Project Manager - ServiceNow",
+   "company": "AHEAD",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ahead/jobs/senior-project-manager-servicenow",
+   "posted": "2026-12-11T03:26:22Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 140000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Technical Project Manager",
+    "IT Project Manager",
+    "ServiceNow Project Manager",
+    "Agile Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/sc2hy6b0gpn5faimowb6apgbrm0t",
+   "addedAt": "2026-12-11T06:56:19Z"
+  },
   {
    "id": "himalayas-guidehouse-senior-fiar-it-system-audit-compliance-sme",
    "title": "Senior FIAR IT System Audit Compliance SME",
@@ -51,6 +145,29 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ou651tnrou0hloqc6opsb0ggreuu",
    "addedAt": "2026-12-11T03:00:51Z"
+  },
+  {
+   "id": "himalayas-centene-corporation-senior-manager-strategic-initiatives",
+   "title": "Senior Manager, Strategic Initiatives",
+   "company": "Centene Corporation",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/centene-corporation/jobs/senior-manager-strategic-initiatives-5874993108",
+   "posted": "2026-12-11T02:31:26Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 87700,
+   "payMax": 157800,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Initiatives Manager",
+    "Project Manager",
+    "Program Manager",
+    "Business Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/tjx15wvbp0qhex64zscq23xzg6ct",
+   "addedAt": "2026-12-11T06:56:19Z"
   },
   {
    "id": "himalayas-us-pharmacopeia-manager-verifications-program-remote",
@@ -101,6 +218,30 @@
    "addedAt": "2026-12-11T03:00:51Z"
   },
   {
+   "id": "himalayas-pfizer-senior-manager-imb-business-operations",
+   "title": "Senior Manager, IMB Business Operations",
+   "company": "Pfizer",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/pfizer/jobs/senior-manager-imb-business-operations",
+   "posted": "2026-12-11T02:10:42Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 124400,
+   "payMax": 207400,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Sales Operations Manager",
+    "Business Operations Manager",
+    "Commercial Operations Manager",
+    "Field Operations Manager",
+    "Operations Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4p1zcb3yaifowunau7gje9ktjwtu",
+   "addedAt": "2026-12-11T06:56:19Z"
+  },
+  {
    "id": "himalayas-genworth-security-grc-analyst",
    "title": "Security GRC Analyst",
    "company": "Genworth",
@@ -123,6 +264,29 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/12510u3u5hvk1r4s1g7k8116h2s9",
    "addedAt": "2026-12-11T03:00:51Z"
+  },
+  {
+   "id": "himalayas-verve-group-chief-of-staff-to-the-president-m-f-d",
+   "title": "Chief of Staff to the President (m/f/d)",
+   "company": "Verve Group",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/verve-group/jobs/chief-of-staff-to-the-president-m-f-d",
+   "posted": "2026-12-11T01:42:22Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 120000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Corporate Development Manager",
+    "Business Development Director",
+    "Strategy Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/2znykbv7665n65im5kr3w40dfejk",
+   "addedAt": "2026-12-11T06:56:19Z"
   },
   {
    "id": "himalayas-the-cigna-group-legal-compliance-manager-enterprise-privacy",
