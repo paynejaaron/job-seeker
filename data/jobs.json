@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-11T18:38:03Z",
+ "lastRefresh": "2026-12-11T20:40:54Z",
  "sources": {
-  "Himalayas": 14,
+  "Himalayas": 8,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -221,6 +221,77 @@
    "addedAt": "2026-12-11T18:38:03Z"
   },
   {
+   "id": "himalayas-archergrey-senior-plm-project-manager",
+   "title": "Senior PLM Project Manager",
+   "company": "ArcherGrey",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/archergrey/jobs/senior-plm-project-manager",
+   "posted": "2026-12-11T16:28:16Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "PLM Project Manager",
+    "Technical Project Manager",
+    "Program Manager",
+    "PLM Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/z2wl1hm8kyrnpzyyn6yehrx0yv7g",
+   "addedAt": "2026-12-11T20:40:54Z"
+  },
+  {
+   "id": "himalayas-mainspring-energy-staff-operations-program-manager-change-implementation",
+   "title": "Staff Operations Program Manager, Change Implementation",
+   "company": "Mainspring Energy",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/mainspring-energy/jobs/staff-operations-program-manager-change-implementation",
+   "posted": "2026-12-11T15:40:51Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 156000,
+   "payMax": 184000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Program Manager",
+    "Manufacturing Program Management",
+    "Change Implementation Program Manager",
+    "NPI Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/hllffj535gxf1iexclzk18jjqwla",
+   "addedAt": "2026-12-11T20:40:54Z"
+  },
+  {
+   "id": "himalayas-sargent-lundy-project-manager-clean-energy-consultant",
+   "title": "Project Manager -- Clean Energy Consultant",
+   "company": "Sargent & Lundy",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/sargent-lundy/jobs/project-manager-clean-energy-consultant",
+   "posted": "2026-12-11T15:40:13Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 145310,
+   "payMax": 222001,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Renewable Energy Project Manager",
+    "Power Generation Project Manager",
+    "Energy Consultant",
+    "Engineering Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/m7lxor8x0s4efte0xx7bifjt397t",
+   "addedAt": "2026-12-11T20:40:54Z"
+  },
+  {
    "id": "himalayas-walmart-internal-senior-manager-supply-chain-management-technology-operations",
    "title": "Senior Manager, Supply Chain Management - Technology Operations",
    "company": "Walmart - Internal",
@@ -290,6 +361,30 @@
    "addedAt": "2026-12-11T18:38:03Z"
   },
   {
+   "id": "himalayas-capio-group-project-manager-delivery-lead",
+   "title": "Project Manager/Delivery Lead",
+   "company": "Capio Group",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/capio-group/jobs/project-manager-delivery-lead",
+   "posted": "2026-12-11T14:20:23Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 135000,
+   "payMax": 145000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Delivery Lead",
+    "IT Project Manager",
+    "Technical Project Manager",
+    "Implementation Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/5z4ik69899lxymoc8u6g5ujsmdch",
+   "addedAt": "2026-12-11T20:40:54Z"
+  },
+  {
    "id": "himalayas-med-metrix-vice-president-transformation-services-coding-cdi",
    "title": "Vice President, Transformation Services - Coding & CDI",
    "company": "Med-Metrix",
@@ -312,6 +407,29 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ccvzd2iuzxmqve27gt58161n2ltv",
    "addedAt": "2026-12-11T18:38:03Z"
+  },
+  {
+   "id": "himalayas-ylopo-llc-strategic-client-success-manager",
+   "title": "Strategic Client Success Manager",
+   "company": "Ylopo, LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ylopo-llc/jobs/strategic-client-success-manager",
+   "posted": "2026-12-11T14:00:43Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 70000,
+   "payMax": 80000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Customer Success Manager",
+    "Account Manager",
+    "Strategic Account Manager",
+    "Customer Success Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/3hcq9pfy6ghgk3pa9d3n2dj7alj0",
+   "addedAt": "2026-12-11T20:40:54Z"
   },
   {
    "id": "himalayas-johnson-johnson-senior-regulatory-affairs-program-lead-software-integration-ottava",
@@ -381,6 +499,29 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/z2728dr2a5q8x94ygafcf8ngpmvv",
    "addedAt": "2026-12-11T18:38:03Z"
+  },
+  {
+   "id": "himalayas-aledade-senior-integration-project-manager",
+   "title": "Senior Integration Project Manager",
+   "company": "Aledade",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aledade/jobs/senior-integration-project-manager",
+   "posted": "2026-12-11T13:50:39Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Integration Project Manager",
+    "Technical Project Manager",
+    "Healthcare IT Project Manager",
+    "Implementation Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/j22e2jalbeaoet2dn4rvrnthuc6v",
+   "addedAt": "2026-12-11T20:40:54Z"
   },
   {
    "id": "himalayas-lumeris-director-of-risk-adjustment",
@@ -475,6 +616,51 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/1wgt9k2wnz96ko21kdf196e9lp57",
    "addedAt": "2026-12-11T14:59:51Z"
+  },
+  {
+   "id": "himalayas-consensus-cloud-solutions-inc-network-operations-program-manager",
+   "title": "Network Operations Program Manager",
+   "company": "Consensus Cloud Solutions, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/consensus-cloud-solutions-inc/jobs/network-operations-program-manager",
+   "posted": "2026-12-11T13:29:26Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 175000,
+   "payMax": 185000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "IT Program Manager",
+    "Project Manager",
+    "Project Management Office Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/bt0f8yns3aqy8yeza7p52n60i52i",
+   "addedAt": "2026-12-11T20:40:54Z"
+  },
+  {
+   "id": "himalayas-american-express-company-senior-manager-digital-product-operations",
+   "title": "Senior Manager - Digital Product Operations",
+   "company": "American Express Company",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/american-express-company/jobs/senior-manager-digital-product-operations",
+   "posted": "2026-12-11T13:26:46Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Product Manager",
+    "Digital Product Manager",
+    "Product Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/raoajusonvlpv7iuekd9pe4fvjal",
+   "addedAt": "2026-12-11T20:40:54Z"
   },
   {
    "id": "himalayas-minuteman-security-life-safety-program-manager",
