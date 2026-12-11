@@ -1,11 +1,80 @@
 {
- "lastRefresh": "2026-12-11T09:13:06Z",
+ "lastRefresh": "2026-12-11T10:58:46Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 5,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-diversified-director-global-program-management",
+   "title": "Director, Global Program Management",
+   "company": "Diversified",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/diversified/jobs/director-global-program-management",
+   "posted": "2026-12-11T06:49:16Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 175000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Management Director",
+    "Program Director",
+    "Project Management Director",
+    "Director Of Program Management"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-11T10:58:46Z"
+  },
+  {
+   "id": "himalayas-200510503z-thermo-fisher-scientific-pte-ltd-program-manager-iii-mass-spec",
+   "title": "Program Manager III, Mass Spec",
+   "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/program-manager-iii-mass-spec",
+   "posted": "2026-12-11T06:32:34Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Project Manager",
+    "Laboratory Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "addedAt": "2026-12-11T10:58:46Z"
+  },
+  {
+   "id": "himalayas-solventum-procurement-project-initiatives-manager",
+   "title": "Procurement Project Initiatives Manager",
+   "company": "Solventum",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/solventum/jobs/procurement-project-initiatives-manager-1715059965",
+   "posted": "2026-12-11T06:29:28Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 163200,
+   "payMax": 224400,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Procurement Project Manager",
+    "Procurement Initiatives Manager",
+    "Strategic Sourcing Manager",
+    "Supply Chain Project Manager",
+    "Procurement Transformation"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/6zqvqfjvlqayt0ctuejqbu27dqli",
+   "addedAt": "2026-12-11T10:58:46Z"
+  },
   {
    "id": "himalayas-fhi-360-senior-program-officer-global-health-security",
    "title": "Senior Program Officer, Global Health Security",
@@ -75,6 +144,52 @@
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/xcjgt35nyu2lieuj7x3b4ztl0m6u",
    "addedAt": "2026-12-11T06:56:19Z"
+  },
+  {
+   "id": "himalayas-ayla-networks-head-of-information-security-and-compliance",
+   "title": "Head of Information Security and Compliance",
+   "company": "Ayla Networks",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ayla-networks/jobs/head-of-information-security-and-compliance",
+   "posted": "2026-12-11T04:20:11Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Information Security Director",
+    "Head of Information Security",
+    "Cybersecurity Compliance Director",
+    "Director Of Information Security Governance"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/psdog3nthduqyu3bgmxflyn8mzt2",
+   "addedAt": "2026-12-11T10:58:46Z"
+  },
+  {
+   "id": "himalayas-city-of-hope-vp-chief-privacy-officer",
+   "title": "VP, Chief Privacy Officer",
+   "company": "City of Hope",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/city-of-hope/jobs/vp-chief-privacy-officer",
+   "posted": "2026-12-11T04:16:56Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief Privacy Officer",
+    "Privacy Officer",
+    "Healthcare Privacy Counsel",
+    "Data Privacy Executive"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/9pm1p7f22wahq4tb803h136avt9p",
+   "addedAt": "2026-12-11T10:58:46Z"
   },
   {
    "id": "himalayas-ahead-senior-project-manager-servicenow",
