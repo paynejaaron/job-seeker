@@ -1,11 +1,744 @@
 {
- "lastRefresh": "2026-12-12T00:18:19Z",
+ "lastRefresh": "2026-12-12T02:57:52Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 30,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-jerry-senior-associate-business-operations-growth-stage-startup",
+   "title": "Senior Associate, Business Operations (growth-stage startup)",
+   "company": "Jerry",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/jerry/jobs/senior-associate-business-operations-growth-stage-startup-6040388929",
+   "posted": "2026-12-12T02:55:08Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 140000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Startup Operations Associate",
+    "Business Operations",
+    "Operations",
+    "Business Operations Manager",
+    "Operations Associate",
+    "Head of Business Operations"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/x6cqdny38zc2z6et7tnkj9zaocdr",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-live-nation-international-program-manager-fraud",
+   "title": "Program Manager - Fraud",
+   "company": "Live Nation International",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/live-nation-international/jobs/program-manager-fraud",
+   "posted": "2026-12-12T02:39:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 80000,
+   "payMax": 100000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Fraud Prevention Program Manager",
+    "Payment Risk Program Manager",
+    "Risk Management Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-lighthouse-project-manager-client-services-pst-hours",
+   "title": "Project Manager, Client Services (PST hours)",
+   "company": "Lighthouse",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lighthousehq/jobs/project-manager-client-services-pst-hours",
+   "posted": "2026-12-12T02:31:10Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 98000,
+   "payMax": 115000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "EDiscovery Project Manager",
+    "Litigation Project Manager",
+    "Client Services Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/70pat1wi9f6l5cq8tvb4bk927coc",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-lighthouse-project-manager-client-services-thursday-sunday",
+   "title": "Project Manager, Client Services (Thursday - Sunday)",
+   "company": "Lighthouse",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lighthousehq/jobs/project-manager-client-services-thursday-sunday",
+   "posted": "2026-12-12T02:13:23Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 98000,
+   "payMax": 115000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "EDiscovery Project Manager",
+    "Legal Project Manager",
+    "Client Services Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/70pat1wi9f6l5cq8tvb4bk927coc",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-focus-lab-project-manager-6-month-contract-to-hire",
+   "title": "Project Manager (6-Month Contract-to-Hire)",
+   "company": "Focus Lab",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/focus-lab/jobs/project-manager-6-month-contract-to-hire",
+   "posted": "2026-12-12T02:10:52Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Project Coordinator"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-unisys-information-assurance-analyst-rmf-ato-federal-civilian",
+   "title": "Information Assurance Analyst (RMF/ATO) - Federal Civilian",
+   "company": "Unisys",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/unisys/jobs/information-assurance-analyst-rmf-ato-federal-civilian",
+   "posted": "2026-12-12T02:04:33Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 115000,
+   "payMax": 150000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Cyber Information Assurance Analyst",
+    "Cybersecurity Analyst",
+    "Security Compliance Analyst",
+    "IT Security Analyst",
+    "Risk Management Framework Specialist"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/tvodr1qvq9ezjhid8y92433294li",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-appen-butler-hill-inc-strategic-project-lead-multimodal-ai-united-states",
+   "title": "Strategic Project Lead - Multimodal AI (United States)",
+   "company": "Appen Butler Hill Inc",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/appen/jobs/strategic-project-lead-multimodal-ai-united-states-61587127",
+   "posted": "2026-12-12T02:00:17Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 170000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "AI Project Manager",
+    "AI Program Manager",
+    "Data Operations Manager",
+    "Multimodal AI Project Lead"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/sltoutgw86l7gayagrkmozr1cnha",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-imprint-senior-compliance-advisor",
+   "title": "Senior Compliance Advisor",
+   "company": "Imprint",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/imprint/jobs/senior-compliance-advisor-1414508972",
+   "posted": "2026-12-12T01:58:35Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 200000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Advisor",
+    "Compliance Consultant",
+    "Compliance Manager",
+    "Senior Compliance Professional",
+    "Compliance Specialist",
+    "Compliance Officer"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/afs32bo48mdjzlk155t5l5uqc5r0",
+   "leave": "Paid parental leave · 20 wks",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-funnel-leasing-manager-governance-risk-compliance",
+   "title": "Manager, Governance, Risk & Compliance",
+   "company": "Funnel Leasing",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/funnel-leasing/jobs/manager-governance-risk-compliance",
+   "posted": "2026-12-12T01:57:58Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Governance Risk And Compliance Manager",
+    "GRC Manager",
+    "Compliance Manager",
+    "Risk Manager",
+    "IT Compliance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/zsfd3tf9weetdkyt0gefzsplqjh0",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-leidos-senior-project-manager-enterprise-endpoint-network-migrations",
+   "title": "Senior Project Manager-Enterprise Endpoint & Network Migrations",
+   "company": "Leidos",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/leidos/jobs/senior-project-manager-enterprise-endpoint-network-migrations",
+   "posted": "2026-12-12T01:54:05Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 119850,
+   "payMax": 216200,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "IT Project Manager",
+    "Migration Program Manager",
+    "Infrastructure Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/xvs9cfj7xl5w40ttgh25x1hxg46b",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-stride-inc-school-operations-analyst",
+   "title": "School Operations Analyst",
+   "company": "Stride, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/stride-inc/jobs/school-operations-analyst",
+   "posted": "2026-12-12T01:37:26Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 45516,
+   "payMax": 58000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "School Operations Analyst",
+    "School Operations Support",
+    "Enrollment Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/b1nqvs3n10vajja1h77odvr1fxw8",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-assurant-strategic-sourcing-manager-it-professional-services",
+   "title": "Strategic Sourcing Manager – IT Professional Services",
+   "company": "Assurant",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/assurant/jobs/strategic-sourcing-manager-it-professional-services",
+   "posted": "2026-12-12T01:36:27Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 88000,
+   "payMax": 147000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Sourcing Manager",
+    "IT Procurement Manager",
+    "Sourcing Manager",
+    "Category Manager",
+    "Supplier Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/n6fdbge14yaym0lxew3yl50q2tbe",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-wesco-project-manager-ii-grid-services",
+   "title": "Project Manager II (Grid Services)",
+   "company": "Wesco",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/wesco/jobs/project-manager-ii-grid-services",
+   "posted": "2026-12-12T01:35:39Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Technical Project Manager",
+    "Engineering Project Manager",
+    "Project Management Specialist"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/bzrpoccb3wk0xhxqxyjx8fscmw0i",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-sumitomo-pharma-america-smpa-associate-director-risk-based-quality-management-oncology",
+   "title": "Associate Director, Risk Based Quality Management, Oncology",
+   "company": "Sumitomo Pharma America (SMPA)",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/sumitomo-pharma-america-smpa/jobs/associate-director-risk-based-quality-management-oncology",
+   "posted": "2026-12-12T01:34:39Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 149600,
+   "payMax": 187000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Clinical Quality Director",
+    "Clinical Data Management Director",
+    "Clinical Operations Director",
+    "Clinical Research Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/zss6d43z1c3r1v3m6ggct9p5tqba",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-volga-partners-china-and-russia-corporate-regulatory-legal-specialist-sme-ai-evaluator",
+   "title": "China and Russia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator",
+   "company": "Volga Partners",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/volga-partners/jobs/china-and-russia-corporate-regulatory-legal-specialist-sme-ai-evaluator",
+   "posted": "2026-12-12T01:31:32Z",
+   "family": "grc",
+   "type": "contract",
+   "payMin": 35,
+   "payMax": 45,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Corporate Lawyer",
+    "Corporate Counsel",
+    "Regulatory Counsel",
+    "Compliance Counsel",
+    "Legal Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/xwgsge3p7jbvbu6h1xlg91y9mxph",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-afl-ehs-manager-wireless-operations",
+   "title": "EHS Manager - Wireless Operations",
+   "company": "AFL",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/afl/jobs/ehs-manager-wireless-operations",
+   "posted": "2026-12-12T01:27:29Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "EHS Manager",
+    "Environmental Health And Safety Manager",
+    "Safety Manager",
+    "Field Safety Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/5mmgf2uy8gmt0vn845yqk4kdfz3v",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-ge-vernova-senior-heavy-duty-power-customer-portfolio-manager-cs",
+   "title": "Senior Heavy Duty Power-Customer Portfolio Manager CS",
+   "company": "GE Vernova",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ge-vernova/jobs/senior-heavy-duty-power-customer-portfolio-manager-cs-409124223",
+   "posted": "2026-12-12T01:27:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 119600,
+   "payMax": 199400,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Contract Performance Management",
+    "Customer Account Portfolio Manager",
+    "Outage Management",
+    "Project Manager",
+    "Account Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/a6uhyybu4nq9a266pw45omhxui7w",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-aledade-integration-project-manager",
+   "title": "Integration Project Manager",
+   "company": "Aledade",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aledade/jobs/integration-project-manager",
+   "posted": "2026-12-12T01:25:21Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Integration Project Manager",
+    "Healthcare Interoperability Project Manager",
+    "Technical Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/j22e2jalbeaoet2dn4rvrnthuc6v",
+   "leave": "Paid parental leave · 12 wks",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-jerry-senior-compliance-lead-insurance-operations",
+   "title": "Senior Compliance Lead, Insurance Operations",
+   "company": "Jerry",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/jerry/jobs/senior-compliance-lead-insurance-operations-4942024449",
+   "posted": "2026-12-12T01:18:01Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 70000,
+   "payMax": 100000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Insurance Operations Compliance Lead",
+    "Insurance Compliance Manager",
+    "Insurance Compliance Analyst",
+    "Risk and Compliance Lead",
+    "Regulatory Compliance Lead",
+    "Compliance Lead"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/x6cqdny38zc2z6et7tnkj9zaocdr",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-imprint-senior-engineering-manager-risk-engineering",
+   "title": "Senior Engineering Manager, Risk Engineering",
+   "company": "Imprint",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/imprint/jobs/senior-engineering-manager-risk-engineering-5450938376",
+   "posted": "2026-12-12T00:42:39Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 220000,
+   "payMax": 235000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Risk Engineering Manager",
+    "Engineering Manager",
+    "Software Engineering Manager",
+    "Director of Engineering"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/afs32bo48mdjzlk155t5l5uqc5r0",
+   "leave": "Paid parental leave · 20 wks",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-jerry-senior-manager-business-operations-growth-stage-startup",
+   "title": "Senior Manager, Business Operations (growth-stage startup)",
+   "company": "Jerry",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/jerry/jobs/senior-manager-business-operations-growth-stage-startup-9225274730",
+   "posted": "2026-12-12T00:37:42Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 200000,
+   "payMax": 230000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Manager Business Operations and Growth",
+    "BizOps and Growth Manager",
+    "Operations Manager (Growth Track)",
+    "Business Operations",
+    "Business Operations Manager",
+    "Head of Business Operations"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/x6cqdny38zc2z6et7tnkj9zaocdr",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-walmart-internal-usa-senior-manager-operations-enterprise-integration-wmc-international",
+   "title": "(USA) Senior Manager, Operations (Enterprise Integration, WMC International)",
+   "company": "Walmart - Internal",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/usa-senior-manager-operations-enterprise-integration-wmc-international",
+   "posted": "2026-12-12T00:26:41Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 108000,
+   "payMax": 216000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Manager",
+    "Enterprise Integrations Manager",
+    "Business Operations Manager",
+    "Program Management Director"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-generation-uk-ireland-program-manager-learner-success-coaching-learning-teaching-12-month-full",
+   "title": "Program Manager, Learner Success & Coaching (Learning & Teaching) (12-month Full",
+   "company": "Generation UK & Ireland",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/generation/jobs/program-manager-learner-success-coaching-learning-teaching-12-month-full",
+   "posted": "2026-12-12T00:23:46Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 75000,
+   "payMax": 92000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Learning Program Manager",
+    "Workforce Program Manager",
+    "Training Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-healthedge-program-manager",
+   "title": "Program Manager",
+   "company": "HealthEdge",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/healthedge/jobs/program-manager",
+   "posted": "2026-12-12T00:10:43Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 130000,
+   "payMax": 155000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Project Manager",
+    "Project Management Office Manager",
+    "Healthcare Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/5hnlxbjvj8npksbjyrex6zqb197e",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-appen-butler-hill-inc-strategic-project-lead-ai-post-training-united-states",
+   "title": "Strategic Project Lead - AI Post-Training (United States)",
+   "company": "Appen Butler Hill Inc",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/appen/jobs/strategic-project-lead-ai-post-training-united-states-3478659181",
+   "posted": "2026-12-11T23:58:18Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 170000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Project Manager",
+    "AI Program Manager",
+    "Delivery Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/sltoutgw86l7gayagrkmozr1cnha",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-compound-growth-marketing-program-manager-paid-search",
+   "title": "Program Manager, Paid Search",
+   "company": "Compound Growth Marketing",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/compound-growth-marketing/jobs/program-manager-paid-search",
+   "posted": "2026-12-11T23:46:46Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 75000,
+   "payMax": 95000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Marketing Program Manager",
+    "Paid Search Manager",
+    "Performance Marketing Manager",
+    "Digital Marketing Manager",
+    "PPC Specialist"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/rob8uwjpymc7wnob1evovdpq7prb",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-digi-international-companies-strategic-sourcing-manager-memory-remote-us-or-hopkins-mn-preferred",
+   "title": "Strategic Sourcing Manager - Memory (Remote US or Hopkins MN preferred)",
+   "company": "Digi International Companies",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/digi-international-companies/jobs/strategic-sourcing-manager-memory-remote-us-or-hopkins-mn-preferred",
+   "posted": "2026-12-11T23:45:51Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 95000,
+   "payMax": 149000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Sourcing Manager",
+    "Sourcing Manager",
+    "Procurement Manager",
+    "Supply Chain Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/cfqba1niq6fqg6uiruurtdg1bwya",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-centene-corporation-compliance-officer-new-hampshire",
+   "title": "Compliance Officer - New Hampshire",
+   "company": "Centene Corporation",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/centene-corporation/jobs/compliance-officer-new-hampshire",
+   "posted": "2026-12-11T23:35:05Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 107700,
+   "payMax": 199300,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Officer",
+    "Compliance Manager",
+    "Healthcare Compliance Officer",
+    "Regulatory Compliance Manager",
+    "Compliance Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/tjx15wvbp0qhex64zscq23xzg6ct",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-execrecruitment-grc-ai-risk-and-compliance-analyst",
+   "title": "GRC AI Risk and Compliance Analyst",
+   "company": "ExecRecruitment",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/execrecruitment/jobs/grc-ai-risk-and-compliance-analyst",
+   "posted": "2026-12-11T22:35:36Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "GRC Analyst",
+    "Cybersecurity Risk Analyst",
+    "Compliance Analyst",
+    "AI Risk Analyst",
+    "Security Compliance Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/m6mc8b5la5cnkfa4j1xlieus0axj",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
+  {
+   "id": "himalayas-second-sight-systems-lead-strategic-execution",
+   "title": "Lead, Strategic Execution",
+   "company": "Second Sight Systems",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/second-sight-systems/jobs/lead-strategic-execution",
+   "posted": "2026-12-11T22:34:14Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations and Strategy Leader",
+    "Program Manager",
+    "Chief of Staff",
+    "Strategic Planning Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/w2jhp8cuagdnashmigrz8mvbcl2s",
+   "leave": "",
+   "addedAt": "2026-12-12T02:57:52Z"
+  },
   {
    "id": "himalayas-ahead-servicenow-senior-program-delivery-manager",
    "title": "ServiceNow Senior Program Delivery Manager",
@@ -75,7 +808,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/znlp66so710zpa1emishtkrzbjmf",
-   "addedAt": "2026-12-11T22:27:15Z"
+   "addedAt": "2026-12-11T22:27:15Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-lyric-inc-senior-engagement-manager",
@@ -234,7 +968,8 @@
    ],
    "excerpt": "",
    "logo": "",
-   "addedAt": "2026-12-11T22:27:15Z"
+   "addedAt": "2026-12-11T22:27:15Z",
+   "leave": "Parental leave"
   },
   {
    "id": "himalayas-coventek-inc-ai-risk-and-compliance-analyst",
@@ -400,7 +1135,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/o57s4vxsft4ivi6sscxsp5ohdu4f",
-   "addedAt": "2026-12-11T18:38:03Z"
+   "addedAt": "2026-12-11T18:38:03Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-appen-butler-hill-inc-strategic-project-lead-finance",
@@ -590,7 +1326,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/o7by4beug41djpvw9hbtau68lenn",
-   "addedAt": "2026-12-11T14:59:51Z"
+   "addedAt": "2026-12-11T14:59:51Z",
+   "leave": "Paid parental leave · 12 wks"
   },
   {
    "id": "himalayas-icare-health-solutions-program-manager",
@@ -823,7 +1560,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ce1gjdqbxsxetvgkt7rr3qk6mpd1",
-   "addedAt": "2026-12-11T18:38:03Z"
+   "addedAt": "2026-12-11T18:38:03Z",
+   "leave": "Parental leave"
   },
   {
    "id": "himalayas-walmart-internal-senior-analyst-operations",
@@ -1768,7 +2506,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ks5m3qmjuhimg4pvxi9rfgdnavoh",
-   "addedAt": "2026-12-11T03:00:51Z"
+   "addedAt": "2026-12-11T03:00:51Z",
+   "leave": "Parental leave"
   },
   {
    "id": "himalayas-gsk-us-director-px-strategy-operational-excellence-oncology",
@@ -1862,7 +2601,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/1g3s0vd2kg0b6yshyfzsrs0lta7u",
-   "addedAt": "2026-12-11T03:00:51Z"
+   "addedAt": "2026-12-11T03:00:51Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-pfizer-senior-manager-imb-business-operations",
@@ -1910,7 +2650,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/12510u3u5hvk1r4s1g7k8116h2s9",
-   "addedAt": "2026-12-11T03:00:51Z"
+   "addedAt": "2026-12-11T03:00:51Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-verve-group-chief-of-staff-to-the-president-m-f-d",
@@ -2401,7 +3142,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/aq2w4r9cfozdwlhf6xnk1q4y5bmq",
-   "addedAt": "2026-12-10T22:35:50Z"
+   "addedAt": "2026-12-10T22:35:50Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-empower-senior-project-manager-epw-strategic-initiatives",
@@ -2656,7 +3398,8 @@
    ],
    "excerpt": "",
    "logo": "",
-   "addedAt": "2026-12-10T20:42:58Z"
+   "addedAt": "2026-12-10T20:42:58Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-transaction-network-services-project-manager",
@@ -2704,7 +3447,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/ohvfbvkyra12vuhjr53nbj4t1ets",
-   "addedAt": "2026-12-10T20:42:58Z"
+   "addedAt": "2026-12-10T20:42:58Z",
+   "leave": "Paid parental leave · 12 mo"
   },
   {
    "id": "himalayas-onesource-virtual-project-manager-i",
@@ -3214,7 +3958,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/a6uhyybu4nq9a266pw45omhxui7w",
-   "addedAt": "2026-12-10T12:52:07Z"
+   "addedAt": "2026-12-10T12:52:07Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-jazz-pharmaceuticals-vp-r-d-ai-transformation-and-data-strategy",
@@ -3860,7 +4605,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/787qgw8yc04gf8dyrh2z67xftpiw",
-   "addedAt": "2026-12-10T02:05:22Z"
+   "addedAt": "2026-12-10T02:05:22Z",
+   "leave": "Paid parental leave · 14 wks"
   },
   {
    "id": "himalayas-collage-group-market-research-operations-manager-custom-insights-strategy",
@@ -4255,7 +5001,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/b23w64u1p7znu4idl4vhu0l1s014",
-   "addedAt": "2026-12-10T02:05:22Z"
+   "addedAt": "2026-12-10T02:05:22Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-zai-lab-associate-director-regulatory-affairs",
@@ -6733,7 +7480,8 @@
    ],
    "excerpt": "",
    "logo": "",
-   "addedAt": "2026-12-07T23:22:34Z"
+   "addedAt": "2026-12-07T23:22:34Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-vsp-vision-program-manager",
@@ -8353,7 +9101,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/t5k7pzxpkysdyrxgbwie1x12pwb0",
-   "addedAt": "2026-12-06T23:03:20Z"
+   "addedAt": "2026-12-06T23:03:20Z",
+   "leave": "Paid maternity leave · 16 wks"
   },
   {
    "id": "himalayas-modernizing-medicine-inc-senior-compliance-analyst-software-regulatory",
@@ -8377,7 +9126,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/zor891pnjbybalup608hrq354uid",
-   "addedAt": "2026-12-06T23:03:20Z"
+   "addedAt": "2026-12-06T23:03:20Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-botify-seo-geo-customer-enablement-manager",
@@ -8425,7 +9175,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/t5k7pzxpkysdyrxgbwie1x12pwb0",
-   "addedAt": "2026-12-06T23:03:20Z"
+   "addedAt": "2026-12-06T23:03:20Z",
+   "leave": "Paid maternity leave · 16 wks"
   },
   {
    "id": "himalayas-aypa-power-senior-project-development-associate-east",
@@ -14038,7 +14789,8 @@
    ],
    "excerpt": "",
    "logo": "https://cdn-images.himalayas.app/3s71g0cdrvh8yahsxoz9w98k6vpz",
-   "addedAt": "2026-12-04T14:35:49Z"
+   "addedAt": "2026-12-04T14:35:49Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-equus-integration-program-director-930991",
@@ -17815,7 +18567,8 @@
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
    "id": "himalayas-granicus-director-strategic-programs",
-   "logo": "https://cdn-images.himalayas.app/b9xa2kpcbe58nt2o1ptqax3bw4qm"
+   "logo": "https://cdn-images.himalayas.app/b9xa2kpcbe58nt2o1ptqax3bw4qm",
+   "leave": "Paid parental leave"
   },
   {
    "title": "VP of Strategic Programs",
