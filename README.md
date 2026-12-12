@@ -30,3 +30,7 @@ Before each major change, the current working version is saved as a branch:
 2. `lkg/YYYYMMDD-HHMM`: a dated snapshot that is never moved.
 
 To roll back, reset `main` to the snapshot: `git checkout main && git reset --hard origin/last-known-good && git push --force origin main`.
+
+## Maternity leave priority
+
+The left pane (or Filters on a phone) has a "Maternity leave: Prioritize" chip. When on, postings that mention maternity or parental leave move to the top of every tab, and each one shows a leave tag. Detection reads the posting text; a posting with no tag may still offer leave. USAJobs.gov roles that are not temporary carry the federal benefit: up to 12 weeks of paid parental leave after 12 months of qualifying service (Federal Employee Paid Leave Act).

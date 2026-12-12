@@ -26,6 +26,27 @@ DROP = r"\b(sales|account executive|account manager|marketing|engineer|developer
 SENIOR_OK = r"\b(manager|director|lead|head|principal|chief|vp|vice president|senior|sr|analyst|advisor|specialist|officer|auditor)\b"
 
 
+LEAVE_RX = re.compile(r"\b(maternity|paternity|parental|family|caregiver|birthing|bonding|baby|new parent)[\s-]*(?:and\s+\w+\s+)?(?:/\s*\w+\s+)?leave\b", re.I)
+
+
+def leave(html):
+    """Label for a posting that mentions maternity or parental leave, else ''."""
+    t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>|&nbsp;", " ", str(html or "")))
+    m = LEAVE_RX.search(t)
+    if not m:
+        return ""
+    near = t[max(0, m.start() - 60): m.end() + 80]
+    wk = re.search(r"\b(\d{1,2})\s*(?:-|\s)?\+?\s*(?:weeks?|wks?)\b", near, re.I)
+    mo = re.search(r"\b(\d{1,2})\s*(?:-|\s)?months?\b", near, re.I)
+    paid = re.search(r"paid|fully|100\s*%", near, re.I)
+    lab = ("Paid " if paid else "") + ("maternity" if m.group(1).lower() == "maternity" else "parental") + " leave"
+    if wk and 1 < int(wk.group(1)) <= 52:
+        lab += f" · {int(wk.group(1))} wks"
+    elif mo and 0 < int(mo.group(1)) <= 12:
+        lab += f" · {int(mo.group(1))} mo"
+    return lab[0].upper() + lab[1:]
+
+
 def get(url, headers=None):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json", **(headers or {})})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -72,7 +93,7 @@ def money(s):
     return min(nums), max(nums), unit
 
 
-def job(src, title, company, url, posted, jtype, lo, hi, unit, tags, logo=""):
+def job(src, title, company, url, posted, jtype, lo, hi, unit, tags, logo="", lv=""):
     fam = classify(title)
     if not fam or not url or not str(url).startswith("https://") or not posted:
         return None
@@ -84,6 +105,7 @@ def job(src, title, company, url, posted, jtype, lo, hi, unit, tags, logo=""):
         "payMin": lo or 0, "payMax": hi or 0, "payUnit": unit or "year",
         "remoteScope": "Remote (US)", "tags": [t.replace("-", " ") for t in (tags or [])][:6], "excerpt": "",
         "logo": logo if str(logo or "").startswith("https://") else "",
+        "leave": lv,
     }
 
 
@@ -100,7 +122,8 @@ def himalayas():
             per = (j.get("salaryPeriod") or "annual").lower()
             r = job("Himalayas", j.get("title", ""), j.get("companyName"), link, iso(j.get("pubDate")),
                     j.get("employmentType"), j.get("minSalary"), j.get("maxSalary"),
-                    "hour" if "hour" in per else "year", j.get("categories"), j.get("companyLogo"))
+                    "hour" if "hour" in per else "year", j.get("categories"), j.get("companyLogo"),
+                    leave((j.get("description") or "") + " " + (j.get("excerpt") or "")))
             if r:
                 out.append(r)
         time.sleep(1.5)
@@ -117,7 +140,7 @@ def remotive():
                 continue
             lo, hi, unit = money(j.get("salary"))
             r = job("Remotive", j.get("title", ""), j.get("company_name"), j.get("url"), iso(j.get("publication_date")),
-                    j.get("job_type"), lo, hi, unit, j.get("tags"), j.get("company_logo"))
+                    j.get("job_type"), lo, hi, unit, j.get("tags"), j.get("company_logo"), leave(j.get("description")))
             if r:
                 out.append(r)
         time.sleep(1.5)
@@ -139,10 +162,13 @@ def usajobs():
             pay = (d.get("PositionRemuneration") or [{}])[0]
             unit = "hour" if pay.get("RateIntervalCode") == "PH" else "year"
             sched = ", ".join(x.get("Name", "") for x in d.get("PositionSchedule") or [])
+            temp = "temporary" in sched.lower() or "temporary" in json.dumps(d.get("PositionOfferingType") or "").lower()
+            # FEPLA: up to 12 weeks paid parental leave for FMLA-eligible federal staff (not temporary appointments)
             r = job("USAJobs.gov", d.get("PositionTitle", ""), d.get("OrganizationName"), (d.get("PositionURI") or "").replace(":443/", "/"),
                     iso(d.get("PublicationStartDate")), "contract" if "temporary" in sched.lower() else "full-time",
                     float(pay.get("MinimumRange") or 0), float(pay.get("MaximumRange") or 0), unit,
-                    [d.get("DepartmentName", "")] if d.get("DepartmentName") else [])
+                    [d.get("DepartmentName", "")] if d.get("DepartmentName") else [], "",
+                    "" if temp else "Paid parental leave · 12 wks (federal)")
             if r:
                 out.append(r)
         time.sleep(1)
@@ -172,8 +198,10 @@ def main():
                 j["addedAt"] = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
                 have[j["id"]] = j
                 added += 1
-            elif j.get("logo") and not have[j["id"]].get("logo"):
-                have[j["id"]]["logo"] = j["logo"]
+            else:
+                for k in ("logo", "leave"):
+                    if j.get(k) and not have[j["id"]].get(k):
+                        have[j["id"]][k] = j[k]
         status[label] = added
     cutoff = NOW - timedelta(days=KEEP_DAYS)
     jobs = [j for j in have.values() if datetime.fromisoformat(j["posted"].replace("Z", "+00:00")) >= cutoff]
