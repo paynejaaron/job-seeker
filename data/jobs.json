@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-12T16:27:51Z",
+ "lastRefresh": "2026-12-12T18:16:24Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -77,6 +77,31 @@
    "logo": "https://cdn-images.himalayas.app/2agpjxi3doq2kjfg733opcy1zvtz",
    "leave": "",
    "addedAt": "2026-12-12T14:39:36Z"
+  },
+  {
+   "id": "himalayas-biocryst-assoc-director-commercial-data-operations",
+   "title": "Assoc. Director, Commercial Data Operations",
+   "company": "BioCryst",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/biocryst/jobs/assoc-director-commercial-data-operations",
+   "posted": "2026-12-12T13:39:56Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director of Commercial Data Operations",
+    "Data Operations Director",
+    "Commercial Data Operations Director",
+    "Data Operations Manager",
+    "Data Strategy Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/tnt28qnmphtozcvf2jaqbs5ccoj5",
+   "leave": "",
+   "addedAt": "2026-12-12T18:16:24Z"
   },
   {
    "id": "himalayas-connectiverx-manager-network-strategy",
