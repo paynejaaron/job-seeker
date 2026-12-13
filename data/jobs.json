@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-13T19:39:34Z",
+ "lastRefresh": "2026-12-13T21:20:36Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-patriot-enterprises-program-analyst",
+   "title": "Program Analyst",
+   "company": "Patriot Enterprises",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/patriot-enterprises/jobs/program-analyst",
+   "posted": "2026-12-13T18:31:43Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Analyst",
+    "Financial Analyst",
+    "Compliance Analyst",
+    "Data Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/posp5cxqntq9i68mkuipf6vsjut7",
+   "leave": "",
+   "addedAt": "2026-12-13T21:20:36Z"
+  },
   {
    "id": "himalayas-cardinal-health-manager-strategic-sourcing-medical-national-brands",
    "title": "Manager, Strategic Sourcing Medical National Brands",
