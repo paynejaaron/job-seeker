@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-13T06:23:24Z",
+ "lastRefresh": "2026-12-13T09:10:29Z",
  "sources": {
-  "Himalayas": 11,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -274,6 +274,31 @@
    "logo": "https://cdn-images.himalayas.app/7vunwlnyxrpqumuctns554reng4w",
    "leave": "",
    "addedAt": "2026-12-13T06:23:24Z"
+  },
+  {
+   "id": "himalayas-communities-in-schools-sr-program-manager-corporate-partnerships-philanthropy",
+   "title": "Sr. Program Manager, Corporate Partnerships & Philanthropy",
+   "company": "Communities in Schools",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/communities-in-schools/jobs/sr-program-manager-corporate-partnerships-philanthropy",
+   "posted": "2026-12-13T03:48:31Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 85155,
+   "payMax": 93240,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Corporate Partnerships Manager",
+    "Senior Philanthropy Manager",
+    "Fundraising Manager",
+    "Development Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/y2c8ombyhfbqw9llux5yqnr8sql3",
+   "leave": "",
+   "addedAt": "2026-12-13T09:10:29Z"
   },
   {
    "id": "himalayas-caci-international-inc-operations-manager",
