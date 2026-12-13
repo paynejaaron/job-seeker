@@ -1,11 +1,59 @@
 {
- "lastRefresh": "2026-12-13T10:44:13Z",
+ "lastRefresh": "2026-12-13T12:19:54Z",
  "sources": {
-  "Himalayas": 8,
+  "Himalayas": 6,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-lightship-project-manager-patient-engagement",
+   "title": "Project Manager, Patient Engagement",
+   "company": "Lightship",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lightship/jobs/project-manager-patient-engagement",
+   "posted": "2026-12-13T10:13:37Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Clinical Project Manager",
+    "Clinical Trial Project Manager",
+    "Patient Engagement Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/m062u1rur35urb77qrwf7yq7t62i",
+   "leave": "",
+   "addedAt": "2026-12-13T12:19:54Z"
+  },
+  {
+   "id": "himalayas-ebi-logo-2024-sr-project-manager-phius-certified-verifier",
+   "title": "Sr Project Manager-PHIUS Certified Verifier",
+   "company": "EBI logo 2024",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ebi-logo-2024/jobs/sr-project-manager-phius-certified-verifier",
+   "posted": "2026-12-13T10:08:21Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 110000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "PHIUS Verifier",
+    "Building Science Consulting",
+    "Sustainability Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/kyp373sqioa24z0rmpn6osney2nj",
+   "leave": "",
+   "addedAt": "2026-12-13T12:19:54Z"
+  },
   {
    "id": "himalayas-wanzek-project-manager",
    "title": "Project Manager",
@@ -79,6 +127,31 @@
    "addedAt": "2026-12-13T10:44:13Z"
   },
   {
+   "id": "himalayas-transperfect-digital-asset-transformation-manager",
+   "title": "Digital Asset Transformation Manager",
+   "company": "TransPerfect",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/transperfect/jobs/digital-asset-transformation-manager",
+   "posted": "2026-12-13T08:22:37Z",
+   "family": "ops",
+   "type": "contract",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Digital Asset Transformation Manager",
+    "Digital Asset Management Consultant",
+    "Content Migration Manager",
+    "DAM Transformation Manager",
+    "Change Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
+   "leave": "",
+   "addedAt": "2026-12-13T12:19:54Z"
+  },
+  {
    "id": "himalayas-peraton-risk-management-framework-rmf-compliance-lead",
    "title": "Risk Management Framework (RMF) Compliance Lead",
    "company": "Peraton",
@@ -129,6 +202,31 @@
    "addedAt": "2026-12-13T10:44:13Z"
   },
   {
+   "id": "himalayas-planned-parenthood-direct-inc-partner-operations-manager",
+   "title": "Partner Operations Manager",
+   "company": "Planned Parenthood Direct, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/planned-parenthood-direct-inc/jobs/partner-operations-manager",
+   "posted": "2026-12-13T08:04:21Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 80000,
+   "payMax": 90000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Partner Operations Manager",
+    "Partner Operations Specialist",
+    "Implementation Manager",
+    "Account Operations Manager",
+    "Customer Success Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-13T12:19:54Z"
+  },
+  {
    "id": "himalayas-envita-solutions-llc-program-manager-food-beverage",
    "title": "Program Manager, Food & Beverage",
    "company": "Envita Solutions, LLC",
@@ -151,6 +249,52 @@
    "logo": "https://cdn-images.himalayas.app/x0sfa6t64po69bt88v08i2usucf9",
    "leave": "",
    "addedAt": "2026-12-13T10:44:13Z"
+  },
+  {
+   "id": "himalayas-oneida-innovations-group-people-operations-specialist",
+   "title": "People & Operations Specialist",
+   "company": "Oneida Innovations Group",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/oneida-innovations-group/jobs/people-operations-specialist",
+   "posted": "2026-12-13T07:03:31Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 65000,
+   "payMax": 80000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "HR Operations Specialist",
+    "HRIS Specialist",
+    "HR Administrator"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/8g7987ezfh8j23dshiex8gi2k2vw",
+   "leave": "",
+   "addedAt": "2026-12-13T12:19:54Z"
+  },
+  {
+   "id": "himalayas-akamai-technologies-senior-security-technology-and-strategy-director",
+   "title": "Senior Security Technology and Strategy Director",
+   "company": "Akamai Technologies",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-security-technology-and-strategy-director",
+   "posted": "2026-12-13T06:52:03Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 158600,
+   "payMax": 285400,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Security Strategy Director",
+    "Cybersecurity Director",
+    "Chief Information Security Officer"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/lb8259c8ijm7nvddhbhfm13hy13d",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-13T12:19:54Z"
   },
   {
    "id": "himalayas-honu-services-director-of-compliance",
