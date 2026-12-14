@@ -1,11 +1,36 @@
 {
- "lastRefresh": "2026-12-14T18:42:50Z",
+ "lastRefresh": "2026-12-14T22:32:56Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-blue-mantis-senior-it-program-manager-wholesale-channel-marketplace-remote-us-only",
+   "title": "Senior IT Program Manager, Wholesale/Channel Marketplace - Remote US Only",
+   "company": "Blue Mantis",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/blue-mantis/jobs/senior-it-program-manager-wholesale-channel-marketplace-remote-us-only",
+   "posted": "2026-12-14T19:25:02Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 160000,
+   "payMax": 210000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Program Manager",
+    "Program Manager",
+    "Technical Program Manager",
+    "Channel Programs Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/myn60ui40cj7gwcqgd8mucr6hdpn",
+   "leave": "",
+   "addedAt": "2026-12-14T22:32:56Z"
+  },
   {
    "id": "himalayas-otsuka-pharmaceutical-director-early-access-strategy",
    "title": "Director, Early Access Strategy",
