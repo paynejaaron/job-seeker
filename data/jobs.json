@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-14T13:05:14Z",
+ "lastRefresh": "2026-12-14T16:59:17Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-otsuka-pharmaceutical-director-early-access-strategy",
+   "title": "Director, Early Access Strategy",
+   "company": "Otsuka Pharmaceutical",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/otsuka-pharmaceutical/jobs/director-early-access-strategy",
+   "posted": "2026-12-14T15:53:42Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 186489,
+   "payMax": 278875,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Early Access Program Director",
+    "Director of Early Access Strategy",
+    "Patient Access Director",
+    "Pharmaceutical Program Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/dijz9le68jju3uqx6xt3ogfcdtd5",
+   "leave": "",
+   "addedAt": "2026-12-14T16:59:17Z"
+  },
   {
    "id": "himalayas-accenture-risk-consulting-manager-senior-manager",
    "title": "Risk Consulting Manager / Senior Manager",
@@ -23093,7 +23117,8 @@
    "excerpt": "",
    "addedAt": "2026-12-03T04:17:20Z",
    "id": "himalayas-clover-health-technical-chief-of-staff-to-the-cto",
-   "logo": "https://cdn-images.himalayas.app/yeescvgcr1wms90vzqcwbso0e597"
+   "logo": "https://cdn-images.himalayas.app/yeescvgcr1wms90vzqcwbso0e597",
+   "leave": "Paid parental leave"
   },
   {
    "title": "Director, Chief of Staff to the CXO",
