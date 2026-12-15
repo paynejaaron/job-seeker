@@ -1,11 +1,60 @@
 {
- "lastRefresh": "2026-12-15T15:54:24Z",
+ "lastRefresh": "2026-12-15T17:45:30Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-lee-enterprises-product-operations-specialist-blox",
+   "title": "Product Operations Specialist - BLOX",
+   "company": "Lee Enterprises",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lee-enterprises/jobs/product-operations-specialist-blox",
+   "posted": "2026-12-15T16:49:50Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 75000,
+   "payMax": 90000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Product Operations Specialist",
+    "Program Manager",
+    "Project Manager",
+    "Product Manager",
+    "Release Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/13citkc8ju42cofx2uwrbs3vb9ik",
+   "leave": "",
+   "addedAt": "2026-12-15T17:45:30Z"
+  },
+  {
+   "id": "himalayas-transaction-network-services-sr-director-voice-network-trust-transformation",
+   "title": "Sr. Director - Voice Network Trust & Transformation",
+   "company": "Transaction Network Services",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/transaction-network-services/jobs/sr-director-voice-network-trust-transformation",
+   "posted": "2026-12-15T16:45:59Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 195000,
+   "payMax": 250000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Product Management",
+    "VP Of Product Management",
+    "Head of Product",
+    "Telecommunications Product Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/zmpi6jza2b16811wn5yqg0lux9g4",
+   "leave": "",
+   "addedAt": "2026-12-15T17:45:30Z"
+  },
   {
    "id": "himalayas-carle-health-it-project-lead-cyber-security",
    "title": "IT Project Lead - Cyber Security",
