@@ -1,11 +1,83 @@
 {
- "lastRefresh": "2026-12-15T00:30:26Z",
+ "lastRefresh": "2026-12-15T03:00:10Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-briya-customer-program-manager",
+   "title": "Customer Program Manager",
+   "company": "Briya",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/briya/jobs/customer-program-manager",
+   "posted": "2026-12-15T01:09:19Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Customer Program Manager",
+    "Customer Success Manager",
+    "Account Manager",
+    "Implementation Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4qa7gwjxp7gizkcfk8hwgszbw6qy",
+   "leave": "",
+   "addedAt": "2026-12-15T03:00:10Z"
+  },
+  {
+   "id": "himalayas-white-construction-project-manager",
+   "title": "Project Manager",
+   "company": "White Construction",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/white-construction/jobs/project-manager",
+   "posted": "2026-12-15T00:43:27Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 59.78,
+   "payMax": 86.42,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Project Coordinator",
+    "Technical Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/mit2i2mgiy9hg0xt0jwjr70ezbcm",
+   "leave": "",
+   "addedAt": "2026-12-15T03:00:10Z"
+  },
+  {
+   "id": "himalayas-iea-infrastructure-and-energy-alternatives-project-manager",
+   "title": "Project Manager",
+   "company": "IEA Infrastructure and Energy Alternatives",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/iea-infrastructure-and-energy-alternatives/jobs/project-manager",
+   "posted": "2026-12-14T23:20:21Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 59.78,
+   "payMax": 86.42,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Project Coordinator",
+    "Technical Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/js8vy2cdereo92t43zoae8xpcylx",
+   "leave": "",
+   "addedAt": "2026-12-15T03:00:10Z"
+  },
   {
    "id": "himalayas-blue-mantis-senior-it-program-manager-wholesale-channel-marketplace-remote-us-only",
    "title": "Senior IT Program Manager, Wholesale/Channel Marketplace - Remote US Only",
