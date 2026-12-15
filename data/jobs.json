@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-15T04:58:41Z",
+ "lastRefresh": "2026-12-15T14:02:19Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-carle-health-it-project-lead-cyber-security",
+   "title": "IT Project Lead - Cyber Security",
+   "company": "Carle Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/carlehealth/jobs/it-project-lead-cyber-security",
+   "posted": "2026-12-15T12:04:15Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 39.88,
+   "payMax": 68.59,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Project Lead",
+    "Cyber Security Project Manager",
+    "IT Project Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/anphhwsjxsxth8dx0h8jphem7ul5",
+   "leave": "",
+   "addedAt": "2026-12-15T14:02:19Z"
+  },
   {
    "id": "himalayas-briya-customer-program-manager",
    "title": "Customer Program Manager",
