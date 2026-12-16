@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-16T17:50:59Z",
+ "lastRefresh": "2026-12-16T19:00:27Z",
  "sources": {
-  "Himalayas": 8,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -30,6 +30,31 @@
    "logo": "https://cdn-images.himalayas.app/11qf9os3w9b9nb31aq09x7f0zuut",
    "leave": "",
    "addedAt": "2026-12-16T17:50:59Z"
+  },
+  {
+   "id": "himalayas-american-cancer-society-director-it-product-portfolio-center",
+   "title": "Director, IT, Product & Portfolio Center",
+   "company": "American Cancer Society",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/american-cancer-society/jobs/director-it-product-portfolio-center",
+   "posted": "2026-12-16T16:29:25Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 130000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Product Director",
+    "Director of IT Portfolio Management",
+    "IT Program Director",
+    "Technology Portfolio Manager",
+    "Product Delivery Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4y5r0hc4birglqkkva2ho737q44m",
+   "leave": "",
+   "addedAt": "2026-12-16T19:00:27Z"
   },
   {
    "id": "himalayas-first-citizens-senior-aml-cft-compliance-analyst-money-laundering-case-investigations",
