@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-16T01:29:30Z",
+ "lastRefresh": "2026-12-16T02:57:30Z",
  "sources": {
-  "Himalayas": 12,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -55,6 +55,29 @@
    "logo": "https://cdn-images.himalayas.app/osoon1pewm898snf9jspqkt8eyyz",
    "leave": "",
    "addedAt": "2026-12-16T01:29:30Z"
+  },
+  {
+   "id": "himalayas-worth-ai-director-of-it-compliance",
+   "title": "Director of IT Compliance",
+   "company": "Worth AI",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/worthai/jobs/director-of-it-compliance",
+   "posted": "2026-12-16T00:45:34Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Compliance Director",
+    "Compliance Director",
+    "GRC Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/bynqo4q3fv6lb3k9087g957n78qt",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-16T02:57:30Z"
   },
   {
    "id": "himalayas-maleda-tech-customer-experience-enablement-manager",
