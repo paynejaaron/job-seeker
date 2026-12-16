@@ -1,11 +1,84 @@
 {
- "lastRefresh": "2026-12-16T05:56:29Z",
+ "lastRefresh": "2026-12-16T07:21:09Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 7,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-astellas-pharma-associate-director-regulatory-affairs-cmc",
+   "title": "Associate Director, Regulatory Affairs CMC",
+   "company": "Astellas Pharma",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/astellas-pharma/jobs/associate-director-regulatory-affairs-cmc",
+   "posted": "2026-12-16T07:07:58Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 170000,
+   "payMax": 195000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Associate Director Regulatory Affairs",
+    "Regulatory Affairs Director",
+    "Regulatory Affairs Manager",
+    "Regulatory CMC Manager",
+    "Regulatory Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/nkhjmmy7p3730srutm66xufeq94l",
+   "leave": "",
+   "addedAt": "2026-12-16T07:21:09Z"
+  },
+  {
+   "id": "himalayas-first-american-principal-corporate-strategy-ventures",
+   "title": "Principal, Corporate Strategy & Ventures",
+   "company": "First American",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/first-american/jobs/principal-corporate-strategy-ventures",
+   "posted": "2026-12-16T05:56:21Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 170900,
+   "payMax": 227900,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Strategy Manager",
+    "Corporate Development Director",
+    "Investment Director",
+    "Venture Capital Principal"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/sqm26eqo5rjffqnrvv1vryo6rimz",
+   "leave": "",
+   "addedAt": "2026-12-16T07:21:09Z"
+  },
+  {
+   "id": "himalayas-docusign-strategic-customer-success-manager",
+   "title": "Strategic Customer Success Manager",
+   "company": "Docusign",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/docusign/jobs/strategic-customer-success-manager-8195239978",
+   "posted": "2026-12-16T04:39:43Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 132700,
+   "payMax": 206800,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Customer Success Manager",
+    "Strategic Customer Success Manager",
+    "Enterprise Customer Success Manager",
+    "Customer Success Lead"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/mwp56wp5rabdmzzdw7d01flrtcl0",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-16T07:21:09Z"
+  },
   {
    "id": "himalayas-murmuration-senior-it-program-manager",
    "title": "Senior IT Program Manager",
@@ -32,6 +105,55 @@
    "addedAt": "2026-12-16T04:58:42Z"
   },
   {
+   "id": "himalayas-advoc8-events-program-manager",
+   "title": "Events Program Manager",
+   "company": "ADVOC8",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/advoc8/jobs/events-program-manager",
+   "posted": "2026-12-16T03:56:36Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 60000,
+   "payMax": 75000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Event Program Manager",
+    "Event Manager",
+    "Production Manager",
+    "Logistics and Events Manager",
+    "Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/y7nq24teifytmbio6q67oe17zgd3",
+   "leave": "",
+   "addedAt": "2026-12-16T07:21:09Z"
+  },
+  {
+   "id": "himalayas-ssp-innovations-gis-data-project-manager",
+   "title": "GIS Data Project Manager",
+   "company": "SSP Innovations",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ssp-innovations/jobs/gis-data-project-manager",
+   "posted": "2026-12-16T03:53:10Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "GIS Project Manager",
+    "Data Project Manager",
+    "Project Manager",
+    "GIS Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/n5w915m0ohgpy148ogcawx5h0m6p",
+   "leave": "",
+   "addedAt": "2026-12-16T07:21:09Z"
+  },
+  {
    "id": "himalayas-aptean-senior-project-manager-erp-implementations",
    "title": "Senior Project Manager, ERP Implementations",
    "company": "Aptean",
@@ -54,6 +176,55 @@
    "logo": "",
    "leave": "",
    "addedAt": "2026-12-16T04:58:42Z"
+  },
+  {
+   "id": "himalayas-general-dynamics-information-technology-project-task-sr-manager-commercial-communications",
+   "title": "Project / Task Sr. Manager - Commercial Communications",
+   "company": "General Dynamics Information Technology",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/project-task-sr-manager-commercial-communications",
+   "posted": "2026-12-16T03:25:10Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 115086,
+   "payMax": 129950,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "Telecommunications Project Manager",
+    "Technical Program Manager",
+    "Communications Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ohvfbvkyra12vuhjr53nbj4t1ets",
+   "leave": "Paid parental leave · 12 mo",
+   "addedAt": "2026-12-16T07:21:09Z"
+  },
+  {
+   "id": "himalayas-avelo-airlines-inc-manager-people-compliance-der",
+   "title": "Manager, People Compliance (DER)",
+   "company": "Avelo Airlines, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/avelo-airlines-inc/jobs/manager-people-compliance-der",
+   "posted": "2026-12-16T02:03:41Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 100000,
+   "payMax": 120000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "HR Compliance Manager",
+    "Compliance Manager",
+    "Regulatory Compliance Manager",
+    "Designated Employer Representative"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/zh1mrsts1af3tqop5d3uzwwbg9ci",
+   "leave": "",
+   "addedAt": "2026-12-16T07:21:09Z"
   },
   {
    "id": "himalayas-children-s-funding-project-senior-manager-local-fiscal-mapping-strategic-advising",
