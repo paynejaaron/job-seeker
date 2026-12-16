@@ -1,11 +1,60 @@
 {
- "lastRefresh": "2026-12-16T03:58:20Z",
+ "lastRefresh": "2026-12-16T04:58:42Z",
  "sources": {
-  "Himalayas": 1,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-murmuration-senior-it-program-manager",
+   "title": "Senior IT Program Manager",
+   "company": "Murmuration",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/murmuration/jobs/senior-it-program-manager",
+   "posted": "2026-12-16T04:39:28Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 146426,
+   "payMax": 146426,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Program Manager",
+    "IT Project Manager",
+    "Technology Program Manager",
+    "Security Program Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/lw10gddm1zwdtzwtuz6usfnalsw7",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-16T04:58:42Z"
+  },
+  {
+   "id": "himalayas-aptean-senior-project-manager-erp-implementations",
+   "title": "Senior Project Manager, ERP Implementations",
+   "company": "Aptean",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aptean/jobs/senior-project-manager-erp-implementations",
+   "posted": "2026-12-16T03:39:00Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "ERP Project Manager",
+    "ERP Implementation Manager",
+    "Implementation Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-16T04:58:42Z"
+  },
   {
    "id": "himalayas-children-s-funding-project-senior-manager-local-fiscal-mapping-strategic-advising",
    "title": "Senior Manager, Local Fiscal Mapping & Strategic Advising",
