@@ -1,5 +1,5 @@
 {
- "lastRefresh": "2026-12-16T02:57:30Z",
+ "lastRefresh": "2026-12-16T03:58:20Z",
  "sources": {
   "Himalayas": 1,
   "Remotive": 0,
@@ -127,6 +127,30 @@
    "logo": "https://cdn-images.himalayas.app/p5dp4ua7fhptyvok0ot60uqqn508",
    "leave": "",
    "addedAt": "2026-12-16T01:29:30Z"
+  },
+  {
+   "id": "himalayas-netcov-technical-delivery-manager",
+   "title": "Technical Delivery Manager",
+   "company": "NetCov",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/netcov/jobs/technical-delivery-manager",
+   "posted": "2026-12-15T22:13:19Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 75000,
+   "payMax": 105000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Project Manager",
+    "IT Project Manager",
+    "Infrastructure Delivery Manager",
+    "Solutions Delivery Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-16T03:58:20Z"
   },
   {
    "id": "himalayas-ge-vernova-customer-portfolio-manager",
