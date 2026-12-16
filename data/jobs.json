@@ -1,11 +1,59 @@
 {
- "lastRefresh": "2026-12-16T11:58:40Z",
+ "lastRefresh": "2026-12-16T13:17:21Z",
  "sources": {
-  "Himalayas": 7,
+  "Himalayas": 8,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-rtx-program-manager-rtx-university",
+   "title": "Program Manager, RTX University",
+   "company": "RTX",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rtx/jobs/program-manager-rtx-university",
+   "posted": "2026-12-16T12:59:44Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 132400,
+   "payMax": 251600,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Learning Program Manager",
+    "Learning And Development Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/x5w7ff5sveyxb57w8jli1v0tu1bx",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-16T13:17:21Z"
+  },
+  {
+   "id": "himalayas-elite-technology-senior-manager-commercial-operations",
+   "title": "Senior Manager Commercial Operations",
+   "company": "Elite Technology",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/elite-technology/jobs/senior-manager-commercial-operations",
+   "posted": "2026-12-16T11:24:12Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 160020,
+   "payMax": 177800,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Commercial Operations Manager",
+    "Pricing Operations Manager",
+    "Revenue Operations Manager",
+    "Pricing Strategy Manager",
+    "Commercial Programs Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/zcun9e306s71ked5lfzd5qrecnjc",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-16T13:17:21Z"
+  },
   {
    "id": "himalayas-mcgraw-hill-program-manager",
    "title": "Program Manager",
@@ -56,6 +104,31 @@
    "addedAt": "2026-12-16T11:58:40Z"
   },
   {
+   "id": "himalayas-ford-privacy-analyst-ai-support",
+   "title": "Privacy Analyst, AI Support",
+   "company": "Ford",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ford/jobs/privacy-analyst-ai-support",
+   "posted": "2026-12-16T10:20:04Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Privacy Analyst",
+    "AI Governance Analyst",
+    "AI Risk Analyst",
+    "AI Compliance Specialist",
+    "Regulatory Compliance Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/45ds3xhrobunxkswmqh5s6hn61es",
+   "leave": "",
+   "addedAt": "2026-12-16T13:17:21Z"
+  },
+  {
    "id": "himalayas-aledade-sr-technical-program-manager",
    "title": "Sr Technical Program Manager",
    "company": "Aledade",
@@ -78,6 +151,29 @@
    "logo": "https://cdn-images.himalayas.app/j22e2jalbeaoet2dn4rvrnthuc6v",
    "leave": "Paid parental leave · 12 wks",
    "addedAt": "2026-12-16T11:58:40Z"
+  },
+  {
+   "id": "himalayas-ware-malcomb-project-manager-architecture-advanced-projects-group",
+   "title": "Project Manager, Architecture - Advanced Projects Group",
+   "company": "Ware Malcomb",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ware-malcomb/jobs/project-manager-architecture-advanced-projects-group",
+   "posted": "2026-12-16T09:35:04Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Architectural Project Manager",
+    "Construction Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/61gbzmln1jkdhbbg4aofjv41mpuy",
+   "leave": "",
+   "addedAt": "2026-12-16T13:17:21Z"
   },
   {
    "id": "himalayas-dlh-corporation-assessment-and-implementation-project-manager-job-1554",
@@ -103,6 +199,56 @@
    "logo": "https://cdn-images.himalayas.app/xvvgytb5ddbezcl2kdz2yo9cpj5k",
    "leave": "",
    "addedAt": "2026-12-16T11:58:40Z"
+  },
+  {
+   "id": "himalayas-ochin-project-manager-460",
+   "title": "PROJECT MANAGER (460)",
+   "company": "OCHIN",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ochin/jobs/project-manager-460",
+   "posted": "2026-12-16T09:12:14Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Technical Project Manager",
+    "IT Project Manager",
+    "Implementation Project Manager",
+    "Healthcare Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-16T13:17:21Z"
+  },
+  {
+   "id": "himalayas-planview-gmbh-software-consulting-sr-engagement-manager",
+   "title": "Sr. Engagement Manager",
+   "company": "Planview GmbH, Software & Consulting",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/planview-gmbh-software-consulting/jobs/sr-engagement-manager",
+   "posted": "2026-12-16T08:53:19Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Engagement Manager",
+    "Consulting Manager",
+    "Implementation Manager",
+    "PPM Consultant",
+    "Professional Services Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/90h3lwi138czkgm841x87d7qunlr",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-16T13:17:21Z"
   },
   {
    "id": "himalayas-ralliant-program-manager-enterprise-transformation",
@@ -152,6 +298,54 @@
    "logo": "",
    "leave": "",
    "addedAt": "2026-12-16T11:58:40Z"
+  },
+  {
+   "id": "himalayas-scout-meetings-events-program-manager",
+   "title": "Meetings/Events Program Manager",
+   "company": "Scout",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/scout/jobs/meetings-events-program-manager",
+   "posted": "2026-12-16T07:48:31Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 75000,
+   "payMax": 95000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Event Program Manager",
+    "Event Manager",
+    "Meeting Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/wd5lzuhq77r3oxb2dv002qjv6q83",
+   "leave": "",
+   "addedAt": "2026-12-16T13:17:21Z"
+  },
+  {
+   "id": "himalayas-eversana-technical-project-manager-ai-agency-platform",
+   "title": "Technical Project Manager, AI Agency Platform",
+   "company": "EVERSANA",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/eversana/jobs/technical-project-manager-ai-agency-platform",
+   "posted": "2026-12-16T07:44:19Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 131000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Project Manager",
+    "Project Manager",
+    "Product Delivery Manager",
+    "Agile Project Manager",
+    "Scrum Master"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/rw6s7v3y31i33tjwoq86hg4zt91m",
+   "leave": "",
+   "addedAt": "2026-12-16T13:17:21Z"
   },
   {
    "id": "himalayas-mcgraw-hill-project-manager",
