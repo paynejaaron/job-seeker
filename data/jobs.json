@@ -1,11 +1,37 @@
 {
- "lastRefresh": "2026-12-17T01:21:49Z",
+ "lastRefresh": "2026-12-17T02:58:55Z",
  "sources": {
-  "Himalayas": 1,
+  "Himalayas": 9,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-wendt-partners-technical-project-lead-manager-hubspot-integrations-migrations",
+   "title": "Technical Project Lead Manager, HubSpot Integrations & Migrations",
+   "company": "Wendt Partners",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/wendt-partners/jobs/technical-project-lead-manager-hubspot-integrations-migrations",
+   "posted": "2026-12-17T00:38:21Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 62000,
+   "payMax": 72000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "HubSpot Project Lead",
+    "HubSpot Integration Engineer",
+    "Technical Integration Project Manager",
+    "Technical Project Lead",
+    "Technical CRM Lead",
+    "Integration and Automation Tech Lead"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/kg9f4z3djvjxhfl9e0uec0mm58do",
+   "leave": "",
+   "addedAt": "2026-12-17T02:58:55Z"
+  },
   {
    "id": "himalayas-rsa-security-senior-consultant-product-program-management",
    "title": "Senior Consultant, Product Program Management",
@@ -29,6 +55,78 @@
    "logo": "https://cdn-images.himalayas.app/jsu42e2y1vvpj29hy3yhgswj4gsg",
    "leave": "",
    "addedAt": "2026-12-17T01:21:49Z"
+  },
+  {
+   "id": "himalayas-turner-townsend-project-manager-healthcare-construction",
+   "title": "Project Manager Healthcare Construction",
+   "company": "Turner & Townsend",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/turner-townsend/jobs/project-manager-healthcare-construction",
+   "posted": "2026-12-16T22:42:37Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 120000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Construction Project Manager",
+    "Healthcare Construction Project Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ndux6og69mcxqk5aa2xro5w9yf3l",
+   "leave": "",
+   "addedAt": "2026-12-17T02:58:55Z"
+  },
+  {
+   "id": "himalayas-dsi-systems-lead-project-manager",
+   "title": "Lead Project Manager",
+   "company": "DSI Systems",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dsi-systems/jobs/lead-project-manager",
+   "posted": "2026-12-16T22:03:05Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "Product Launch Manager",
+    "GTM Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/f1sbcxfux2hr9ghjz64emu7zq62b",
+   "leave": "",
+   "addedAt": "2026-12-17T02:58:55Z"
+  },
+  {
+   "id": "himalayas-decisionpoint-corporation-senior-project-control-analyst",
+   "title": "Senior Project Control Analyst",
+   "company": "DecisionPoint Corporation",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/decisionpoint-corporation/jobs/senior-project-control-analyst-7180014067",
+   "posted": "2026-12-16T22:02:46Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Control Analyst",
+    "Financial Analyst",
+    "Project Accountant",
+    "Cost Analyst",
+    "Program Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/6lw1zws22649szlobi43q1j3ymf3",
+   "leave": "",
+   "addedAt": "2026-12-17T02:58:55Z"
   },
   {
    "id": "himalayas-senture-federal-housing-project-manager",
@@ -80,6 +178,30 @@
    "addedAt": "2026-12-16T21:55:24Z"
   },
   {
+   "id": "himalayas-commonspirit-health-system-director-enterprise-resilience-crisis-risk",
+   "title": "System Director Enterprise Resilience-Crisis-Risk",
+   "company": "CommonSpirit Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/commonspirit-health/jobs/system-director-enterprise-resilience-crisis-risk",
+   "posted": "2026-12-16T20:45:37Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Continuity Director",
+    "Director of Enterprise Resilience",
+    "Crisis Management Director",
+    "Director Of Risk Management"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-17T02:58:55Z"
+  },
+  {
    "id": "himalayas-spaulding-ridge-supply-chain-delivery-director",
    "title": "Supply Chain Delivery Director",
    "company": "Spaulding Ridge",
@@ -129,6 +251,55 @@
    "addedAt": "2026-12-16T21:55:24Z"
   },
   {
+   "id": "himalayas-stord-head-of-product-delivery-experience",
+   "title": "Head of Product, Delivery Experience",
+   "company": "Stord",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/stord/jobs/head-of-product-delivery-experience",
+   "posted": "2026-12-16T20:23:14Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Head of Product",
+    "Director of Product",
+    "Fulfillment Product Manager",
+    "Logistics Product Manager",
+    "Operations Product Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ww551tr3endzna98dakrkxhoe1mn",
+   "leave": "",
+   "addedAt": "2026-12-17T02:58:55Z"
+  },
+  {
+   "id": "himalayas-turnitin-llc-vice-president-global-people-operations-transformation-eastern-or-central-t",
+   "title": "Vice President, Global People Operations & Transformation - Eastern or Central T",
+   "company": "Turnitin, LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/turnitin-llc/jobs/vice-president-global-people-operations-transformation-eastern-or-central-t",
+   "posted": "2026-12-16T20:15:15Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 220862,
+   "payMax": 269273,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "VP Of People Operations",
+    "Vice President Of Human Resources",
+    "Global HR Operations",
+    "HR Transformation Executive"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/w21l77hwyswbxxr0n56tk5npywkj",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-17T02:58:55Z"
+  },
+  {
    "id": "himalayas-rtx-manager-program-cost-controls",
    "title": "Manager, Program Cost Controls",
    "company": "RTX",
@@ -151,6 +322,31 @@
    "logo": "https://cdn-images.himalayas.app/x5w7ff5sveyxb57w8jli1v0tu1bx",
    "leave": "Parental leave",
    "addedAt": "2026-12-16T21:55:24Z"
+  },
+  {
+   "id": "himalayas-startekk-cybersecurity-grc-risk-analyst",
+   "title": "Cybersecurity GRC Risk Analyst",
+   "company": "StarTekk",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/startekk/jobs/cybersecurity-grc-risk-analyst",
+   "posted": "2026-12-16T20:08:13Z",
+   "family": "grc",
+   "type": "contract",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Cybersecurity GRC Analyst",
+    "GRC Analyst",
+    "Cybersecurity Compliance Analyst",
+    "IT Risk Analyst",
+    "Security Risk Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4pugix8npyl2uv8zjw5dh406zk2m",
+   "leave": "",
+   "addedAt": "2026-12-17T02:58:55Z"
   },
   {
    "id": "himalayas-bloom-equity-partners-technical-project-manager",
@@ -201,6 +397,31 @@
    "logo": "https://cdn-images.himalayas.app/xiah8jwszfjoan09xwqnrq3wsqer",
    "leave": "",
    "addedAt": "2026-12-16T21:55:24Z"
+  },
+  {
+   "id": "himalayas-pinterest-cao-transformation-program-manager",
+   "title": "CAO Transformation Program Manager",
+   "company": "Pinterest",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/pinterestcareers/jobs/cao-transformation-program-manager",
+   "posted": "2026-12-16T18:56:11Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 110494,
+   "payMax": 227486,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Transformation Program Manager",
+    "Program Manager",
+    "Finance Transformation Manager",
+    "Accounting Transformation Program Manager",
+    "Business Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/0z9fnkx71h8ej7e6j698wdutia3l",
+   "leave": "",
+   "addedAt": "2026-12-17T02:58:55Z"
   },
   {
    "id": "himalayas-symetra-ai-enablement-manager",
