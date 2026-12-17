@@ -1,11 +1,60 @@
 {
- "lastRefresh": "2026-12-17T07:21:17Z",
+ "lastRefresh": "2026-12-17T10:02:03Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-beehiiv-governance-risk-and-compliance-grc-lead-u-s",
+   "title": "Governance, Risk, and Compliance (GRC) Lead (U.S.)",
+   "company": "beehiiv",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/beehiiv/jobs/governance-risk-and-compliance-grc-lead-u-s",
+   "posted": "2026-12-17T07:12:45Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 170000,
+   "payMax": 185000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Governance Risk and Compliance Lead",
+    "GRC Lead",
+    "Compliance Lead",
+    "Security Compliance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/lsyv7fwyvxvierab5dw4du6z7fsv",
+   "leave": "",
+   "addedAt": "2026-12-17T10:02:03Z"
+  },
+  {
+   "id": "himalayas-walmart-internal-director-program-management",
+   "title": "Director, Program Management",
+   "company": "Walmart - Internal",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/director-program-management-8386290787",
+   "posted": "2026-12-17T06:29:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 180000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Management Director",
+    "Program Director",
+    "Director of Operations",
+    "BPO Operations Director",
+    "Director Of Vendor Management"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-17T10:02:03Z"
+  },
   {
    "id": "himalayas-clubessential-senior-program-manager-ai-transformation",
    "title": "Senior Program Manager, AI Transformation",
