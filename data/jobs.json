@@ -1,11 +1,86 @@
 {
- "lastRefresh": "2026-12-17T02:58:55Z",
+ "lastRefresh": "2026-12-17T03:57:23Z",
  "sources": {
-  "Himalayas": 9,
+  "Himalayas": 5,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-cerence-senior-operations-manager-product-and-technology",
+   "title": "Senior Operations Manager, Product and Technology",
+   "company": "Cerence",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cerence/jobs/senior-operations-manager-product-and-technology",
+   "posted": "2026-12-17T02:25:42Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Manager",
+    "Product Operations Manager",
+    "Technology Operations Manager",
+    "Business Operations Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/bgt46s0z5mff02xbdbldcs5n7eys",
+   "leave": "",
+   "addedAt": "2026-12-17T03:57:23Z"
+  },
+  {
+   "id": "himalayas-medispend-senior-manager-compliance-services",
+   "title": "Senior Manager, Compliance Services",
+   "company": "MediSpend",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/medispend/jobs/senior-manager-compliance-services",
+   "posted": "2026-12-17T01:53:22Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 120000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Service Compliance Manager",
+    "Compliance Manager",
+    "Subject Matter Expert",
+    "Regulatory Compliance Manager",
+    "Life Sciences Compliance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/cbq5b2iqxl8gw1ffk8jflz0dr9hk",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-17T03:57:23Z"
+  },
+  {
+   "id": "himalayas-vmg-health-senior-manager-strategic-compliance-services",
+   "title": "Senior Manager, Strategic & Compliance Services",
+   "company": "Vmg-Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/vmg-health/jobs/senior-manager-strategic-compliance-services",
+   "posted": "2026-12-17T01:52:57Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Healthcare Consultant",
+    "Compliance Consultant",
+    "Consulting Manager",
+    "Healthcare Compliance Manager",
+    "Strategic Services Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-17T03:57:23Z"
+  },
   {
    "id": "himalayas-wendt-partners-technical-project-lead-manager-hubspot-integrations-migrations",
    "title": "Technical Project Lead Manager, HubSpot Integrations & Migrations",
@@ -55,6 +130,55 @@
    "logo": "https://cdn-images.himalayas.app/jsu42e2y1vvpj29hy3yhgswj4gsg",
    "leave": "",
    "addedAt": "2026-12-17T01:21:49Z"
+  },
+  {
+   "id": "himalayas-ciena-director-m-a-integration-and-transformation",
+   "title": "Director, M&A Integration and Transformation",
+   "company": "Ciena",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ciena/jobs/director-m-a-integration-and-transformation",
+   "posted": "2026-12-16T23:21:06Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 165100,
+   "payMax": 263700,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of M&A Integration",
+    "M&A Integration Director",
+    "Corporate Development Director",
+    "Transformation Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/kmapg7mcbt8vxo2xcdublgwg8l42",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-17T03:57:23Z"
+  },
+  {
+   "id": "himalayas-catholic-relief-services-program-manager-ii-meal-multi-country-agricultural-production-and-resilience-p",
+   "title": "Program Manager II, MEAL, Multi-Country Agricultural Production and Resilience P",
+   "company": "Catholic Relief Services",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/catholic-relief-services/jobs/program-manager-ii-meal-multi-country-agricultural-production-and-resilience-p",
+   "posted": "2026-12-16T23:05:53Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "MEAL Manager",
+    "Monitoring And Evaluation Manager",
+    "Project Manager",
+    "Agricultural Program Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/h23axx75ihd839wlh8151fwz4whb",
+   "leave": "",
+   "addedAt": "2026-12-17T03:57:23Z"
   },
   {
    "id": "himalayas-turner-townsend-project-manager-healthcare-construction",
