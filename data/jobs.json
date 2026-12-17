@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-17T19:03:01Z",
+ "lastRefresh": "2026-12-17T19:52:13Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -103,6 +103,31 @@
    "logo": "https://cdn-images.himalayas.app/yclez9gtk13v7mb7k73pgx65prrs",
    "leave": "",
    "addedAt": "2026-12-17T17:50:59Z"
+  },
+  {
+   "id": "himalayas-penrod-project-manager",
+   "title": "Project Manager",
+   "company": "Penrod",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/penrod/jobs/project-manager",
+   "posted": "2026-12-17T14:56:39Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 81000,
+   "payMax": 143000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Technical Project Manager",
+    "Implementation Project Manager",
+    "Salesforce Project Manager",
+    "IT Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-17T19:52:13Z"
   },
   {
    "id": "himalayas-walmart-internal-usa-senior-manager-advanced-analytics-technical-program-manager",
