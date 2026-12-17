@@ -1,11 +1,60 @@
 {
- "lastRefresh": "2026-12-17T05:00:20Z",
+ "lastRefresh": "2026-12-17T05:57:01Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-clubessential-senior-program-manager-ai-transformation",
+   "title": "Senior Program Manager, AI Transformation",
+   "company": "Clubessential",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clubessential/jobs/senior-program-manager-ai-transformation",
+   "posted": "2026-12-17T05:07:50Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Project Manager",
+    "Transformation Program Manager",
+    "AI Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-17T05:57:01Z"
+  },
+  {
+   "id": "himalayas-kinective-manager-project-management",
+   "title": "Manager, Project Management",
+   "company": "Kinective",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/kinective/jobs/manager-project-management",
+   "posted": "2026-12-17T03:16:30Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Management",
+    "Program Manager",
+    "Project Manager",
+    "PMO Manager",
+    "Project Delivery Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/bqg5ug8e6dtvi1itmvvcy33nx4mf",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-17T05:57:01Z"
+  },
   {
    "id": "himalayas-cerence-senior-operations-manager-product-and-technology",
    "title": "Senior Operations Manager, Product and Technology",
@@ -471,6 +520,31 @@
    "logo": "https://cdn-images.himalayas.app/4pugix8npyl2uv8zjw5dh406zk2m",
    "leave": "",
    "addedAt": "2026-12-17T02:58:55Z"
+  },
+  {
+   "id": "himalayas-coventek-inc-cybersecurity-grc-risk-analyst",
+   "title": "Cybersecurity GRC Risk Analyst",
+   "company": "COVENTEK, INC.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/coventek-inc/jobs/cybersecurity-grc-risk-analyst",
+   "posted": "2026-12-16T19:59:38Z",
+   "family": "grc",
+   "type": "contract",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Cybersecurity GRC Analyst",
+    "GRC Analyst",
+    "Risk Management Analyst",
+    "Cybersecurity Compliance Analyst",
+    "Information Security Risk Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/impg87871c2ph312y5f252v25m20",
+   "leave": "",
+   "addedAt": "2026-12-17T05:57:01Z"
   },
   {
    "id": "himalayas-bloom-equity-partners-technical-project-manager",
