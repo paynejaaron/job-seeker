@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-16T22:50:42Z",
+ "lastRefresh": "2026-12-17T01:21:49Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-rsa-security-senior-consultant-product-program-management",
+   "title": "Senior Consultant, Product Program Management",
+   "company": "RSA Security",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rsa-security/jobs/senior-consultant-product-program-management-4559693725",
+   "posted": "2026-12-17T00:00:29Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 130000,
+   "payMax": 150000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Product Program Manager",
+    "Product Operations Manager",
+    "Program Management Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jsu42e2y1vvpj29hy3yhgswj4gsg",
+   "leave": "",
+   "addedAt": "2026-12-17T01:21:49Z"
+  },
   {
    "id": "himalayas-senture-federal-housing-project-manager",
    "title": "Federal Housing Project Manager",
