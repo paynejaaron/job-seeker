@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-18T04:02:14Z",
+ "lastRefresh": "2026-12-18T05:01:39Z",
  "sources": {
-  "Himalayas": 3,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
@@ -29,6 +29,31 @@
    "logo": "https://cdn-images.himalayas.app/yeewraw6edu9oniuna4e0onpxwy9",
    "leave": "",
    "addedAt": "2026-12-18T04:02:14Z"
+  },
+  {
+   "id": "himalayas-cerity-partners-management-llc-security-grc-lead",
+   "title": "Security GRC Lead",
+   "company": "Cerity Partners Management LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cerity-partners-management-llc/jobs/security-grc-lead",
+   "posted": "2026-12-18T02:32:21Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 170000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Security GRC Lead",
+    "Compliance Lead",
+    "GRC Lead",
+    "IT Audit Manager",
+    "Security Compliance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/dtzxveijfrlx9jv8hv0v75oajbxu",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-18T05:01:39Z"
   },
   {
    "id": "himalayas-evry-health-project-manager",
