@@ -1,8 +1,8 @@
 {
- "lastRefresh": "2026-12-18T09:04:40Z",
+ "lastRefresh": "2026-12-18T10:00:28Z",
  "sources": {
-  "Himalayas": 14,
-  "Remotive": 0,
+  "Himalayas": 1,
+  "Remotive": 1,
   "USAJobs.gov": 0
  },
  "jobs": [
@@ -301,6 +301,31 @@
    "logo": "https://cdn-images.himalayas.app/3gtf5lp37dzqzvi4q2fom3se7b9u",
    "leave": "",
    "addedAt": "2026-12-18T09:04:40Z"
+  },
+  {
+   "id": "himalayas-convertr-head-of-enablement",
+   "title": "Head of Enablement",
+   "company": "Convertr",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/convertr/jobs/head-of-enablement",
+   "posted": "2026-12-18T05:27:28Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Sales Enablement Head",
+    "Sales Enablement Leader",
+    "Enablement Manager",
+    "Sales Training Manager",
+    "Revenue Enablement Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/wj1ht37gw9nkmug963n9i03663h6",
+   "leave": "",
+   "addedAt": "2026-12-18T10:00:28Z"
   },
   {
    "id": "himalayas-canam-group-senior-project-manager",
@@ -937,6 +962,32 @@
    "logo": "https://cdn-images.himalayas.app/1yw5wxk4xmr1vjbbg62oqmofl64k",
    "leave": "",
    "addedAt": "2026-12-17T13:18:26Z"
+  },
+  {
+   "id": "remotive-ynab-relentlessly-curious-payments-operations-specialist",
+   "title": "Relentlessly Curious Payments Operations Specialist",
+   "company": "YNAB",
+   "source": "Remotive",
+   "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+   "posted": "2026-12-17T08:53:56Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 75000.0,
+   "payMax": 95000.0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "accounting",
+    "go",
+    "sql",
+    "teaching",
+    "AI/ML",
+    "documentation"
+   ],
+   "excerpt": "",
+   "logo": "https://remotive.com/job/2091220/logo",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-18T10:00:28Z"
   },
   {
    "id": "himalayas-winrock-international-senior-technical-lead-program-design-agriculture",
