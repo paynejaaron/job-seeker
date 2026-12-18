@@ -1,11 +1,85 @@
 {
- "lastRefresh": "2026-12-18T01:19:55Z",
+ "lastRefresh": "2026-12-18T04:02:14Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-motional-head-of-technical-program-management",
+   "title": "Head of Technical Program Management",
+   "company": "Motional",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/motional/jobs/head-of-technical-program-management",
+   "posted": "2026-12-18T03:35:42Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 256000,
+   "payMax": 384000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Technical Program Management",
+    "Technical Program Manager",
+    "Program Management Director",
+    "Engineering Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/yeewraw6edu9oniuna4e0onpxwy9",
+   "leave": "",
+   "addedAt": "2026-12-18T04:02:14Z"
+  },
+  {
+   "id": "himalayas-evry-health-project-manager",
+   "title": "Project Manager",
+   "company": "Evry Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/evry-health/jobs/project-manager",
+   "posted": "2026-12-18T00:32:12Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Technical Project Manager",
+    "Program Manager",
+    "IT Project Manager",
+    "PMO Lead"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/bwasm4km7ijhws2sg4i3nfzyt0lt",
+   "leave": "",
+   "addedAt": "2026-12-18T04:02:14Z"
+  },
+  {
+   "id": "himalayas-emory-university-senior-manager-portfolio-objectives-key-results-and-readiness-emory-health",
+   "title": "Senior Manager Portfolio, Objectives & Key Results and Readiness - Emory Health",
+   "company": "Emory University",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/emory-university/jobs/senior-manager-portfolio-objectives-key-results-and-readiness-emory-health",
+   "posted": "2026-12-18T00:01:07Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Portfolio Manager",
+    "Transformation Program Manager",
+    "Program Manager",
+    "Strategy Manager",
+    "Business Readiness Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4uo7g1od1i7iczqf8sb6oy9paiib",
+   "leave": "",
+   "addedAt": "2026-12-18T04:02:14Z"
+  },
   {
    "id": "himalayas-pathways-2-solutions-inc-telehealth-scheduling-project-manager",
    "title": "Telehealth Scheduling Project Manager",
