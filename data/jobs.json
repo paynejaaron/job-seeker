@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-18T19:56:24Z",
+ "lastRefresh": "2026-12-18T22:50:22Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-goodwill-industries-international-inc-project-manager",
+   "title": "Project Manager",
+   "company": "Goodwill Industries International, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/goodwill-industries-international-inc/jobs/project-manager",
+   "posted": "2026-12-18T20:22:05Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 105000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "Project Management Office Manager",
+    "Enterprise Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/d9847xa3fd3s5ppg18e66h4wms3o",
+   "leave": "",
+   "addedAt": "2026-12-18T22:50:22Z"
+  },
   {
    "id": "himalayas-gorman-company-maintenance-operations-program-manager",
    "title": "Maintenance Operations Program Manager",
