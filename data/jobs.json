@@ -1,11 +1,59 @@
 {
- "lastRefresh": "2026-12-18T23:47:13Z",
+ "lastRefresh": "2026-12-19T01:19:42Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-huntridge-labs-llc-program-manager-federal-data-modernization",
+   "title": "Program Manager-Federal Data Modernization",
+   "company": "Huntridge Labs, LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/huntridge-labs-llc/jobs/program-manager-federal-data-modernization",
+   "posted": "2026-12-19T00:17:29Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 170000,
+   "payMax": 180000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "IT Program Manager",
+    "Federal Program Manager",
+    "Data Modernization Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/v3n30fdbqnnorr6842d0thi3slbx",
+   "leave": "",
+   "addedAt": "2026-12-19T01:19:42Z"
+  },
+  {
+   "id": "himalayas-carrier-senior-program-manager-supply-chain",
+   "title": "Senior Program Manager, Supply Chain",
+   "company": "Carrier",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/carrier-com/jobs/senior-program-manager-supply-chain",
+   "posted": "2026-12-18T22:37:23Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 117500,
+   "payMax": 234500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Supply Chain Program Manager",
+    "Project Manager",
+    "Engineering Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/b6jiwu9lo1sd6yzhh64wc6nl0tbx",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-19T01:19:42Z"
+  },
   {
    "id": "himalayas-goodwill-industries-international-inc-project-manager",
    "title": "Project Manager",
