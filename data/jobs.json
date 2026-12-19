@@ -1,11 +1,58 @@
 {
- "lastRefresh": "2026-12-19T01:19:42Z",
+ "lastRefresh": "2026-12-19T02:57:21Z",
  "sources": {
   "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-gxo-logistics-project-implementations-manager-1st-shift-travel-remote-tx-us-99999",
+   "title": "Project Implementations Manager - 1st Shift - Travel (Remote, TX, US, 99999)",
+   "company": "GXO Logistics",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/gxo-logistics/jobs/project-implementations-manager-1st-shift-travel-remote-tx-us-99999",
+   "posted": "2026-12-19T02:42:22Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Implementation Project Manager",
+    "Project Manager",
+    "Implementation Manager",
+    "Program Manager",
+    "Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/muvo804w73s935rhm51kdwls3oj7",
+   "leave": "",
+   "addedAt": "2026-12-19T02:57:21Z"
+  },
+  {
+   "id": "himalayas-clera-chief-of-staff-to-the-ceo",
+   "title": "Chief of Staff to the CEO",
+   "company": "Clera",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clera/jobs/chief-of-staff-to-the-ceo",
+   "posted": "2026-12-19T01:54:11Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 225000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "CEO Chief Of Staff",
+    "Chief of Staff"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/z11c895bz8deyorqazb0txl3dgfp",
+   "leave": "",
+   "addedAt": "2026-12-19T02:57:21Z"
+  },
   {
    "id": "himalayas-huntridge-labs-llc-program-manager-federal-data-modernization",
    "title": "Program Manager-Federal Data Modernization",
