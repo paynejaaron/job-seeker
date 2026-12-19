@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-19T07:10:05Z",
+ "lastRefresh": "2026-12-19T13:52:28Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-dropbox-chief-of-staff-to-cto",
+   "title": "Chief of Staff to CTO",
+   "company": "Dropbox",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dropbox/jobs/chief-of-staff-to-cto",
+   "posted": "2026-12-19T13:46:45Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 154000,
+   "payMax": 234500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Executive Business Partner",
+    "Technical Program Manager",
+    "Product Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/w51fpwje317wppeafp8clyrazjsn",
+   "leave": "",
+   "addedAt": "2026-12-19T13:52:28Z"
+  },
   {
    "id": "himalayas-compass-group-technology-controls-and-compliance-analyst-remote-ga-us-remote",
    "title": "TECHNOLOGY CONTROLS AND COMPLIANCE ANALYST- (REMOTE, GA, US, REMOTE)",
@@ -30,6 +54,30 @@
    "logo": "https://cdn-images.himalayas.app/jdnanaahgyb852vm78ytnyht3wla",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-19T05:51:23Z"
+  },
+  {
+   "id": "himalayas-alvotech-program-manager",
+   "title": "Program Manager",
+   "company": "Alvotech",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/alvotech/jobs/program-manager",
+   "posted": "2026-12-19T04:37:44Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Technical Program Manager",
+    "Lifecycle Manager",
+    "Technology Transfer Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/359ab8t4dnuve6i55wt8rp5blk3x",
+   "leave": "",
+   "addedAt": "2026-12-19T13:52:28Z"
   },
   {
    "id": "himalayas-funtonetwork-green-it-delivery-project-manager-pierce-county-schools-consulting",
