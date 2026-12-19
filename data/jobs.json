@@ -1,11 +1,84 @@
 {
- "lastRefresh": "2026-12-19T03:56:59Z",
+ "lastRefresh": "2026-12-19T05:51:23Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-compass-group-technology-controls-and-compliance-analyst-remote-ga-us-remote",
+   "title": "TECHNOLOGY CONTROLS AND COMPLIANCE ANALYST- (REMOTE, GA, US, REMOTE)",
+   "company": "Compass Group",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/compass-group-be/jobs/technology-controls-and-compliance-analyst-remote-ga-us-remote",
+   "posted": "2026-12-19T05:12:15Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 100000,
+   "payMax": 114000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Controls and Compliance Analyst",
+    "IT Compliance Analyst",
+    "Security Compliance Analyst",
+    "IT Risk Analyst",
+    "Internal Controls Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jdnanaahgyb852vm78ytnyht3wla",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-19T05:51:23Z"
+  },
+  {
+   "id": "himalayas-funtonetwork-green-it-delivery-project-manager-pierce-county-schools-consulting",
+   "title": "🟢 Green — IT Delivery Project Manager — Pierce County Schools - Consulting",
+   "company": "FuntoNetwork",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/funtonetwork/jobs/green-it-delivery-project-manager-pierce-county-schools-consulting",
+   "posted": "2026-12-19T03:56:24Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Project Manager",
+    "IT Delivery Project Manager",
+    "Infrastructure Project Manager",
+    "Virtualization Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/cwz6hoyudwbi4ilt3jmgv89bc0a2",
+   "leave": "",
+   "addedAt": "2026-12-19T05:51:23Z"
+  },
+  {
+   "id": "himalayas-seedtrust-bsa-aml-officer-day-to-day-program-us-based-remote",
+   "title": "BSA/AML Officer - Day-to-Day Program (US Based - Remote)",
+   "company": "SeedTrust",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/seedtrust/jobs/bsa-aml-officer-day-to-day-program-us-based-remote",
+   "posted": "2026-12-19T03:25:24Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 95000,
+   "payMax": 120000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "AML Compliance Officer",
+    "Financial Crime Analyst",
+    "AML Investigator",
+    "Compliance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/szeg9b38326otj21s1ctuecqdy20",
+   "leave": "",
+   "addedAt": "2026-12-19T05:51:23Z"
+  },
   {
    "id": "himalayas-gxo-logistics-project-implementations-manager-1st-shift-travel-remote-tx-us-99999",
    "title": "Project Implementations Manager - 1st Shift - Travel (Remote, TX, US, 99999)",
@@ -26998,28 +27071,6 @@
    "excerpt": "",
    "addedAt": "2026-12-03T04:56:50Z",
    "leave": "Paid parental leave · 12 wks (federal)"
-  },
-  {
-   "id": "himalayas-darkroom-chief-of-staff-to-the-ceo",
-   "title": "Chief of Staff to the CEO",
-   "company": "Darkroom",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/darkroom/jobs/chief-of-staff-to-the-ceo",
-   "posted": "2026-11-04T05:44:36Z",
-   "family": "ops",
-   "type": "full-time",
-   "payMin": 175000,
-   "payMax": 225000,
-   "payUnit": "year",
-   "remoteScope": "Remote (US)",
-   "tags": [
-    "CEO Chief Of Staff",
-    "Chief of Staff",
-    "Executive Chief Of Staff"
-   ],
-   "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z",
-   "logo": "https://cdn-images.himalayas.app/zir5bg4e46y031xclwqmqjm2ek7t"
   }
  ]
 }
