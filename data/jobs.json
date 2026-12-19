@@ -1,11 +1,60 @@
 {
- "lastRefresh": "2026-12-19T18:56:46Z",
+ "lastRefresh": "2026-12-19T19:48:16Z",
  "sources": {
-  "Himalayas": 10,
+  "Himalayas": 6,
   "Remotive": 0,
   "USAJobs.gov": 0
  },
  "jobs": [
+  {
+   "id": "himalayas-academy-of-art-university-director-of-web-strategy-growth",
+   "title": "Director of Web Strategy & Growth",
+   "company": "Academy of Art University",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/academy-of-art-university/jobs/director-of-web-strategy-growth",
+   "posted": "2026-12-19T18:46:30Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 130000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Website Strategy Director",
+    "Growth Director",
+    "Digital Strategy Director",
+    "Director of Digital Product",
+    "Director of Digital Marketing"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/hja0xnngwlauvfueq3z3722wt0xr",
+   "leave": "",
+   "addedAt": "2026-12-19T19:48:16Z"
+  },
+  {
+   "id": "himalayas-abbvie-study-project-manager-ii-oncology",
+   "title": "Study Project Manager II - Oncology",
+   "company": "AbbVie",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/abbvie/jobs/study-project-manager-ii-oncology",
+   "posted": "2026-12-19T18:43:38Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 124500,
+   "payMax": 236500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Clinical Trial Project Manager",
+    "Clinical Project Manager",
+    "Clinical Operations Manager",
+    "Pharmaceutical Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/kfge4z8cvd7atx3yyf2mdwi3ptl1",
+   "leave": "",
+   "addedAt": "2026-12-19T19:48:16Z"
+  },
   {
    "id": "himalayas-leidos-principal-project-manager",
    "title": "Principal Project Manager",
@@ -54,6 +103,56 @@
    "logo": "https://cdn-images.himalayas.app/ndux6og69mcxqk5aa2xro5w9yf3l",
    "leave": "",
    "addedAt": "2026-12-19T18:56:46Z"
+  },
+  {
+   "id": "himalayas-cardinal-health-advisor-internal-audit-it-sox",
+   "title": "Advisor, Internal Audit - IT SOX",
+   "company": "Cardinal Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cardinal-health/jobs/advisor-internal-audit-it-sox",
+   "posted": "2026-12-19T18:39:17Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 82100,
+   "payMax": 117200,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Internal Auditor",
+    "It Auditor",
+    "IT SOX Advisor",
+    "Compliance Auditor",
+    "Technology Auditor"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ll0pthx49ae70pecjqoi3akuyyd4",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-19T19:48:16Z"
+  },
+  {
+   "id": "himalayas-humana-director-stars-hedis-improvement-and-operations-care-coordination",
+   "title": "Director, Stars HEDIS Improvement and Operations – Care Coordination",
+   "company": "Humana",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/humana/jobs/director-stars-hedis-improvement-and-operations-care-coordination",
+   "posted": "2026-12-19T17:45:26Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 206300,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Quality Improvement",
+    "Director Of HEDIS",
+    "Clinical Quality Director",
+    "Healthcare Quality Director",
+    "Stars Program Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/1g3s0vd2kg0b6yshyfzsrs0lta7u",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-19T19:48:16Z"
   },
   {
    "id": "himalayas-ferguson-project-management-manager",
@@ -128,6 +227,31 @@
    "logo": "https://cdn-images.himalayas.app/wpdohdjmkzzwohysf3w1kd8b42c4",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-19T17:45:00Z"
+  },
+  {
+   "id": "himalayas-guidehouse-financial-systems-and-portfolio-manager",
+   "title": "Financial Systems and Portfolio Manager",
+   "company": "Guidehouse",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/guidehouse/jobs/financial-systems-and-portfolio-manager",
+   "posted": "2026-12-19T16:49:01Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 113000,
+   "payMax": 188000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Financial Systems Manager",
+    "Portfolio Manager",
+    "Financial Systems Consultant",
+    "ERP Modernization Manager",
+    "Finance Technology Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ks5m3qmjuhimg4pvxi9rfgdnavoh",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-19T19:48:16Z"
   },
   {
    "id": "himalayas-intervarsity-field-operations-director-ii-global-link",
@@ -300,6 +424,31 @@
    "logo": "https://cdn-images.himalayas.app/ss09qf3tugk8fa15ftc2z13kel2a",
    "leave": "",
    "addedAt": "2026-12-19T17:45:00Z"
+  },
+  {
+   "id": "himalayas-solv-energy-vp-enterprise-pmo",
+   "title": "VP, Enterprise PMO",
+   "company": "SOLV Energy",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/solv-energy/jobs/vp-enterprise-pmo",
+   "posted": "2026-12-19T15:46:08Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 218809,
+   "payMax": 291016,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "PMO Manager",
+    "VP of Program Management Office",
+    "Director Of Program Management",
+    "Portfolio Executive",
+    "M&A Integration Lead"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/sxmkui79dn090bl16nltct3gsza2",
+   "leave": "",
+   "addedAt": "2026-12-19T19:48:16Z"
   },
   {
    "id": "himalayas-community-health-systems-project-portfolio-manager-remote",
