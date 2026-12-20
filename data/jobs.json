@@ -1,11 +1,36 @@
 {
- "lastRefresh": "2026-12-20T04:55:37Z",
+ "lastRefresh": "2026-12-20T05:50:45Z",
  "sources": {
-  "Himalayas": 4,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-vaxcare-manager-national-system-strategy-operations",
+   "title": "Manager, National System Strategy & Operations",
+   "company": "VaxCare",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/vaxcare/jobs/manager-national-system-strategy-operations",
+   "posted": "2026-12-20T04:59:33Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Account Manager",
+    "Business Development Manager",
+    "Healthcare Sales Manager",
+    "Sales Operations Manager",
+    "Partnerships Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/exqh0jl7tvtx1vwwtz35marils8k",
+   "leave": "",
+   "addedAt": "2026-12-20T05:50:45Z"
+  },
   {
    "id": "himalayas-hace-partnership-engagement-manager",
    "title": "PARTNERSHIP ENGAGEMENT MANAGER",
