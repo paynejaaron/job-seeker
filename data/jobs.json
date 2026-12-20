@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-20T21:59:27Z",
+ "lastRefresh": "2026-12-20T22:58:33Z",
  "sources": {
-  "Himalayas": 10,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -128,6 +128,29 @@
    "addedAt": "2026-12-20T21:59:27Z"
   },
   {
+   "id": "himalayas-revolution-medicines-director-regulatory-affairs",
+   "title": "Director, Regulatory Affairs",
+   "company": "Revolution Medicines",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/revolution-medicines/jobs/director-regulatory-affairs",
+   "posted": "2026-12-20T20:22:30Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 201000,
+   "payMax": 251000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Regulatory Affairs",
+    "Regulatory Affairs Director",
+    "Regulatory Strategy Director"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-20T22:58:33Z"
+  },
+  {
    "id": "himalayas-walmart-internal-senior-manager-business-strategy-spark-earnings-excellence-global-strategy",
    "title": "Senior Manager, Business Strategy (Spark Earnings Excellence - Global Strategy)",
    "company": "Walmart - Internal",
@@ -200,6 +223,29 @@
    "logo": "https://cdn-images.himalayas.app/1syj0fretgyi8l1tecxyi7b89op0",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-20T21:59:27Z"
+  },
+  {
+   "id": "himalayas-walmart-internal-usa-senior-manager-business-strategy-spark-earnings-excellence-global-stra",
+   "title": "(USA) Senior Manager, Business Strategy (Spark Earnings Excellence – Global Stra",
+   "company": "Walmart - Internal",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/usa-senior-manager-business-strategy-spark-earnings-excellence-global-stra",
+   "posted": "2026-12-20T18:46:06Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 108000,
+   "payMax": 216000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Strategy Manager",
+    "Strategy Manager",
+    "Strategic Planning Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-20T22:58:33Z"
   },
   {
    "id": "himalayas-national-carwash-solutions-project-manager-implementation",
