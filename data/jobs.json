@@ -1,11 +1,109 @@
 {
- "lastRefresh": "2026-12-20T01:58:14Z",
+ "lastRefresh": "2026-12-20T04:55:37Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-hace-partnership-engagement-manager",
+   "title": "PARTNERSHIP ENGAGEMENT MANAGER",
+   "company": "HACE",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/hace/jobs/partnership-engagement-manager",
+   "posted": "2026-12-20T03:38:26Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 50000,
+   "payMax": 65000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Partner Engagement Manager",
+    "Partnerships Manager",
+    "Account Manager",
+    "Business Development Manager",
+    "Client Relationship Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/939pz9p8glezs69494rjto10fjez",
+   "leave": "",
+   "addedAt": "2026-12-20T04:55:37Z"
+  },
+  {
+   "id": "himalayas-newtekone-portfolio-manager",
+   "title": "Portfolio Manager",
+   "company": "NewtekOne",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/newtekone/jobs/portfolio-manager",
+   "posted": "2026-12-20T02:20:39Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Portfolio Manager",
+    "Credit Portfolio Management",
+    "Loan Servicing Manager",
+    "Commercial Loan Workout Manager",
+    "Collections Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/dhtda2g1osmlucirwllezlf3t1om",
+   "leave": "",
+   "addedAt": "2026-12-20T04:55:37Z"
+  },
+  {
+   "id": "himalayas-entrata-implementation-project-manager",
+   "title": "Implementation Project Manager",
+   "company": "Entrata",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/entrata/jobs/implementation-project-manager",
+   "posted": "2026-12-20T01:32:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 62300,
+   "payMax": 99400,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Implementation Project Manager",
+    "Project Manager",
+    "Client Implementation Manager",
+    "Technical Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/fo1mffz93j1bj49tza0jbt8h03wo",
+   "leave": "",
+   "addedAt": "2026-12-20T04:55:37Z"
+  },
+  {
+   "id": "himalayas-xerces-society-inc-pollinator-and-living-lands-program-director",
+   "title": "Pollinator and Living Lands Program Director",
+   "company": "Xerces Society Inc",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/xerces-society-inc/jobs/pollinator-and-living-lands-program-director",
+   "posted": "2026-12-20T01:05:54Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 145000,
+   "payMax": 145000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Conservation Program Manager",
+    "Pollinator Conservation Director",
+    "Habitat Restoration Program Director",
+    "Biodiversity Conservation Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/2j8xbp7epuv66ldwjwulv6e5rzfs",
+   "leave": "",
+   "addedAt": "2026-12-20T04:55:37Z"
+  },
   {
    "id": "himalayas-ondo-finance-business-operations-senior-associate",
    "title": "Business Operations, Senior Associate",
