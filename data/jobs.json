@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-20T17:16:29Z",
+ "lastRefresh": "2026-12-20T18:00:14Z",
  "sources": {
-  "Himalayas": 5,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -53,6 +53,53 @@
    "logo": "",
    "leave": "",
    "addedAt": "2026-12-20T17:16:29Z"
+  },
+  {
+   "id": "himalayas-community-catalyst-senior-director-of-program-operations",
+   "title": "Senior Director of Program Operations",
+   "company": "Community Catalyst",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/community-catalyst/jobs/senior-director-of-program-operations",
+   "posted": "2026-12-20T15:38:55Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 160000,
+   "payMax": 175000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Operations Director",
+    "Grants Management Director"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-20T18:00:14Z"
+  },
+  {
+   "id": "himalayas-ge-healthcare-head-of-compliance-pharmaceutical-diagnostics",
+   "title": "Head of Compliance, Pharmaceutical Diagnostics",
+   "company": "GE HealthCare",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ge-healthcare/jobs/head-of-compliance-pharmaceutical-diagnostics",
+   "posted": "2026-12-20T13:38:51Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 208000,
+   "payMax": 312000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Director",
+    "Head Of Compliance",
+    "Director Of Compliance",
+    "Healthcare Compliance Director",
+    "Pharmaceutical Compliance Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/osoon1pewm898snf9jspqkt8eyyz",
+   "leave": "",
+   "addedAt": "2026-12-20T18:00:14Z"
   },
   {
    "id": "himalayas-ge-healthcare-director-program-delivery-cmu-outcomes",
