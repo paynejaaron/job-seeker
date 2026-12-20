@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-20T22:58:33Z",
+ "lastRefresh": "2026-12-20T23:55:09Z",
  "sources": {
-  "Himalayas": 2,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -126,6 +126,31 @@
    "logo": "https://cdn-images.himalayas.app/hv4f5ic4hx6nyni2nd0kn5j31f7p",
    "leave": "",
    "addedAt": "2026-12-20T21:59:27Z"
+  },
+  {
+   "id": "himalayas-meta-care-inc-director-of-population-health-care-management-operations-rn",
+   "title": "Director of Population Health & Care Management Operations (RN)",
+   "company": "Meta Care Inc",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/meta-care-inc/jobs/director-of-population-health-care-management-operations-rn",
+   "posted": "2026-12-20T20:33:47Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 75000,
+   "payMax": 90000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Population Health And Care Management",
+    "Director Of Care Management",
+    "Healthcare Operations Director",
+    "Population Health Manager",
+    "Managed Care Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/hyc31ld3ofk3uztcockfazl98mit",
+   "leave": "",
+   "addedAt": "2026-12-20T23:55:09Z"
   },
   {
    "id": "himalayas-revolution-medicines-director-regulatory-affairs",
