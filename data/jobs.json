@@ -1,9 +1,9 @@
 {
- "lastRefresh": "2026-12-21T04:12:51Z",
+ "lastRefresh": "2026-12-21T05:18:24Z",
  "sources": {
-  "Himalayas": 1,
+  "Himalayas": 0,
   "Remotive": 0,
-  "USAJobs.gov": 1
+  "USAJobs.gov": 2
  },
  "jobs": [
   {
@@ -55,6 +55,27 @@
    "logo": "https://cdn-images.himalayas.app/bv8vn6puw123i30pgt4i29ajovvx",
    "leave": "Parental leave · 8 mo",
    "addedAt": "2026-12-21T01:46:39Z"
+  },
+  {
+   "id": "usajobs-gov-veterans-health-administration-supervisory-program-analyst",
+   "title": "Supervisory Program Analyst",
+   "company": "Veterans Health Administration",
+   "source": "USAJobs.gov",
+   "url": "https://www.usajobs.gov/job/897361300",
+   "posted": "2026-12-21T00:00:00Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 89508.0,
+   "payMax": 145468.0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Department of Veterans Affairs"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave · 12 wks (federal)",
+   "addedAt": "2026-12-21T05:18:24Z"
   },
   {
    "id": "himalayas-halker-consulting-project-manager-power-services",
