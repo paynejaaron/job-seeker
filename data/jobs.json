@@ -1,9 +1,9 @@
 {
- "lastRefresh": "2026-12-21T11:59:05Z",
+ "lastRefresh": "2026-12-21T13:24:36Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
-  "USAJobs.gov": 1
+  "USAJobs.gov": 2
  },
  "jobs": [
   {
@@ -55,6 +55,51 @@
    "logo": "",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-21T11:05:00Z"
+  },
+  {
+   "id": "usajobs-gov-office-of-accountability-and-whistleblower-protection-director-intake-and-referral-division-supervisory-mana",
+   "title": "Director - Intake and Referral Division (Supervisory Management and Program Analyst)",
+   "company": "Office of Accountability and Whistleblower Protection",
+   "source": "USAJobs.gov",
+   "url": "https://www.usajobs.gov/job/897430000",
+   "posted": "2026-12-21T08:15:34Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 126384.0,
+   "payMax": 197200.0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Department of Veterans Affairs"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave · 12 wks (federal)",
+   "addedAt": "2026-12-21T13:24:36Z"
+  },
+  {
+   "id": "himalayas-natera-associate-director-director-strategy-competitive-intelligence-and-business-o",
+   "title": "Associate Director / Director, Strategy, Competitive Intelligence and Business O",
+   "company": "Natera",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/natera/jobs/associate-director-director-strategy-competitive-intelligence-and-business-o",
+   "posted": "2026-12-21T08:11:15Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 193600,
+   "payMax": 242000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Strategy",
+    "Business Operations Director",
+    "Competitive Intelligence Director",
+    "Corporate Strategy Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/1e5nqzbnkuslvqv7prrbpwkw41tg",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-21T13:24:36Z"
   },
   {
    "id": "himalayas-otsuka-pharmaceutical-associate-director-enterprise-integration-strategic-planning-operations",
