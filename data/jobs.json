@@ -1,11 +1,61 @@
 {
- "lastRefresh": "2026-12-21T09:20:52Z",
+ "lastRefresh": "2026-12-21T11:05:00Z",
  "sources": {
-  "Himalayas": 8,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-rtx-senior-manager-requirements-and-capabilities-business-development-strategic-d",
+   "title": "Senior Manager, Requirements and Capabilities/Business Development – Strategic D",
+   "company": "RTX",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rtx/jobs/senior-manager-requirements-and-capabilities-business-development-strategic-d",
+   "posted": "2026-12-21T09:46:37Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 132400,
+   "payMax": 251600,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Development Manager",
+    "Requirements Management",
+    "Capture Manager",
+    "Program Manager",
+    "Proposal Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/x5w7ff5sveyxb57w8jli1v0tu1bx",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-21T11:05:00Z"
+  },
+  {
+   "id": "himalayas-undauntedk12-program-director",
+   "title": "Program Director",
+   "company": "UndauntedK12",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/undauntedk12/jobs/program-director",
+   "posted": "2026-12-21T08:21:39Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 100000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Director",
+    "Climate Policy Director",
+    "Policy Director",
+    "Advocacy Director",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-21T11:05:00Z"
+  },
   {
    "id": "himalayas-otsuka-pharmaceutical-associate-director-enterprise-integration-strategic-planning-operations",
    "title": "Associate Director, Enterprise Integration, Strategic Planning & Operations",
@@ -30,6 +80,30 @@
    "logo": "https://cdn-images.himalayas.app/dijz9le68jju3uqx6xt3ogfcdtd5",
    "leave": "",
    "addedAt": "2026-12-21T09:20:52Z"
+  },
+  {
+   "id": "himalayas-assist-world-chief-of-staff",
+   "title": "Chief of Staff",
+   "company": "Assist World",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/assist-world/jobs/chief-of-staff",
+   "posted": "2026-12-21T05:56:02Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 1100,
+   "payMax": 1700,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Operations Lead",
+    "Business Operations Manager",
+    "Executive Assistant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/x2mmeeywfvtbh3gyk3nb9ao3qkus",
+   "leave": "",
+   "addedAt": "2026-12-21T11:05:00Z"
   },
   {
    "id": "himalayas-baker-tilly-director-core-banking-transformation",
