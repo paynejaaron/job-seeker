@@ -1,11 +1,37 @@
 {
- "lastRefresh": "2026-12-21T15:07:01Z",
+ "lastRefresh": "2026-12-21T22:54:44Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-cozl-labs-chief-of-staff",
+   "title": "Chief of Staff",
+   "company": "Cozl Labs",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/cozl-labs/jobs/chief-of-staff",
+   "posted": "2026-12-21T21:39:54Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 150000,
+   "payMax": 150000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Assistant Chief Of Staff",
+    "Head Of Staff",
+    "CEO Chief Of Staff",
+    "Chief Of Staff Operations",
+    "Executive Chief Of Staff"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4d6ryh3293io82h2ax2gf0somwf8",
+   "leave": "",
+   "addedAt": "2026-12-21T22:54:44Z"
+  },
   {
    "id": "himalayas-rtx-senior-manager-requirements-and-capabilities-business-development-strategic-d",
    "title": "Senior Manager, Requirements and Capabilities/Business Development – Strategic D",
