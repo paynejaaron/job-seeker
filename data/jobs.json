@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-21T22:54:44Z",
+ "lastRefresh": "2026-12-21T23:50:25Z",
  "sources": {
   "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-dlb-associates-program-manager-of-technical-development",
+   "title": "Program Manager of Technical Development",
+   "company": "DLB Associates",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dlb-associates/jobs/program-manager-of-technical-development-2168856799",
+   "posted": "2026-12-21T23:16:49Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 140000,
+   "payMax": 185000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Technical Program Manager",
+    "Commissioning Manager",
+    "Field Services Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-21T23:50:25Z"
+  },
   {
    "id": "himalayas-cozl-labs-chief-of-staff",
    "title": "Chief of Staff",
