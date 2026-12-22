@@ -1,11 +1,59 @@
 {
- "lastRefresh": "2026-12-22T10:03:32Z",
+ "lastRefresh": "2026-12-22T10:59:49Z",
  "sources": {
-  "Himalayas": 4,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-centurylink-senior-finance-analyst-datafin-ai-transformation-remote-us",
+   "title": "Senior Finance Analyst, DataFin AI Transformation (Remote, US)",
+   "company": "CenturyLink",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/centurylink/jobs/senior-finance-analyst-datafin-ai-transformation-remote-us",
+   "posted": "2026-12-22T09:57:43Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 67703,
+   "payMax": 99297,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Financial Analyst",
+    "FP&A Analyst",
+    "Finance Data Analyst",
+    "Business Finance Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/osqrrufwljt595myhntnoip8puic",
+   "leave": "",
+   "addedAt": "2026-12-22T10:59:49Z"
+  },
+  {
+   "id": "himalayas-ep-wealth-advisors-director-cybersecurity-risk-governance",
+   "title": "Director, Cybersecurity Risk & Governance",
+   "company": "EP Wealth Advisors",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ep-wealth-advisors/jobs/director-cybersecurity-risk-governance",
+   "posted": "2026-12-22T08:41:58Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 177000,
+   "payMax": 210000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Cybersecurity Director",
+    "Information Security Director",
+    "GRC Director",
+    "Director Of Third Party Risk Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/t9opmgv3mkdlmoj1k9et8cybzp2o",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-22T10:59:49Z"
+  },
   {
    "id": "himalayas-axios-senior-manager-local-expansion-operations",
    "title": "Senior Manager, Local Expansion Operations",
@@ -78,6 +126,30 @@
    "logo": "https://cdn-images.himalayas.app/bw3uazt2dbln3uvrihkgimiwit2b",
    "leave": "",
    "addedAt": "2026-12-22T10:03:32Z"
+  },
+  {
+   "id": "himalayas-twilio-senior-director-gtm-enablement",
+   "title": "Senior Director, GTM Enablement",
+   "company": "Twilio",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/twilio/jobs/senior-director-gtm-enablement",
+   "posted": "2026-12-22T06:52:01Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 211920,
+   "payMax": 280530,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "GTM Enablement Manager",
+    "Sales Enablement Director",
+    "Revenue Operations Director",
+    "Sales Operations Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/540gx6w3jpqpbhcthgz9624mrm98",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-22T10:59:49Z"
   },
   {
    "id": "himalayas-ahead-software-delivery-manager",
