@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-22T20:01:32Z",
+ "lastRefresh": "2026-12-22T20:58:40Z",
  "sources": {
-  "Himalayas": 7,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-nutrafol-packaging-operations-manager",
+   "title": "Packaging Operations Manager",
+   "company": "Nutrafol",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nutrafol/jobs/packaging-operations-manager",
+   "posted": "2026-12-22T17:11:31Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 115000,
+   "payMax": 130000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Packaging Manager",
+    "Packaging Project Manager",
+    "Supply Chain Manager",
+    "Product Development Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/o22yimvcqsglbeqnx5xut50rw6fm",
+   "leave": "",
+   "addedAt": "2026-12-22T20:58:40Z"
+  },
   {
    "id": "himalayas-oneforma-operations-analyst-2",
    "title": "Operations Analyst-2",
@@ -32,6 +56,30 @@
    "addedAt": "2026-12-22T20:01:32Z"
   },
   {
+   "id": "himalayas-bim-technology-management-electrical-project-manager",
+   "title": "Electrical Project Manager",
+   "company": "BIM Technology Management",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bim-technology-management/jobs/electrical-project-manager",
+   "posted": "2026-12-22T15:44:29Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 85000,
+   "payMax": 115000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Electrical BIM Project Manager",
+    "BIM Project Management",
+    "VDC Manager",
+    "Construction Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-22T20:58:40Z"
+  },
+  {
    "id": "himalayas-center-for-internet-security-inc-strategic-program-specialist-commercial-facilities-and-public-events-remote",
    "title": "Strategic Program Specialist, Commercial Facilities and Public Events - Remote",
    "company": "Center for Internet Security, Inc.",
@@ -55,6 +103,30 @@
    "logo": "https://cdn-images.himalayas.app/ov7ahta5sr32xymh4afv1513206p",
    "leave": "",
    "addedAt": "2026-12-22T20:01:32Z"
+  },
+  {
+   "id": "himalayas-children-s-funding-project-manager-strategic-partnerships",
+   "title": "Manager, Strategic Partnerships",
+   "company": "Children's Funding Project",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/children-s-funding-project/jobs/manager-strategic-partnerships",
+   "posted": "2026-12-22T15:40:25Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 76250,
+   "payMax": 81250,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Partnerships Manager",
+    "Strategic Partnerships Manager",
+    "Fund Development Manager",
+    "Grant Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-22T20:58:40Z"
   },
   {
    "id": "himalayas-ritchie-bros-technical-program-manager",
