@@ -1,11 +1,61 @@
 {
- "lastRefresh": "2026-12-22T10:59:49Z",
+ "lastRefresh": "2026-12-22T11:57:53Z",
  "sources": {
   "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-mineralys-therapeutics-manager-internal-controls",
+   "title": "Manager, Internal Controls",
+   "company": "Mineralys Therapeutics",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/mineralys-therapeutics/jobs/manager-internal-controls",
+   "posted": "2026-12-22T10:45:00Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 135000,
+   "payMax": 150000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Internal Controls Manager",
+    "SOX Compliance Manager",
+    "Internal Audit Manager",
+    "Risk Management Manager",
+    "Compliance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/c4rq0alxaegvynzbnwzggku26ckw",
+   "leave": "",
+   "addedAt": "2026-12-22T11:57:53Z"
+  },
+  {
+   "id": "himalayas-del-oro-consulting-business-transformation-change-management-lead",
+   "title": "Business Transformation Change Management Lead",
+   "company": "Del Oro Consulting",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/del-oro-consulting/jobs/business-transformation-change-management-lead",
+   "posted": "2026-12-22T10:09:14Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 75,
+   "payMax": 80,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Change Management Lead",
+    "Business Transformation Consultant",
+    "Change Management Consultant",
+    "Change Manager",
+    "Transformation Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/6lavnb60laz0jp3jm8a4ari7leov",
+   "leave": "",
+   "addedAt": "2026-12-22T11:57:53Z"
+  },
   {
    "id": "himalayas-centurylink-senior-finance-analyst-datafin-ai-transformation-remote-us",
    "title": "Senior Finance Analyst, DataFin AI Transformation (Remote, US)",
@@ -29,6 +79,31 @@
    "logo": "https://cdn-images.himalayas.app/osqrrufwljt595myhntnoip8puic",
    "leave": "",
    "addedAt": "2026-12-22T10:59:49Z"
+  },
+  {
+   "id": "himalayas-revolution-medicines-manager-operations-u-s-government-and-public-affairs",
+   "title": "Manager, Operations, U.S. Government and Public Affairs",
+   "company": "Revolution Medicines",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/revolution-medicines/jobs/manager-operations-u-s-government-and-public-affairs",
+   "posted": "2026-12-22T09:25:54Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 129000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations and Public Affairs Manager",
+    "Business Operations Manager",
+    "Program Manager",
+    "Operations Manager",
+    "Government Affairs Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-22T11:57:53Z"
   },
   {
    "id": "himalayas-ep-wealth-advisors-director-cybersecurity-risk-governance",
