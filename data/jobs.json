@@ -1,5 +1,5 @@
 {
- "lastRefresh": "2026-12-22T04:06:17Z",
+ "lastRefresh": "2026-12-22T05:07:09Z",
  "sources": {
   "Himalayas": 1,
   "Remotive": 0,
@@ -30,6 +30,31 @@
    "logo": "https://cdn-images.himalayas.app/fbxsdyhm90h7cs034xr6ew2vd7ra",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-22T04:06:17Z"
+  },
+  {
+   "id": "himalayas-legence-corporate-ai-transformation-lead",
+   "title": "Corporate AI Transformation Lead",
+   "company": "Legence",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/legence/jobs/corporate-ai-transformation-lead",
+   "posted": "2026-12-22T00:41:08Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 145000,
+   "payMax": 180000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "AI Transformation Lead",
+    "AI Implementation Lead",
+    "Applied AI Lead",
+    "AI Solutions Architect",
+    "Business Transformation Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-22T05:07:09Z"
   },
   {
    "id": "himalayas-dlb-associates-program-manager-of-technical-development",
