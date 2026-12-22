@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-22T21:54:09Z",
+ "lastRefresh": "2026-12-22T22:52:16Z",
  "sources": {
-  "Himalayas": 7,
+  "Himalayas": 6,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-job-mobz-program-manager-of-protective-operations",
+   "title": "Program Manager of Protective Operations",
+   "company": "Job Mobz",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/job-mobz/jobs/program-manager-of-protective-operations",
+   "posted": "2026-12-22T21:54:04Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 125000,
+   "payMax": 135000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Protective Operations Manager",
+    "Security Program Manager",
+    "Executive Protection Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/cgs4ppfuynpbinzfoz3763ebzpcr",
+   "leave": "",
+   "addedAt": "2026-12-22T22:52:16Z"
+  },
   {
    "id": "himalayas-fight-colorectal-cancer-research-advocacy-project-manager",
    "title": "Research Advocacy Project Manager",
@@ -30,6 +54,56 @@
    "logo": "https://cdn-images.himalayas.app/mxgqyoqczjsqz0ufb0eakodnz5wu",
    "leave": "",
    "addedAt": "2026-12-22T21:54:09Z"
+  },
+  {
+   "id": "himalayas-wiz-co-commercial-strategy-operations-manager-amer-field-operations",
+   "title": "Commercial Strategy & Operations Manager, AMER Field Operations",
+   "company": "Wiz Co",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/wiz-co/jobs/commercial-strategy-operations-manager-amer-field-operations",
+   "posted": "2026-12-22T21:11:03Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 186000,
+   "payMax": 265833,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Commercial Strategy and Operations",
+    "Sales Operations Manager",
+    "Revenue Operations Manager",
+    "Field Operations Manager",
+    "Business Strategy Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-22T22:52:16Z"
+  },
+  {
+   "id": "himalayas-alignment-health-sr-manager-contract-management-systems-operations-remote",
+   "title": "Sr Manager, Contract Management Systems & Operations - Remote",
+   "company": "Alignment Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/alignment-health/jobs/sr-manager-contract-management-systems-operations-remote",
+   "posted": "2026-12-22T20:37:33Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 113332,
+   "payMax": 169999,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Contract Manager",
+    "Healthcare Contract Manager",
+    "Contract Operations Manager",
+    "Contract Management Systems Manager",
+    "Provider Contracting"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/a5uu4n0523wfrk1f0skdh2421d8l",
+   "leave": "",
+   "addedAt": "2026-12-22T22:52:16Z"
   },
   {
    "id": "himalayas-humana-medicaid-implementation-senior-project-manager",
@@ -80,6 +154,31 @@
    "addedAt": "2026-12-22T21:54:09Z"
   },
   {
+   "id": "himalayas-revolution-medicines-associate-director-compliance-monitoring-data-analytics",
+   "title": "Associate Director, Compliance Monitoring & Data Analytics",
+   "company": "Revolution Medicines",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/revolution-medicines/jobs/associate-director-compliance-monitoring-data-analytics",
+   "posted": "2026-12-22T19:59:08Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 177000,
+   "payMax": 221000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Director",
+    "Compliance Manager",
+    "Compliance Analytics Manager",
+    "Healthcare Compliance Manager",
+    "Risk Management Director"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-22T22:52:16Z"
+  },
+  {
    "id": "himalayas-hilton-grand-vacations-manager-product-operations",
    "title": "Manager Product Operations",
    "company": "Hilton Grand Vacations",
@@ -126,6 +225,55 @@
    "logo": "https://cdn-images.himalayas.app/zhpi1m61l2ihye3807m6r6z838hp",
    "leave": "",
    "addedAt": "2026-12-22T21:54:09Z"
+  },
+  {
+   "id": "himalayas-attain-partners-director-research-security-export-controls",
+   "title": "Director, Research Security & Export Controls",
+   "company": "Attain Partners",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/attain-partners/jobs/director-research-security-export-controls",
+   "posted": "2026-12-22T18:39:06Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 180000,
+   "payMax": 200000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Research Security",
+    "Export Controls Director",
+    "Research Compliance Director",
+    "Regulatory Compliance Director",
+    "Higher Education Compliance Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/00x3epto8ahxuhpdegullu0s9glw",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-22T22:52:16Z"
+  },
+  {
+   "id": "himalayas-baldwin-risk-partners-llc-director-national-operations-commercial-risk",
+   "title": "Director, National Operations - Commercial Risk",
+   "company": "Baldwin Risk Partners, LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/baldwin-risk-partners-llc/jobs/director-national-operations-commercial-risk",
+   "posted": "2026-12-22T18:32:57Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "National Operations Director",
+    "Director of Operations",
+    "Insurance Operations Director",
+    "Commercial Risk Operations Director"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-22T22:52:16Z"
   },
   {
    "id": "himalayas-berry-law-senior-technical-program-manager-business-analyst",
