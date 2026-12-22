@@ -1,11 +1,109 @@
 {
- "lastRefresh": "2026-12-22T06:01:48Z",
+ "lastRefresh": "2026-12-22T10:03:32Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-axios-senior-manager-local-expansion-operations",
+   "title": "Senior Manager, Local Expansion Operations",
+   "company": "Axios",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/axios/jobs/senior-manager-local-expansion-operations",
+   "posted": "2026-12-22T08:27:49Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 105000,
+   "payMax": 135000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Manager",
+    "Program Manager",
+    "Launch Operations Manager",
+    "Business Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/klq4l48pi9yqqaxqs1hzrdiyg98p",
+   "leave": "",
+   "addedAt": "2026-12-22T10:03:32Z"
+  },
+  {
+   "id": "himalayas-l3harris-international-manager-project-management-cyber-division-washington-d-c-melbourne-fl-or",
+   "title": "Manager, Project Management - Cyber Division (Washington, D.C.; Melbourne FL; or",
+   "company": "L3Harris International",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/l3harris-international/jobs/manager-project-management-cyber-division-washington-d-c-melbourne-fl-or",
+   "posted": "2026-12-22T08:25:47Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 105500,
+   "payMax": 196500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Project Manager",
+    "Operations Manager",
+    "Business Operations Manager",
+    "Facilities Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/prphoko22cpajd97ruhb9odi5x2u",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-22T10:03:32Z"
+  },
+  {
+   "id": "himalayas-coinbase-growth-operations-manager-partner-programs",
+   "title": "Growth Operations Manager, Partner Programs",
+   "company": "Coinbase",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/coinbase/jobs/growth-operations-manager-partner-programs",
+   "posted": "2026-12-22T08:18:41Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 130900,
+   "payMax": 154000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Senior Growth Operations Manager",
+    "Partner Programs Manager",
+    "Marketing Operations Manager",
+    "Partnership Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/bw3uazt2dbln3uvrihkgimiwit2b",
+   "leave": "",
+   "addedAt": "2026-12-22T10:03:32Z"
+  },
+  {
+   "id": "himalayas-ahead-software-delivery-manager",
+   "title": "Software Delivery Manager",
+   "company": "AHEAD",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ahead/jobs/software-delivery-manager",
+   "posted": "2026-12-22T06:27:04Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 150000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Software Delivery Manager",
+    "Scrum Master",
+    "Delivery Manager",
+    "Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/sc2hy6b0gpn5faimowb6apgbrm0t",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-22T10:03:32Z"
+  },
   {
    "id": "himalayas-dept-director-delivery-engineering-us-remote",
    "title": "Director, Delivery (Engineering) US Remote",
