@@ -1,11 +1,86 @@
 {
- "lastRefresh": "2026-12-22T11:57:53Z",
+ "lastRefresh": "2026-12-22T13:20:56Z",
  "sources": {
   "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-solv-energy-technical-resource-team-aerial-survey-program-lead",
+   "title": "Technical Resource Team Aerial Survey Program Lead",
+   "company": "SOLV Energy",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/solv-energy/jobs/technical-resource-team-aerial-survey-program-lead",
+   "posted": "2026-12-22T13:12:43Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 97266,
+   "payMax": 121583,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Aerial Survey Program Lead",
+    "Aerial Inspection Program Manager",
+    "Solar Inspections Manager",
+    "Technical Program Manager",
+    "O&M Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/sxmkui79dn090bl16nltct3gsza2",
+   "leave": "",
+   "addedAt": "2026-12-22T13:20:56Z"
+  },
+  {
+   "id": "himalayas-terra-client-operations-lead",
+   "title": "Client Operations Lead",
+   "company": "Terra",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/terra/jobs/client-operations-lead",
+   "posted": "2026-12-22T12:23:36Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 100000,
+   "payMax": 110000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Client Operations Lead",
+    "Project Manager",
+    "Digital Marketing Project Manager",
+    "Client Services Manager",
+    "Account Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/agm4rv36dub4b1y21wb50ledihfa",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-22T13:20:56Z"
+  },
+  {
+   "id": "himalayas-bcd-travel-t4m-program-manager-uk-london-virtual-europe",
+   "title": "T4M Program Manager (UK, London, Virtual, EUROPE)",
+   "company": "BCD Travel",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bcd-travel/jobs/t4m-program-manager-uk-london-virtual-europe",
+   "posted": "2026-12-22T11:46:41Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 80000,
+   "payMax": 100000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Travel Program Manager",
+    "Travel Operations Manager",
+    "Meeting and Events Manager",
+    "T4M Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/dplkrcf29q3y8avmxelqemixhn98",
+   "leave": "",
+   "addedAt": "2026-12-22T13:20:56Z"
+  },
   {
    "id": "himalayas-mineralys-therapeutics-manager-internal-controls",
    "title": "Manager, Internal Controls",
