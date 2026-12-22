@@ -1,11 +1,184 @@
 {
- "lastRefresh": "2026-12-22T15:04:06Z",
+ "lastRefresh": "2026-12-22T20:01:32Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 7,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-oneforma-operations-analyst-2",
+   "title": "Operations Analyst-2",
+   "company": "OneForma",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/oneforma/jobs/operations-analyst-2",
+   "posted": "2026-12-22T16:56:57Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 25,
+   "payMax": 25,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Analyst",
+    "Technical Operations Analyst",
+    "Risk Operations Analyst",
+    "QA Analyst",
+    "Data Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/nxtd8ulxjpykm09n3fe3sy216edr",
+   "leave": "",
+   "addedAt": "2026-12-22T20:01:32Z"
+  },
+  {
+   "id": "himalayas-center-for-internet-security-inc-strategic-program-specialist-commercial-facilities-and-public-events-remote",
+   "title": "Strategic Program Specialist, Commercial Facilities and Public Events - Remote",
+   "company": "Center for Internet Security, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/center-for-internet-security-inc/jobs/strategic-program-specialist-commercial-facilities-and-public-events-remote",
+   "posted": "2026-12-22T15:41:58Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 40.87,
+   "payMax": 71.54,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Program Specialist",
+    "Intelligence Analyst",
+    "Security Program Manager",
+    "Threat Intelligence Analyst",
+    "OSINT Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ov7ahta5sr32xymh4afv1513206p",
+   "leave": "",
+   "addedAt": "2026-12-22T20:01:32Z"
+  },
+  {
+   "id": "himalayas-ritchie-bros-technical-program-manager",
+   "title": "Technical Program Manager",
+   "company": "Ritchie Bros.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ritchie-bros/jobs/technical-program-manager",
+   "posted": "2026-12-22T14:54:27Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Program Manager",
+    "Engineering Program Manager",
+    "Program Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/o6juhegxg731vnalt2on4vt5b82k",
+   "leave": "",
+   "addedAt": "2026-12-22T20:01:32Z"
+  },
+  {
+   "id": "himalayas-rbglobal-technical-program-manager",
+   "title": "Technical Program Manager",
+   "company": "RBGlobal",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rbauction/jobs/technical-program-manager",
+   "posted": "2026-12-22T14:32:43Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Program Manager",
+    "Program Manager",
+    "Project Manager",
+    "Engineering Program Manager",
+    "Agile Delivery Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jqru1u83x4738f1y0khmqkacac27",
+   "leave": "",
+   "addedAt": "2026-12-22T20:01:32Z"
+  },
+  {
+   "id": "himalayas-rtx-sr-manager-recognition-rewards-strategy",
+   "title": "Sr. Manager, Recognition & Rewards Strategy",
+   "company": "RTX",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rtx/jobs/sr-manager-recognition-rewards-strategy",
+   "posted": "2026-12-22T14:30:19Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 132400,
+   "payMax": 251600,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Total Rewards Manager",
+    "Compensation And Benefits Manager",
+    "HR Program Manager",
+    "Rewards Strategy Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/x5w7ff5sveyxb57w8jli1v0tu1bx",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-22T20:01:32Z"
+  },
+  {
+   "id": "himalayas-alpaca-global-head-of-compliance",
+   "title": "Global Head of Compliance",
+   "company": "Alpaca",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/alpaca/jobs/global-head-of-compliance",
+   "posted": "2026-12-22T14:12:14Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief Compliance Officer",
+    "Head Of Compliance",
+    "Compliance Director",
+    "Regulatory Compliance Director",
+    "Financial Services Compliance Executive"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/14qllkmfclgq9affk6l6myrskcif",
+   "leave": "",
+   "addedAt": "2026-12-22T20:01:32Z"
+  },
+  {
+   "id": "himalayas-welbe-health-health-plan-services-claim-operations-project-manager",
+   "title": "Health Plan Services Claim Operations Project Manager",
+   "company": "Welbe Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/welbe-health/jobs/health-plan-services-claim-operations-project-manager",
+   "posted": "2026-12-22T13:30:48Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 109240.54,
+   "payMax": 144197.5,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "Healthcare Operations Manager",
+    "Claims Operations Manager",
+    "Managed Care Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/lsl915081wlqiqq69sk3ubd2oy42",
+   "leave": "",
+   "addedAt": "2026-12-22T20:01:32Z"
+  },
   {
    "id": "himalayas-solv-energy-technical-resource-team-aerial-survey-program-lead",
    "title": "Technical Resource Team Aerial Survey Program Lead",
@@ -29519,7 +29692,8 @@
     "Director of Digital Product"
    ],
    "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
+   "addedAt": "2026-12-03T04:52:44Z",
+   "leave": "Paid parental leave"
   },
   {
    "id": "himalayas-ksa-integration-program-manager-employee-assistance-program-eap",
