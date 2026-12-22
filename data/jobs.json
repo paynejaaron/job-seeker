@@ -1,11 +1,36 @@
 {
- "lastRefresh": "2026-12-22T01:26:08Z",
+ "lastRefresh": "2026-12-22T04:06:17Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-dept-director-delivery-engineering-us-remote",
+   "title": "Director, Delivery (Engineering) US Remote",
+   "company": "DEPT®",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dept/jobs/director-delivery-engineering-us-remote",
+   "posted": "2026-12-22T01:39:36Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 138400,
+   "payMax": 150000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Management Director",
+    "Project Management Director",
+    "Delivery Director",
+    "Technical Program Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/fbxsdyhm90h7cs034xr6ew2vd7ra",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-22T04:06:17Z"
+  },
   {
    "id": "himalayas-dlb-associates-program-manager-of-technical-development",
    "title": "Program Manager of Technical Development",
