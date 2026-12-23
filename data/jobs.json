@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-23T15:07:44Z",
+ "lastRefresh": "2026-12-23T17:57:39Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-abbvie-senior-it-project-manager",
+   "title": "Senior IT Project Manager",
+   "company": "AbbVie",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/abbvie/jobs/senior-it-project-manager",
+   "posted": "2026-12-23T15:18:03Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 109500,
+   "payMax": 208500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Project Manager",
+    "Technical Project Manager",
+    "Project Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/kfge4z8cvd7atx3yyf2mdwi3ptl1",
+   "leave": "",
+   "addedAt": "2026-12-23T17:57:39Z"
+  },
   {
    "id": "himalayas-integrated-technology-strategies-inc-program-manager",
    "title": "Program Manager",
