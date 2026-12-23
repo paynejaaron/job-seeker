@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-23T09:06:03Z",
+ "lastRefresh": "2026-12-23T10:04:54Z",
  "sources": {
-  "Himalayas": 19,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-nordic-global-it-project-manager-ii",
+   "title": "IT Project Manager II",
+   "company": "Nordic Global",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nordic-global/jobs/it-project-manager-ii",
+   "posted": "2026-12-23T10:00:59Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Project Manager",
+    "Project Manager",
+    "Technical Project Manager",
+    "Project Coordinator"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/j8fak4qexpsf5pdrogfwsyq80dy4",
+   "leave": "",
+   "addedAt": "2026-12-23T10:04:54Z"
+  },
   {
    "id": "himalayas-leidos-it-project-manager",
    "title": "IT Project Manager",
