@@ -1,9 +1,9 @@
 {
- "lastRefresh": "2026-12-23T17:57:39Z",
+ "lastRefresh": "2026-12-23T19:12:37Z",
  "sources": {
-  "Himalayas": 1,
+  "Himalayas": 0,
   "Remotive": 0,
-  "USAJobs.gov": 1
+  "USAJobs.gov": 2
  },
  "jobs": [
   {
@@ -29,6 +29,27 @@
    "logo": "https://cdn-images.himalayas.app/kfge4z8cvd7atx3yyf2mdwi3ptl1",
    "leave": "",
    "addedAt": "2026-12-23T17:57:39Z"
+  },
+  {
+   "id": "usajobs-gov-veterans-health-administration-supervisory-management-program-analyst",
+   "title": "Supervisory Management & Program Analyst",
+   "company": "Veterans Health Administration",
+   "source": "USAJobs.gov",
+   "url": "https://www.usajobs.gov/job/897888700",
+   "posted": "2026-12-23T14:00:54Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 106437.0,
+   "payMax": 172980.0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Department of Veterans Affairs"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave · 12 wks (federal)",
+   "addedAt": "2026-12-23T19:12:37Z"
   },
   {
    "id": "himalayas-integrated-technology-strategies-inc-program-manager",
