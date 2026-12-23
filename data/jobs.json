@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-23T04:08:25Z",
+ "lastRefresh": "2026-12-23T05:08:15Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -29,6 +29,31 @@
    "logo": "https://cdn-images.himalayas.app/rrw28ugw4pkb2gscmdkqznk9ined",
    "leave": "",
    "addedAt": "2026-12-23T03:03:40Z"
+  },
+  {
+   "id": "himalayas-dept-dmus-director-delivery-creative-project-management-delivery-us-remote",
+   "title": "DMUS - Director, Delivery (Creative) - Project Management & Delivery - US Remote",
+   "company": "DEPT®",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dept/jobs/dmus-director-delivery-creative-project-management-delivery-us-remote",
+   "posted": "2026-12-23T02:09:00Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 108600,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Creative Delivery Director",
+    "Program Management Director",
+    "Project Management Director",
+    "Delivery Director",
+    "Creative Operations Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/fbxsdyhm90h7cs034xr6ew2vd7ra",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-23T05:08:15Z"
   },
   {
    "id": "himalayas-benesch-senior-project-manager-public-projects",
