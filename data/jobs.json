@@ -1,11 +1,131 @@
 {
- "lastRefresh": "2026-12-24T09:07:40Z",
+ "lastRefresh": "2026-12-24T10:04:53Z",
  "sources": {
-  "Himalayas": 3,
+  "Himalayas": 5,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-nemean-solutions-program-manager-c-cnic",
+   "title": "Program Manager (C) - CNIC",
+   "company": "Nemean Solutions",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nemean-solutions/jobs/program-manager-c-cnic",
+   "posted": "2026-12-24T09:31:05Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Project Manager",
+    "Environmental Program Manager",
+    "Federal Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/3bixes893sdoovyuq0qvwshg1mfz",
+   "leave": "",
+   "addedAt": "2026-12-24T10:04:53Z"
+  },
+  {
+   "id": "himalayas-nemean-solutions-senior-environmental-program-analyst-c-cnic",
+   "title": "Senior Environmental Program Analyst (C) - CNIC",
+   "company": "Nemean Solutions",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nemean-solutions/jobs/senior-environmental-program-analyst-c-cnic",
+   "posted": "2026-12-24T09:28:20Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Environmental Program Analyst",
+    "Environmental Compliance Analyst",
+    "Environmental Program Manager",
+    "Environmental Compliance Manager",
+    "Navy Program Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/3bixes893sdoovyuq0qvwshg1mfz",
+   "leave": "",
+   "addedAt": "2026-12-24T10:04:53Z"
+  },
+  {
+   "id": "himalayas-integrated-specialty-coverages-llc-business-project-manager-iii-travel-insurance",
+   "title": "Business Project Manager III (Travel Insurance)",
+   "company": "Integrated Specialty Coverages, LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/integrated-specialty-coverages-llc/jobs/business-project-manager-iii-travel-insurance",
+   "posted": "2026-12-24T09:02:01Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 94732,
+   "payMax": 118415,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Business Project Manager",
+    "Insurance Project Manager",
+    "Program Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/gu4sexuhs4yzf5tj11razik0wb3q",
+   "leave": "",
+   "addedAt": "2026-12-24T10:04:53Z"
+  },
+  {
+   "id": "himalayas-digital-media-management-project-manager-temporary",
+   "title": "Project Manager, Temporary",
+   "company": "Digital Media Management",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/digital-media-management/jobs/project-manager-temporary",
+   "posted": "2026-12-24T08:15:38Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 60000,
+   "payMax": 70000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Digital Project Manager",
+    "Project Campaign Manager",
+    "Creative Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/vrbt5ubcm0s5wkhgapv6uk2nyaxq",
+   "leave": "",
+   "addedAt": "2026-12-24T10:04:53Z"
+  },
+  {
+   "id": "himalayas-lifted-an-upwork-company-144505-senior-program-manager-technical-cross-functional-software-delivery",
+   "title": "#144505 - Senior Program Manager (Technical, Cross-Functional Software Delivery)",
+   "company": "Lifted (an Upwork Company)",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/144505-senior-program-manager-technical-cross-functional-software-delivery",
+   "posted": "2026-12-24T07:24:08Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Technical Program Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-24T10:04:53Z"
+  },
   {
    "id": "himalayas-te-connectivity-information-security-compliance-lead-wayne-pa-us-19087",
    "title": "INFORMATION SECURITY & COMPLIANCE LEAD (Wayne, PA, US, 19087)",
