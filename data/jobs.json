@@ -1,11 +1,34 @@
 {
- "lastRefresh": "2026-12-24T03:05:05Z",
+ "lastRefresh": "2026-12-24T06:03:39Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-olsson-outside-plant-engineering-project-manager",
+   "title": "Outside Plant Engineering Project Manager",
+   "company": "Olsson",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/olsson-com/jobs/outside-plant-engineering-project-manager",
+   "posted": "2026-12-24T01:14:30Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 97000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Telecommunications Project Manager",
+    "Outside Plant Manager",
+    "Fiber Optics Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-24T06:03:39Z"
+  },
   {
    "id": "himalayas-throne-labs-senior-manager-safety-and-risk",
    "title": "Senior Manager, Safety and Risk",
