@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-24T19:06:19Z",
+ "lastRefresh": "2026-12-24T19:55:57Z",
  "sources": {
-  "Himalayas": 2,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-novartis-director-medical-value-and-enablement",
+   "title": "Director, Medical Value and Enablement",
+   "company": "Novartis",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/novartis/jobs/director-medical-value-and-enablement",
+   "posted": "2026-12-24T17:42:50Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 185500,
+   "payMax": 344500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Medical Affairs",
+    "Medical Affairs Strategy",
+    "Transformation Director",
+    "Healthcare Strategy Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/z5fhnf0yglsikmsyi1y3km5ttr3l",
+   "leave": "",
+   "addedAt": "2026-12-24T19:55:57Z"
+  },
   {
    "id": "himalayas-caci-international-inc-project-manager-scrum-master",
    "title": "Project Manager / Scrum Master",
@@ -29,6 +53,31 @@
    "logo": "https://cdn-images.himalayas.app/3dlhn0q4j5q3ax2oqnoh9nstwpza",
    "leave": "",
    "addedAt": "2026-12-24T17:56:07Z"
+  },
+  {
+   "id": "himalayas-emburse-strategic-partner-manager",
+   "title": "Strategic Partner Manager",
+   "company": "Emburse",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/emburse/jobs/strategic-partner-manager",
+   "posted": "2026-12-24T15:14:29Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Partnerships Manager",
+    "Strategic Alliance Manager",
+    "Partner Manager",
+    "Business Development Manager",
+    "Channel Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/56tbp8xp39kwx651bf7vao42ed0n",
+   "leave": "",
+   "addedAt": "2026-12-24T19:55:57Z"
   },
   {
    "id": "himalayas-walmart-internal-usa-manager-technology-operations",
@@ -128,6 +177,31 @@
    "logo": "https://cdn-images.himalayas.app/j494kknu5sifx3o8vukjlwva56vq",
    "leave": "",
    "addedAt": "2026-12-24T17:56:07Z"
+  },
+  {
+   "id": "himalayas-guidehouse-finance-transformation-data-solutions-architect-data-integration-lead",
+   "title": "Finance Transformation Data Solutions Architect & Data Integration Lead",
+   "company": "Guidehouse",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/guidehouse/jobs/finance-transformation-data-solutions-architect-data-integration-lead",
+   "posted": "2026-12-24T14:10:10Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 149000,
+   "payMax": 248000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Data Solutions Architect",
+    "Data Architect",
+    "Data Integration Lead",
+    "Data Engineering Lead",
+    "Enterprise Data Architect"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ks5m3qmjuhimg4pvxi9rfgdnavoh",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-24T19:55:57Z"
   },
   {
    "id": "himalayas-really-great-reading-project-manager-product-portfolio-operations",
