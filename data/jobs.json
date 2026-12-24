@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-24T17:56:07Z",
+ "lastRefresh": "2026-12-24T19:06:19Z",
  "sources": {
-  "Himalayas": 5,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -53,6 +53,56 @@
    "logo": "",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-24T17:56:07Z"
+  },
+  {
+   "id": "himalayas-kelso-industries-it-controls-and-cybersecurity-manager",
+   "title": "IT Controls and Cybersecurity Manager",
+   "company": "Kelso Industries",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/kelso-industries/jobs/it-controls-and-cybersecurity-manager",
+   "posted": "2026-12-24T14:29:03Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Controls and Cybersecurity Manager",
+    "Cybersecurity Manager",
+    "Information Security Manager",
+    "IT Controls Manager",
+    "IT Audit Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-24T19:06:19Z"
+  },
+  {
+   "id": "himalayas-archwell-health-legal-and-compliance-analyst-audit-compliance",
+   "title": "Legal and Compliance - Analyst, Audit Compliance",
+   "company": "ArchWell Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/archwell-health/jobs/legal-and-compliance-analyst-audit-compliance",
+   "posted": "2026-12-24T14:25:00Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Analyst",
+    "Audit Compliance Analyst",
+    "Healthcare Compliance Analyst",
+    "Regulatory Compliance Analyst",
+    "Audit Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/2y0vjkarq7i6yanuijn9bvkmhk20",
+   "leave": "",
+   "addedAt": "2026-12-24T19:06:19Z"
   },
   {
    "id": "himalayas-vertex-inc-senior-principal-tpm-kinetic-ai-first-pdlc",
