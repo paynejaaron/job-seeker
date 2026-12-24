@@ -1,11 +1,87 @@
 {
- "lastRefresh": "2026-12-24T07:29:11Z",
+ "lastRefresh": "2026-12-24T09:07:40Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-te-connectivity-information-security-compliance-lead-wayne-pa-us-19087",
+   "title": "INFORMATION SECURITY & COMPLIANCE LEAD (Wayne, PA, US, 19087)",
+   "company": "TE Connectivity",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/te-connectivity/jobs/information-security-compliance-lead-wayne-pa-us-19087",
+   "posted": "2026-12-24T05:53:25Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 134600,
+   "payMax": 202000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Security and Compliance Leader",
+    "Cybersecurity Compliance Lead",
+    "GRC Analyst",
+    "Compliance Manager",
+    "Information Security Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/tn3lpfv1r01t8hnxo8zdb7dg1a5z",
+   "leave": "",
+   "addedAt": "2026-12-24T09:07:40Z"
+  },
+  {
+   "id": "himalayas-lumen-technologies-senior-finance-analyst-datafin-ai-transformation",
+   "title": "Senior Finance Analyst, DataFin AI Transformation",
+   "company": "Lumen Technologies",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lumen-technologies/jobs/senior-finance-analyst-datafin-ai-transformation",
+   "posted": "2026-12-24T03:31:33Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 67703,
+   "payMax": 99297,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Financial Analyst",
+    "Financial Planning Analyst",
+    "FP&A Analyst",
+    "Business Intelligence Analyst",
+    "Finance Transformation Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/k90g92c2760tk5a3fw40cy9ww8t5",
+   "leave": "",
+   "addedAt": "2026-12-24T09:07:40Z"
+  },
+  {
+   "id": "himalayas-deeter-analytics-head-of-risk",
+   "title": "Head of Risk",
+   "company": "Deeter Analytics",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/deeter-analytics/jobs/head-of-risk-7435935233",
+   "posted": "2026-12-24T03:14:00Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Head Of Risk",
+    "Head Of Risk Management",
+    "Director of Risk",
+    "Head Of Market Risk",
+    "Risk Director",
+    "Chief Risk Officer"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-24T09:07:40Z"
+  },
   {
    "id": "himalayas-olsson-outside-plant-engineering-project-manager",
    "title": "Outside Plant Engineering Project Manager",
