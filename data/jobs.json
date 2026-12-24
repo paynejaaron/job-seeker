@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-24T10:04:53Z",
+ "lastRefresh": "2026-12-24T11:07:37Z",
  "sources": {
-  "Himalayas": 5,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -102,6 +102,30 @@
    "logo": "https://cdn-images.himalayas.app/vrbt5ubcm0s5wkhgapv6uk2nyaxq",
    "leave": "",
    "addedAt": "2026-12-24T10:04:53Z"
+  },
+  {
+   "id": "himalayas-natera-sr-regulatory-affairs-specialist",
+   "title": "Sr Regulatory Affairs Specialist",
+   "company": "Natera",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/natera/jobs/sr-regulatory-affairs-specialist",
+   "posted": "2026-12-24T07:27:06Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 100000,
+   "payMax": 125000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Regulatory Specialist",
+    "Medical Device Regulatory Specialist",
+    "Regulatory Compliance Specialist",
+    "Regulatory Affairs Specialist"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/1e5nqzbnkuslvqv7prrbpwkw41tg",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-24T11:07:37Z"
   },
   {
    "id": "himalayas-lifted-an-upwork-company-144505-senior-program-manager-technical-cross-functional-software-delivery",
