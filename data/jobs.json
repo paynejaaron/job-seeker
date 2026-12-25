@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-25T19:01:43Z",
+ "lastRefresh": "2026-12-25T21:51:30Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-stanford-health-care-revenue-cycle-optimization-program-manager",
+   "title": "Revenue Cycle Optimization Program Manager",
+   "company": "Stanford Health Care",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/stanford-health-care/jobs/revenue-cycle-optimization-program-manager",
+   "posted": "2026-12-25T18:56:22Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 76.97,
+   "payMax": 102.01,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Revenue Cycle Manager",
+    "Process Improvement Manager",
+    "Healthcare Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/hoyb85or9b6ejvv1eajelrl5gatz",
+   "leave": "",
+   "addedAt": "2026-12-25T21:51:30Z"
+  },
   {
    "id": "himalayas-11-11-systems-cyber-risk-resilience-specialist",
    "title": "Cyber Risk & Resilience Specialist",
