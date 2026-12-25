@@ -1,11 +1,36 @@
 {
- "lastRefresh": "2026-12-25T11:54:01Z",
+ "lastRefresh": "2026-12-25T13:11:58Z",
  "sources": {
-  "Himalayas": 14,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-prointegrate-strategic-project-lead-ai-coding-evaluations",
+   "title": "Strategic Project Lead, AI Coding & Evaluations",
+   "company": "Prointegrate",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/prointegrate/jobs/strategic-project-lead-ai-coding-evaluations",
+   "posted": "2026-12-25T12:26:21Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 120000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Project Lead",
+    "Technical Project Manager",
+    "Data Pipeline Lead",
+    "AI Data Operations Manager",
+    "Software Project Lead"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/pfl9dcz82nju09q2m6rxguclqzc2",
+   "leave": "",
+   "addedAt": "2026-12-25T13:11:58Z"
+  },
   {
    "id": "himalayas-rochester-regional-health-manager-governance-risk-compliance",
    "title": "Manager, Governance, Risk & Compliance",
