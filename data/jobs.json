@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-25T07:29:31Z",
+ "lastRefresh": "2026-12-25T09:03:00Z",
  "sources": {
-  "Himalayas": 16,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -127,6 +127,31 @@
    "addedAt": "2026-12-25T07:29:31Z"
   },
   {
+   "id": "himalayas-acm-global-laboratories-manager-governance-risk-compliance",
+   "title": "Manager, Governance, Risk & Compliance",
+   "company": "ACM Global Laboratories",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/acm-global-laboratories/jobs/manager-governance-risk-compliance",
+   "posted": "2026-12-25T05:11:45Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 115000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Governance Risk And Compliance Manager",
+    "Compliance Manager",
+    "Information Security Manager",
+    "Risk Management Manager",
+    "Security Compliance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/0qqo3hkjd3r4p0py15yo5x019r6d",
+   "leave": "",
+   "addedAt": "2026-12-25T09:03:00Z"
+  },
+  {
    "id": "himalayas-twin-health-training-quality-assurance-manager",
    "title": "Training & Quality Assurance Manager",
    "company": "Twin Health",
@@ -220,6 +245,55 @@
    "logo": "https://cdn-images.himalayas.app/8hkt4xvu0clt2c06fvbhbcev957k",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-25T07:29:31Z"
+  },
+  {
+   "id": "himalayas-labcorp-sr-manager-learning-governance-strategy",
+   "title": "Sr. Manager, Learning Governance Strategy",
+   "company": "Labcorp",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/labcorp/jobs/sr-manager-learning-governance-strategy",
+   "posted": "2026-12-25T04:25:33Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 115000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Learning Governance Manager",
+    "Knowledge Management Manager",
+    "Learning Operations Manager",
+    "Learning Experience Governance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4a2knc74suqz3eok2941bfa7qvnf",
+   "leave": "",
+   "addedAt": "2026-12-25T09:03:00Z"
+  },
+  {
+   "id": "himalayas-humana-senior-compliance-professional",
+   "title": "Senior Compliance Professional",
+   "company": "Humana",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/humana/jobs/senior-compliance-professional",
+   "posted": "2026-12-25T04:24:39Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 86300,
+   "payMax": 118700,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Specialist",
+    "Compliance Analyst",
+    "Regulatory Compliance Specialist",
+    "Risk And Compliance Specialist",
+    "Healthcare Compliance Specialist"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/1g3s0vd2kg0b6yshyfzsrs0lta7u",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-25T09:03:00Z"
   },
   {
    "id": "himalayas-ensemble-health-partners-senior-project-manager",
