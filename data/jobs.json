@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-25T04:10:35Z",
+ "lastRefresh": "2026-12-25T05:12:34Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 10,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-gainwell-technologies-senior-manager-healthcare-service-delivery-ca-us-remote-us-any-city-ca-us",
+   "title": "Senior Manager - Healthcare Service Delivery - CA-US/Remote-US (Any city, CA, US",
+   "company": "Gainwell Technologies",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/gainwell-technologies/jobs/senior-manager-healthcare-service-delivery-ca-us-remote-us-any-city-ca-us",
+   "posted": "2026-12-25T02:31:48Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 121000,
+   "payMax": 226000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Service Delivery Manager",
+    "Healthcare Services Manager",
+    "Program Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ccppx9lktbffh0ypvpvr6uvsko5b",
+   "leave": "",
+   "addedAt": "2026-12-25T05:12:34Z"
+  },
   {
    "id": "himalayas-leidos-program-manager-military-onesource",
    "title": "Program Manager - Military OneSource",
@@ -31,6 +55,31 @@
    "addedAt": "2026-12-25T03:05:06Z"
   },
   {
+   "id": "himalayas-marketbridge-director-project-management",
+   "title": "Director, Project Management",
+   "company": "MarketBridge",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/market-bridge/jobs/director-project-management",
+   "posted": "2026-12-25T01:42:59Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 87000,
+   "payMax": 109000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director Of Project Management",
+    "Project Management Director",
+    "Project Manager",
+    "Program Director",
+    "Agency Director"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave · 16 wks",
+   "addedAt": "2026-12-25T05:12:34Z"
+  },
+  {
    "id": "himalayas-walmart-internal-manager-project-management-food-equipment-manager",
    "title": "Manager, Project Management (Food Equipment Manager)",
    "company": "Walmart - Internal",
@@ -53,6 +102,31 @@
    "logo": "",
    "leave": "",
    "addedAt": "2026-12-25T03:05:06Z"
+  },
+  {
+   "id": "himalayas-bpm-llp-proposal-pursuit-strategy-manager",
+   "title": "Proposal & Pursuit Strategy Manager",
+   "company": "BPM LLP",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/bpm-llp/jobs/proposal-pursuit-strategy-manager",
+   "posted": "2026-12-25T01:40:48Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 135000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Proposal Manager",
+    "Bid Manager",
+    "Business Development Manager",
+    "Strategic Proposal Manager",
+    "Sales Enablement Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/3c3f7v4adje5haw7tv8i39cjmfl5",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-25T05:12:34Z"
   },
   {
    "id": "himalayas-covermymeds-it-quality-risk-manager",
@@ -104,6 +178,30 @@
    "addedAt": "2026-12-25T03:05:06Z"
   },
   {
+   "id": "himalayas-lrs-federal-assistant-project-manager",
+   "title": "Assistant Project Manager",
+   "company": "LRS Federal",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lrs-federal/jobs/assistant-project-manager",
+   "posted": "2026-12-25T01:17:53Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 60000,
+   "payMax": 95000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Assistant Project Manager",
+    "Project Coordinator",
+    "Construction Project Coordinator",
+    "Construction Administrator"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/rb17ebjrnerfrxx4kiv98pm6zjrv",
+   "leave": "",
+   "addedAt": "2026-12-25T05:12:34Z"
+  },
+  {
    "id": "himalayas-jerry-senior-manager-business-operations-org-transformation",
    "title": "Senior Manager, Business Operations (Org Transformation)",
    "company": "Jerry",
@@ -153,6 +251,55 @@
    "addedAt": "2026-12-25T03:05:06Z"
   },
   {
+   "id": "himalayas-kyverna-it-project-manager-business-analyst-consultant",
+   "title": "IT Project Manager / Business Analyst Consultant",
+   "company": "Kyverna",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/kyverna/jobs/it-project-manager-business-analyst-consultant",
+   "posted": "2026-12-25T00:47:22Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 120,
+   "payMax": 150,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "IT Project Manager",
+    "Business Analyst",
+    "Business Systems Analyst",
+    "Integration Project Manager",
+    "Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/7h4rv7bo557b1r8prwa4rq9nrr9w",
+   "leave": "",
+   "addedAt": "2026-12-25T05:12:34Z"
+  },
+  {
+   "id": "himalayas-thrive-market-senior-program-manager",
+   "title": "Senior Program Manager",
+   "company": "Thrive Market",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/thrive-market/jobs/senior-program-manager",
+   "posted": "2026-12-25T00:44:42Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 110000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Category Manager",
+    "Merchandising Manager",
+    "Vendor Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/gpsck7wvh8qw8c5xp9sa8ruz7djv",
+   "leave": "",
+   "addedAt": "2026-12-25T05:12:34Z"
+  },
+  {
    "id": "himalayas-terracon-senior-project-manager-power-generation-transmission-pmo",
    "title": "Senior Project Manager, Power Generation & Transmission PMO",
    "company": "Terracon",
@@ -200,6 +347,79 @@
    "logo": "https://cdn-images.himalayas.app/rzsxtt9wp1tvpbc3rf8houceonq9",
    "leave": "",
    "addedAt": "2026-12-25T03:05:06Z"
+  },
+  {
+   "id": "himalayas-modernizing-medicine-inc-rcm-implementation-project-manager-2",
+   "title": "RCM Implementation Project Manager 2",
+   "company": "Modernizing Medicine, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/modernizing-medicine-inc/jobs/rcm-implementation-project-manager-2",
+   "posted": "2026-12-24T23:21:53Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Implementation Project Manager",
+    "Project Manager",
+    "Healthcare Project Manager",
+    "Revenue Cycle Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/zor891pnjbybalup608hrq354uid",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-25T05:12:34Z"
+  },
+  {
+   "id": "himalayas-rtx-associate-director-program-management-marine-corps-joint-expeditionary-lead",
+   "title": "Associate Director, Program Management - Marine Corps & Joint Expeditionary Lead",
+   "company": "RTX",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rtx/jobs/associate-director-program-management-marine-corps-joint-expeditionary-lead",
+   "posted": "2026-12-24T23:10:05Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 157200,
+   "payMax": 298800,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Program Associate Director",
+    "Program Management Director",
+    "Defense Program Manager",
+    "Portfolio Management Director",
+    "Military Program Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/x5w7ff5sveyxb57w8jli1v0tu1bx",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-25T05:12:34Z"
+  },
+  {
+   "id": "himalayas-defensewerx-assistant-project-manager",
+   "title": "Assistant Project Manager",
+   "company": "DEFENSEWERX",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/defensewerx/jobs/assistant-project-manager",
+   "posted": "2026-12-24T22:55:49Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 60000,
+   "payMax": 65000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Assistant Project Manager",
+    "Project Manager",
+    "Program Manager",
+    "Project Coordinator"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/p6vqyoaproeqlleviwlysud0duux",
+   "leave": "",
+   "addedAt": "2026-12-25T05:12:34Z"
   },
   {
    "id": "himalayas-wikimedia-foundation-program-manager-affiliate-ecosystem-support-contract",
@@ -273,6 +493,31 @@
    "logo": "https://cdn-images.himalayas.app/a6uhyybu4nq9a266pw45omhxui7w",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-24T23:51:03Z"
+  },
+  {
+   "id": "himalayas-lumeris-principal-program-manager-medicare-stars-provider-quality",
+   "title": "Principal Program Manager, Medicare Stars & Provider Quality",
+   "company": "Lumeris",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lumeris/jobs/principal-program-manager-medicare-stars-provider-quality",
+   "posted": "2026-12-24T21:32:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 98400,
+   "payMax": 132225,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Quality Program Manager",
+    "Healthcare Program Manager",
+    "Medicare Program Management",
+    "Quality Improvement Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/pmlsue4l0ld1gcqf6b94i7t0jaca",
+   "leave": "",
+   "addedAt": "2026-12-25T05:12:34Z"
   },
   {
    "id": "himalayas-cloud-software-group-principal-strategic-partner-manager",
