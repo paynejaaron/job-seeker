@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-25T05:12:34Z",
+ "lastRefresh": "2026-12-25T06:07:55Z",
  "sources": {
-  "Himalayas": 10,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -129,6 +129,31 @@
    "addedAt": "2026-12-25T05:12:34Z"
   },
   {
+   "id": "himalayas-hi-rasmus-vp-revenue-strategy-operations",
+   "title": "VP, Revenue Strategy & Operations",
+   "company": "Hi Rasmus",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/hi-rasmus/jobs/vp-revenue-strategy-operations",
+   "posted": "2026-12-25T01:36:35Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 225000,
+   "payMax": 245000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "VP Revenue Strategy and Operations",
+    "VP Revenue Operations",
+    "Head Of Revenue Operations",
+    "Director of Revenue Operations",
+    "Revenue Strategy and Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/i3b04o9dzivewac68oqus8caqtn4",
+   "leave": "Paid parental leave · 6 wks",
+   "addedAt": "2026-12-25T06:07:55Z"
+  },
+  {
    "id": "himalayas-covermymeds-it-quality-risk-manager",
    "title": "IT Quality & Risk Manager",
    "company": "CoverMyMeds",
@@ -152,6 +177,30 @@
    "logo": "https://cdn-images.himalayas.app/26dcxhlmtb786krpsqb2uxi1hw1s",
    "leave": "",
    "addedAt": "2026-12-25T03:05:06Z"
+  },
+  {
+   "id": "himalayas-nvidia-director-ai-cybersecurity-policy-and-strategy",
+   "title": "Director, AI Cybersecurity Policy and Strategy",
+   "company": "NVIDIA",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nvidia/jobs/director-ai-cybersecurity-policy-and-strategy",
+   "posted": "2026-12-25T01:27:46Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 270000,
+   "payMax": 598000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Cybersecurity Policy Director",
+    "AI Security Strategy Director",
+    "Cybersecurity Strategy Director",
+    "Security Policy Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/9jkqq85jdsq9vtt2fuhb5vq8y2zy",
+   "leave": "",
+   "addedAt": "2026-12-25T06:07:55Z"
   },
   {
    "id": "himalayas-karoo-health-sr-market-operations-manager",
@@ -225,6 +274,29 @@
    "logo": "https://cdn-images.himalayas.app/x6cqdny38zc2z6et7tnkj9zaocdr",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-25T03:05:06Z"
+  },
+  {
+   "id": "himalayas-hbox-chief-of-staff-us",
+   "title": "Chief of Staff - US",
+   "company": "HBox",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/hbox/jobs/chief-of-staff-us",
+   "posted": "2026-12-25T01:07:08Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Executive Assistant",
+    "Founder's Office Executive"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/rm095sr0ye5ye56x81z9bcavfr6p",
+   "leave": "",
+   "addedAt": "2026-12-25T06:07:55Z"
   },
   {
    "id": "himalayas-cardinal-health-senior-regulatory-affairs-specialist-data-management",
@@ -371,6 +443,30 @@
    "logo": "https://cdn-images.himalayas.app/zor891pnjbybalup608hrq354uid",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-25T05:12:34Z"
+  },
+  {
+   "id": "himalayas-multiplier-chief-of-staff",
+   "title": "Chief of Staff",
+   "company": "Multiplier",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/multiplier/jobs/chief-of-staff",
+   "posted": "2026-12-24T23:15:05Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 120000,
+   "payMax": 120000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Project Director",
+    "Program Director",
+    "Policy Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4tu5n8x7ycsuhca2qsdz73svpmrk",
+   "leave": "",
+   "addedAt": "2026-12-25T06:07:55Z"
   },
   {
    "id": "himalayas-rtx-associate-director-program-management-marine-corps-joint-expeditionary-lead",
