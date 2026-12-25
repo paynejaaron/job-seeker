@@ -1,11 +1,131 @@
 {
- "lastRefresh": "2026-12-25T14:04:45Z",
+ "lastRefresh": "2026-12-25T17:51:01Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 5,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-11-11-systems-cyber-risk-resilience-specialist",
+   "title": "Cyber Risk & Resilience Specialist",
+   "company": "11:11 Systems",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/11-11-systems/jobs/cyber-risk-resilience-specialist",
+   "posted": "2026-12-25T17:22:05Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 135000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Cyber Risk Consultant",
+    "Cybersecurity Consultant",
+    "Cyber Resilience Consultant",
+    "Information Security Consultant",
+    "Risk Management Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/3rvdb4kneip56fibs8q1xh2yld3c",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-25T17:51:01Z"
+  },
+  {
+   "id": "himalayas-soluna-senior-project-scheduler",
+   "title": "Senior Project Scheduler",
+   "company": "Soluna",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/soluna/jobs/senior-project-scheduler",
+   "posted": "2026-12-25T16:23:10Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Scheduler",
+    "Construction Scheduler",
+    "Project Controls Manager",
+    "Technical Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/mwdnldfuhfgnsfm31vljf3z0mqyz",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-25T17:51:01Z"
+  },
+  {
+   "id": "himalayas-dine-development-corporation-technical-project-lead",
+   "title": "Technical Project Lead",
+   "company": "Dine Development Corporation",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dine-development-corporation/jobs/technical-project-lead",
+   "posted": "2026-12-25T14:58:24Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Project Lead",
+    "Technical Project Manager",
+    "IT Project Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/d4x2vxih8pal78zyap8lip2wdtij",
+   "leave": "",
+   "addedAt": "2026-12-25T17:51:01Z"
+  },
+  {
+   "id": "himalayas-alkami-technology-inc-vp-customer-strategy-transformation",
+   "title": "VP Customer Strategy & Transformation",
+   "company": "Alkami Technology, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/alkami-technology-inc/jobs/vp-customer-strategy-transformation",
+   "posted": "2026-12-25T14:48:44Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 225000,
+   "payMax": 250000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Vice President Customer Strategy and Transformation",
+    "Vice President Customer Strategy",
+    "Business Transformation Executive"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-25T17:51:01Z"
+  },
+  {
+   "id": "himalayas-imagineeer-llc-privacy-specialist",
+   "title": "Privacy Specialist",
+   "company": "IMAGINEEER LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/imagineeer-llc/jobs/privacy-specialist",
+   "posted": "2026-12-25T14:09:54Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 100000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Privacy Specialist",
+    "Privacy Compliance Specialist",
+    "Data Protection Specialist",
+    "Privacy and Compliance Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-25T17:51:01Z"
+  },
   {
    "id": "himalayas-prointegrate-strategic-project-lead-ai-coding-evaluations",
    "title": "Strategic Project Lead, AI Coding & Evaluations",
