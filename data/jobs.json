@@ -1,11 +1,59 @@
 {
- "lastRefresh": "2026-12-26T09:53:29Z",
+ "lastRefresh": "2026-12-26T11:48:15Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-ochin-program-manager-technical-assistance-3587",
+   "title": "PROGRAM MANAGER, TECHNICAL ASSISTANCE (3587)",
+   "company": "OCHIN",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ochin/jobs/program-manager-technical-assistance-3587",
+   "posted": "2026-12-26T09:06:52Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Technical Assistance Manager",
+    "Program Management Specialist",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-26T11:48:15Z"
+  },
+  {
+   "id": "himalayas-catalyst-pharmaceuticals-inc-sr-manager-medical-communications-congress-strategy",
+   "title": "Sr. Manager Medical Communications & Congress Strategy",
+   "company": "Catalyst Pharmaceuticals, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/catalyst-pharmaceuticals-inc/jobs/sr-manager-medical-communications-congress-strategy",
+   "posted": "2026-12-26T06:10:09Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 137000,
+   "payMax": 170000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Medical Communications Manager",
+    "Medical Affairs Manager",
+    "Congress Strategy",
+    "Medical Communications Leader"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/chvf4n1lfub650vwses1ps17lulc",
+   "leave": "",
+   "addedAt": "2026-12-26T11:48:15Z"
+  },
   {
    "id": "himalayas-ampa-health-regulatory-affairs-specialist",
    "title": "Regulatory Affairs Specialist",
