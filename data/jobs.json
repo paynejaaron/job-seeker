@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-26T20:51:34Z",
+ "lastRefresh": "2026-12-26T22:49:09Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-element-fleet-management-client-success-project-manager",
+   "title": "Client Success Project Manager",
+   "company": "Element Fleet Management",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/element-fleet-management/jobs/client-success-project-manager",
+   "posted": "2026-12-26T19:52:00Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 75500,
+   "payMax": 103800,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Client Success Project Manager",
+    "Project Manager",
+    "Customer Success Manager",
+    "Fleet and Projects Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/u8cb8a165cr2ay4jagapcyvvdptj",
+   "leave": "",
+   "addedAt": "2026-12-26T22:49:09Z"
+  },
   {
    "id": "himalayas-thorn-director-revenue-operations",
    "title": "Director, Revenue Operations",
