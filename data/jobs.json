@@ -1,11 +1,58 @@
 {
- "lastRefresh": "2026-12-25T22:52:41Z",
+ "lastRefresh": "2026-12-26T03:00:03Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-crowdstrike-professional-services-associate-project-manager",
+   "title": "Professional Services Associate Project Manager",
+   "company": "Crowdstrike",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/crowdstrike/jobs/professional-services-associate-project-manager",
+   "posted": "2026-12-25T23:16:30Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 95000,
+   "payMax": 140000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "IT Project Manager",
+    "Technical Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/95gzgg20hqvtq04pae5z2598mdmo",
+   "leave": "",
+   "addedAt": "2026-12-26T03:00:03Z"
+  },
+  {
+   "id": "himalayas-lanteris-space-llc-lead-program-financial-analyst",
+   "title": "Lead Program Financial Analyst",
+   "company": "Lanteris Space LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/lanteris-space-llc/jobs/lead-program-financial-analyst",
+   "posted": "2026-12-25T19:24:13Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 97000,
+   "payMax": 185000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Financial Analyst",
+    "Financial Analyst",
+    "Program Accountant",
+    "Cost Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/cj76or4umygij9mu4qvckhnvzfxv",
+   "leave": "",
+   "addedAt": "2026-12-26T03:00:03Z"
+  },
   {
    "id": "himalayas-stanford-health-care-revenue-cycle-optimization-program-manager",
    "title": "Revenue Cycle Optimization Program Manager",
