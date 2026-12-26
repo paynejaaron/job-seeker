@@ -1,11 +1,84 @@
 {
- "lastRefresh": "2026-12-26T11:48:15Z",
+ "lastRefresh": "2026-12-26T13:07:12Z",
  "sources": {
-  "Himalayas": 2,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-leidos-data-governance-specialist",
+   "title": "Data Governance Specialist",
+   "company": "Leidos",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/leidos/jobs/data-governance-specialist",
+   "posted": "2026-12-26T12:21:10Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 60900,
+   "payMax": 110450,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Data Governance Specialist",
+    "Data Governance Analyst",
+    "Data Privacy Specialist",
+    "Information Assurance"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/xvs9cfj7xl5w40ttgh25x1hxg46b",
+   "leave": "",
+   "addedAt": "2026-12-26T13:07:12Z"
+  },
+  {
+   "id": "himalayas-leidos-project-manager",
+   "title": "Project Manager",
+   "company": "Leidos",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/leidos/jobs/project-manager-4791565287",
+   "posted": "2026-12-26T12:19:50Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 52200,
+   "payMax": 94000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Logistics Project Manager",
+    "Military Logistics Project Manager",
+    "Supply Chain Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/xvs9cfj7xl5w40ttgh25x1hxg46b",
+   "leave": "",
+   "addedAt": "2026-12-26T13:07:12Z"
+  },
+  {
+   "id": "himalayas-amplity-health-training-operations-manager-west",
+   "title": "Training Operations Manager - West",
+   "company": "Amplity Health",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/amplity-health/jobs/training-operations-manager-west",
+   "posted": "2026-12-26T12:12:48Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Training Operations Manager",
+    "Learning Operations Manager",
+    "Training Manager",
+    "Program Manager",
+    "Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ufx7v06rhfumhop7zz401ov6gkhi",
+   "leave": "",
+   "addedAt": "2026-12-26T13:07:12Z"
+  },
   {
    "id": "himalayas-ochin-program-manager-technical-assistance-3587",
    "title": "PROGRAM MANAGER, TECHNICAL ASSISTANCE (3587)",
