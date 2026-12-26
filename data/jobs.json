@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-26T13:55:33Z",
+ "lastRefresh": "2026-12-26T19:49:31Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-thorn-director-revenue-operations",
+   "title": "Director, Revenue Operations",
+   "company": "Thorn",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/thorn/jobs/director-revenue-operations",
+   "posted": "2026-12-26T13:09:51Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 165000,
+   "payMax": 215000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Revenue Operations Director",
+    "Revenue Operations Manager",
+    "Sales Operations Director",
+    "Business Operations Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/odgh6ipyi3mrf33p8ezgxby8xpxv",
+   "leave": "",
+   "addedAt": "2026-12-26T19:49:31Z"
+  },
   {
    "id": "himalayas-leidos-data-governance-specialist",
    "title": "Data Governance Specialist",
