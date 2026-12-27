@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-27T09:54:56Z",
+ "lastRefresh": "2026-12-27T13:09:48Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-american-express-company-senior-manager-risk-management",
+   "title": "Senior Manager-Risk Management",
+   "company": "American Express Company",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/american-express-company/jobs/senior-manager-risk-management",
+   "posted": "2026-12-27T08:54:04Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Access Management Manager",
+    "Identity and Access Management Manager",
+    "Risk Management Manager",
+    "Information Security Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/raoajusonvlpv7iuekd9pe4fvjal",
+   "leave": "",
+   "addedAt": "2026-12-27T13:09:48Z"
+  },
   {
    "id": "himalayas-dhaka-technologies-limited-company-remote-mip-accounting-software-project-manager-fund-accounting-government",
    "title": "Remote – MIP Accounting Software Project Manager (Fund Accounting, Government)",
