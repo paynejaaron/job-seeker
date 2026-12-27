@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-26T23:47:04Z",
+ "lastRefresh": "2026-12-27T08:58:25Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-dhaka-technologies-limited-company-remote-mip-accounting-software-project-manager-fund-accounting-government",
+   "title": "Remote – MIP Accounting Software Project Manager (Fund Accounting, Government)",
+   "company": "Dhaka Technologies Limited Company",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dhaka-technologies-limited-company/jobs/remote-mip-accounting-software-project-manager-fund-accounting-government",
+   "posted": "2026-12-27T05:09:20Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Accounting Systems Project Manager",
+    "Fund Accounting Project Manager",
+    "Project Accounting Manager",
+    "Financial Systems Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/wly6om0vy7iqqhfj48sp38cq926g",
+   "leave": "",
+   "addedAt": "2026-12-27T08:58:25Z"
+  },
   {
    "id": "himalayas-element-fleet-management-client-success-project-manager",
    "title": "Client Success Project Manager",
