@@ -1,11 +1,60 @@
 {
- "lastRefresh": "2026-12-28T19:11:16Z",
+ "lastRefresh": "2026-12-28T23:54:38Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-paradigm-information-services-inc-client-services-project-manager",
+   "title": "Client Services Project Manager",
+   "company": "Paradigm Information Services, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/paradigm-information-services-inc/jobs/client-services-project-manager",
+   "posted": "2026-12-28T21:38:08Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 36,
+   "payMax": 41,
+   "payUnit": "hour",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Client Services Project Manager",
+    "Project Manager",
+    "Legal Project Manager",
+    "Remediation Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-28T23:54:38Z"
+  },
+  {
+   "id": "himalayas-mgic-manager-audit",
+   "title": "Manager, Audit",
+   "company": "MGIC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/mgic/jobs/manager-audit",
+   "posted": "2026-12-28T20:15:11Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 109990,
+   "payMax": 186990,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Audit Manager",
+    "Internal Audit Manager",
+    "Audit Director",
+    "Compliance Manager",
+    "Risk Management Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/9d5s6qrgqihokjmsfjce6ubpdu3n",
+   "leave": "",
+   "addedAt": "2026-12-28T23:54:38Z"
+  },
   {
    "id": "usajobs-gov-veterans-health-administration-management-analyst",
    "title": "Management Analyst",
