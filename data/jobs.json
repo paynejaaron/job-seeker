@@ -1,11 +1,32 @@
 {
- "lastRefresh": "2026-12-28T09:22:17Z",
+ "lastRefresh": "2026-12-28T17:58:00Z",
  "sources": {
   "Himalayas": 0,
   "Remotive": 0,
-  "USAJobs.gov": 1
+  "USAJobs.gov": 2
  },
  "jobs": [
+  {
+   "id": "usajobs-gov-veterans-health-administration-management-analyst",
+   "title": "Management Analyst",
+   "company": "Veterans Health Administration",
+   "source": "USAJobs.gov",
+   "url": "https://www.usajobs.gov/job/897988400",
+   "posted": "2026-12-28T12:45:09Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 74678.0,
+   "payMax": 121371.0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Department of Veterans Affairs"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave · 12 wks (federal)",
+   "addedAt": "2026-12-28T17:58:00Z"
+  },
   {
    "id": "himalayas-clera-head-of-compliance",
    "title": "Head of Compliance",
