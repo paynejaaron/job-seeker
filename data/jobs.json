@@ -1,11 +1,37 @@
 {
- "lastRefresh": "2026-12-27T13:57:12Z",
+ "lastRefresh": "2026-12-28T07:52:15Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-clera-head-of-compliance",
+   "title": "Head of Compliance",
+   "company": "Clera",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clera/jobs/head-of-compliance-8537679495",
+   "posted": "2026-12-28T03:18:16Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 120000,
+   "payMax": 160000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Head Of Compliance",
+    "Head of Compliance Operations",
+    "Head Of Legal and Compliance",
+    "Head of Global Compliance",
+    "Deputy Head Of Compliance",
+    "Director Of Compliance"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/z11c895bz8deyorqazb0txl3dgfp",
+   "leave": "",
+   "addedAt": "2026-12-28T07:52:15Z"
+  },
   {
    "id": "himalayas-american-express-company-senior-manager-risk-management",
    "title": "Senior Manager-Risk Management",
