@@ -1,11 +1,108 @@
 {
- "lastRefresh": "2026-12-29T02:06:00Z",
+ "lastRefresh": "2026-12-29T08:20:18Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-acquired-data-solutions-chief-of-staff",
+   "title": "Chief of Staff",
+   "company": "Acquired Data Solutions",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/acquired-data-solutions/jobs/chief-of-staff",
+   "posted": "2026-12-29T05:43:19Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Government Contracts Executive",
+    "Director of Operations",
+    "Federal Program Manager",
+    "Business Development Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/p6kstyn6vmuvtmrb1117ycu37mo5",
+   "leave": "",
+   "addedAt": "2026-12-29T08:20:18Z"
+  },
+  {
+   "id": "himalayas-aecom-digital-infrastructure-project-manager",
+   "title": "Digital Infrastructure Project Manager",
+   "company": "AECOM",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/aecom/jobs/digital-infrastructure-project-manager-6651417428",
+   "posted": "2026-12-29T05:38:58Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 130000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Infrastructure Project Manager",
+    "Project Manager",
+    "Telecommunications Project Manager",
+    "Construction Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/2agpjxi3doq2kjfg733opcy1zvtz",
+   "leave": "",
+   "addedAt": "2026-12-29T08:20:18Z"
+  },
+  {
+   "id": "himalayas-abb-associate-project-manager-small-projects-support",
+   "title": "Associate Project Manager - Small Projects & Support",
+   "company": "ABB",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/global-abb/jobs/associate-project-manager-small-projects-support",
+   "posted": "2026-12-29T02:29:04Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 75000,
+   "payMax": 95000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Project Coordinator",
+    "Project Support Specialist"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Parental leave · 6 wks",
+   "addedAt": "2026-12-29T08:20:18Z"
+  },
+  {
+   "id": "himalayas-the-atlantic-monthly-group-llc-director-consumer-strategy-growth",
+   "title": "Director, Consumer Strategy & Growth",
+   "company": "The Atlantic Monthly Group LLC",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/the-atlantic-monthly-group-llc/jobs/director-consumer-strategy-growth",
+   "posted": "2026-12-28T23:39:03Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 100000,
+   "payMax": 150000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Director of Consumer Strategy and Growth",
+    "Growth Marketing Director",
+    "Subscription Strategy Director",
+    "Marketing Technology Director",
+    "Director Of Product Operations"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/nz33gm41cbeuao9byx8031wjdmfb",
+   "leave": "",
+   "addedAt": "2026-12-29T08:20:18Z"
+  },
   {
    "id": "himalayas-paradigm-information-services-inc-client-services-project-manager",
    "title": "Client Services Project Manager",
