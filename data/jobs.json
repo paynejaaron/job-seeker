@@ -1,11 +1,110 @@
 {
- "lastRefresh": "2026-12-29T15:03:35Z",
+ "lastRefresh": "2026-12-29T17:57:56Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-walmart-internal-group-director-product-management-delivery-excellence",
+   "title": "Group Director, Product Management - Delivery Excellence",
+   "company": "Walmart - Internal",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/walmart-com/jobs/group-director-product-management-delivery-excellence",
+   "posted": "2026-12-29T17:16:36Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 254000,
+   "payMax": 481000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Product Management",
+    "Director Of Product Management",
+    "Director of Product",
+    "Product Delivery Director",
+    "Platform Product Director"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-29T17:57:56Z"
+  },
+  {
+   "id": "himalayas-caremetx-operations-manager",
+   "title": "Operations Manager",
+   "company": "CareMetx",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/caremetx/jobs/operations-manager",
+   "posted": "2026-12-29T15:56:02Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Manager",
+    "Program Manager",
+    "Reimbursement Operations",
+    "Healthcare Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jb4l8plo9rzilno5v7czzqfi4uyf",
+   "leave": "",
+   "addedAt": "2026-12-29T17:57:56Z"
+  },
+  {
+   "id": "himalayas-prime-therapeutics-enterprise-transformation-office-vp-remote",
+   "title": "Enterprise Transformation Office VP - REMOTE",
+   "company": "Prime Therapeutics",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/prime-therapeutics/jobs/enterprise-transformation-office-vp-remote",
+   "posted": "2026-12-29T15:43:22Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 189000,
+   "payMax": 321000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Vice President",
+    "Transformation Management Office Vice President",
+    "Enterprise Transformation Vice President",
+    "Strategy Execution Vice President",
+    "Operating Model Transformation Leader"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/hy5ro1zbmv5st4pgl7oy91z8m4gj",
+   "leave": "",
+   "addedAt": "2026-12-29T17:57:56Z"
+  },
+  {
+   "id": "himalayas-ge-vernova-senior-manager-engineering-capability-transformation-leader",
+   "title": "Senior Manager - Engineering Capability & Transformation Leader",
+   "company": "GE Vernova",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/ge-vernova/jobs/senior-manager-engineering-capability-transformation-leader",
+   "posted": "2026-12-29T15:16:24Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 160800,
+   "payMax": 254000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Engineering Transformation Manager",
+    "Engineering Capability Manager",
+    "Engineering Manager",
+    "Technical Program Manager",
+    "Workforce Strategy Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/a6uhyybu4nq9a266pw45omhxui7w",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-29T17:57:56Z"
+  },
   {
    "id": "himalayas-rise8-principal-program-director-veterans-affairs",
    "title": "Principal Program Director, Veterans Affairs",
