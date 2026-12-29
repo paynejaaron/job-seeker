@@ -1,11 +1,61 @@
 {
- "lastRefresh": "2026-12-29T10:07:27Z",
+ "lastRefresh": "2026-12-29T13:20:35Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-rise8-principal-program-director-veterans-affairs",
+   "title": "Principal Program Director, Veterans Affairs",
+   "company": "Rise8",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rise8/jobs/principal-program-director-veterans-affairs",
+   "posted": "2026-12-29T13:02:20Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 241248,
+   "payMax": 301561,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Director",
+    "Delivery Director",
+    "Portfolio Director",
+    "Program Manager",
+    "Federal Program Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ovrhh6iai5f471eno0l7mv0uk9da",
+   "leave": "",
+   "addedAt": "2026-12-29T13:20:35Z"
+  },
+  {
+   "id": "himalayas-university-of-miami-manager-contact-center-ai-solutions-delivery",
+   "title": "Manager, Contact Center AI Solutions & Delivery",
+   "company": "University of Miami",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/university-of-miami/jobs/manager-contact-center-ai-solutions-delivery",
+   "posted": "2026-12-29T11:13:23Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "AI Solutions Manager",
+    "Product Manager",
+    "Contact Center Operations Manager",
+    "Business Delivery Manager",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/japo3jzjf73dtrkuydhhzjshxs1i",
+   "leave": "",
+   "addedAt": "2026-12-29T13:20:35Z"
+  },
   {
    "id": "himalayas-acquired-data-solutions-chief-of-staff",
    "title": "Chief of Staff",
