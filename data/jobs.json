@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-29T17:57:56Z",
+ "lastRefresh": "2026-12-29T19:14:09Z",
  "sources": {
-  "Himalayas": 4,
+  "Himalayas": 3,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -30,6 +30,31 @@
    "logo": "",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-29T17:57:56Z"
+  },
+  {
+   "id": "himalayas-papa-compliance-manager",
+   "title": "Compliance Manager",
+   "company": "Papa",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/papa-com/jobs/compliance-manager",
+   "posted": "2026-12-29T16:50:17Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Manager",
+    "Compliance Officer",
+    "Risk And Compliance Manager",
+    "Privacy Compliance Manager",
+    "Regulatory Compliance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/yrd7m827jbwxfyuekpt31pl73b22",
+   "leave": "Parental leave",
+   "addedAt": "2026-12-29T19:14:09Z"
   },
   {
    "id": "himalayas-caremetx-operations-manager",
@@ -104,6 +129,54 @@
    "logo": "https://cdn-images.himalayas.app/a6uhyybu4nq9a266pw45omhxui7w",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-29T17:57:56Z"
+  },
+  {
+   "id": "himalayas-malonebailey-audit-manager",
+   "title": "Audit Manager",
+   "company": "MaloneBailey",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/malonebailey/jobs/audit-manager",
+   "posted": "2026-12-29T14:38:42Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Audit Manager",
+    "External Audit Manager",
+    "Audit"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-29T19:14:09Z"
+  },
+  {
+   "id": "himalayas-wm-environmental-project-manager",
+   "title": "Environmental Project Manager",
+   "company": "WM",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/wm/jobs/environmental-project-manager",
+   "posted": "2026-12-29T14:36:14Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 73245,
+   "payMax": 88575,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Environmental Project Manager",
+    "Environmental Manager",
+    "Waste Management Project Manager",
+    "Hazardous Waste Manager",
+    "Compliance Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/lqi8e9audbncugl1gwbgygzsxmvh",
+   "leave": "",
+   "addedAt": "2026-12-29T19:14:09Z"
   },
   {
    "id": "himalayas-rise8-principal-program-director-veterans-affairs",
