@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-28T23:54:38Z",
+ "lastRefresh": "2026-12-29T02:06:00Z",
  "sources": {
-  "Himalayas": 2,
+  "Himalayas": 0,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -34925,28 +34925,6 @@
    "excerpt": "",
    "addedAt": "2026-12-03T04:52:44Z",
    "logo": "https://cdn-images.himalayas.app/i48z1nnj21ax5qzvo9v2czh1u83w"
-  },
-  {
-   "id": "himalayas-refold-ai-chief-of-staff",
-   "title": "Chief of Staff",
-   "company": "Refold AI",
-   "source": "Himalayas",
-   "url": "https://himalayas.app/companies/refold-ai/jobs/chief-of-staff",
-   "posted": "2026-11-14T01:03:39Z",
-   "family": "ops",
-   "type": "full-time",
-   "payMin": 0,
-   "payMax": 0,
-   "payUnit": "year",
-   "remoteScope": "Remote (US)",
-   "tags": [
-    "Chief of Staff",
-    "Head Of Staff",
-    "CEO Chief Of Staff",
-    "Executive Chief Of Staff"
-   ],
-   "excerpt": "",
-   "addedAt": "2026-12-03T04:52:44Z"
   }
  ]
 }
