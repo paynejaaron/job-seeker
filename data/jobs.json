@@ -1,11 +1,36 @@
 {
- "lastRefresh": "2026-12-30T14:17:37Z",
+ "lastRefresh": "2026-12-30T17:57:03Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-avantor-project-manager-services-commercialization",
+   "title": "Project Manager, Services Commercialization",
+   "company": "Avantor",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/avantor/jobs/project-manager-services-commercialization",
+   "posted": "2026-12-30T13:36:45Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 97500,
+   "payMax": 115750,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Program Manager",
+    "Commercialization Manager",
+    "Business Strategy Manager",
+    "Commercial Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ug4ej63l26ezrf98gruu4lilppzd",
+   "leave": "Paid parental leave · 6 wks",
+   "addedAt": "2026-12-30T17:57:03Z"
+  },
   {
    "id": "himalayas-humana-ifg-senior-compliance-professional",
    "title": "IFG Senior Compliance Professional",
