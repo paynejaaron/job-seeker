@@ -1,11 +1,107 @@
 {
- "lastRefresh": "2026-12-30T07:29:36Z",
+ "lastRefresh": "2026-12-30T09:06:13Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-haemonetics-r-d-program-manager-enterprise-software",
+   "title": "R&D Program Manager (Enterprise Software)",
+   "company": "Haemonetics",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/haemonetics/jobs/r-d-program-manager-enterprise-software",
+   "posted": "2026-12-30T07:09:18Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 103600,
+   "payMax": 176400,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "R&D Program Management",
+    "Enterprise Software",
+    "Medical Device Software",
+    "Project Management"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/wzvjxphivp0wu86e2satx3dm8wn5",
+   "leave": "Paid parental leave",
+   "addedAt": "2026-12-30T09:06:13Z"
+  },
+  {
+   "id": "himalayas-karman-space-defense-senior-principal-enterprise-strategic-sourcing-manager-facilities-capex",
+   "title": "Senior/Principal Enterprise Strategic Sourcing Manager - Facilities & CapEx",
+   "company": "Karman Space & Defense",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/karman-space-defense/jobs/senior-principal-enterprise-strategic-sourcing-manager-facilities-capex",
+   "posted": "2026-12-30T06:45:03Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 140800,
+   "payMax": 264000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Strategic Sourcing Manager",
+    "Enterprise Sourcing Manager",
+    "Category Manager",
+    "Procurement Manager",
+    "Supply Chain Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/o60kdpcw24o83jusg5fosnqj6m7c",
+   "leave": "",
+   "addedAt": "2026-12-30T09:06:13Z"
+  },
+  {
+   "id": "himalayas-basic-studios-operations-officer",
+   "title": "Operations Officer",
+   "company": "BASIC Studios",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/basic-studios/jobs/operations-officer",
+   "posted": "2026-12-30T06:22:25Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Officer",
+    "Chief Operating Officer",
+    "Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/nvvr4zd2dk25mo8vtprjv4tj1fdt",
+   "leave": "",
+   "addedAt": "2026-12-30T09:06:13Z"
+  },
+  {
+   "id": "himalayas-parsons-corporation-senior-risk-specialist",
+   "title": "Senior Risk Specialist",
+   "company": "Parsons Corporation",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/parsons-corporation/jobs/senior-risk-specialist",
+   "posted": "2026-12-30T03:29:13Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 88400,
+   "payMax": 154700,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Risk Specialist",
+    "Safety Specialist",
+    "QA Specialist",
+    "Health And Safety Specialist"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/z9u4cjtb3e0lp877g2d0fsasadel",
+   "leave": "",
+   "addedAt": "2026-12-30T09:06:13Z"
+  },
   {
    "id": "himalayas-mutual-of-omaha-i-s-agile-project-manager-i",
    "title": "I/S Agile Project Manager I",
