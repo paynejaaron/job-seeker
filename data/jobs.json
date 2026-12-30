@@ -1,11 +1,35 @@
 {
- "lastRefresh": "2026-12-30T21:56:51Z",
+ "lastRefresh": "2026-12-30T22:54:44Z",
  "sources": {
-  "Himalayas": 7,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-atlantic-health-strategies-senior-compliance-specialist-remote",
+   "title": "Senior Compliance Specialist - Remote",
+   "company": "Atlantic Health Strategies",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/atlantic-health-strategies/jobs/senior-compliance-specialist-remote",
+   "posted": "2026-12-30T22:34:03Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 75000,
+   "payMax": 90000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Specialist",
+    "Healthcare Compliance Specialist",
+    "Accreditation Specialist",
+    "Surveyor"
+   ],
+   "excerpt": "",
+   "logo": "",
+   "leave": "",
+   "addedAt": "2026-12-30T22:54:44Z"
+  },
   {
    "id": "himalayas-alignment-health-principal-project-manager",
    "title": "Principal Project Manager",
@@ -54,6 +78,29 @@
    "logo": "https://cdn-images.himalayas.app/158wonlcop94efas50edv8tzcc72",
    "leave": "Paid parental leave",
    "addedAt": "2026-12-30T21:56:51Z"
+  },
+  {
+   "id": "himalayas-worldwide-clinical-trials-associate-director-project-management",
+   "title": "Associate Director, Project Management",
+   "company": "Worldwide Clinical Trials",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/worldwide-clinical-trials/jobs/associate-director-project-management",
+   "posted": "2026-12-30T20:17:47Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 128500,
+   "payMax": 254500,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Associate Director Project Management",
+    "Clinical Project Director",
+    "Clinical Program Director"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/i06ivomify2g2rmi79lyi1ptarfw",
+   "leave": "",
+   "addedAt": "2026-12-30T22:54:44Z"
   },
   {
    "id": "himalayas-parsons-corporation-senior-program-director-rail-transit-cbtc-program-delivery",
