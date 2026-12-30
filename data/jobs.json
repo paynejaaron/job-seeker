@@ -1,7 +1,7 @@
 {
- "lastRefresh": "2026-12-30T05:14:11Z",
+ "lastRefresh": "2026-12-30T06:08:47Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 1,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
@@ -152,6 +152,31 @@
    "logo": "https://cdn-images.himalayas.app/qc29twy997f7v1nvvmjvyrpp06dv",
    "leave": "",
    "addedAt": "2026-12-30T03:06:02Z"
+  },
+  {
+   "id": "himalayas-dropbox-program-manager-gtm-enablement-onboarding-content",
+   "title": "Program Manager, GTM Enablement Onboarding & Content",
+   "company": "Dropbox",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/dropbox/jobs/program-manager-gtm-enablement-onboarding-content-1474319351",
+   "posted": "2026-12-29T23:43:29Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 123100,
+   "payMax": 187300,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Program Manager",
+    "Enablement Manager",
+    "GTM Enablement Manager",
+    "Learning Program Manager",
+    "Sales Enablement Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/w51fpwje317wppeafp8clyrazjsn",
+   "leave": "",
+   "addedAt": "2026-12-30T06:08:47Z"
   },
   {
    "id": "himalayas-humana-ifg-associate-director-carrier-compliance",
