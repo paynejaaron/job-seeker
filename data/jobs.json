@@ -1,11 +1,83 @@
 {
- "lastRefresh": "2026-12-30T23:50:40Z",
+ "lastRefresh": "2026-12-31T03:06:07Z",
  "sources": {
-  "Himalayas": 0,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-advatix-advanced-supply-chain-and-logistics-senior-project-manager",
+   "title": "Senior Project Manager",
+   "company": "ADVATIX - Advanced Supply Chain and Logistics",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/advatix-advanced-supply-chain-and-logistics/jobs/senior-project-manager",
+   "posted": "2026-12-31T01:51:54Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Operations Project Manager",
+    "Logistics Project Manager",
+    "Chief of Staff"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/xpn4dwnxvstlf1uorlfrm7nl17rg",
+   "leave": "",
+   "addedAt": "2026-12-31T03:06:07Z"
+  },
+  {
+   "id": "himalayas-rockstar-chief-of-staff",
+   "title": "Chief of Staff",
+   "company": "Rockstar",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/rockstar/jobs/chief-of-staff-2392175466",
+   "posted": "2026-12-31T01:18:39Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 90000,
+   "payMax": 130000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Business Operations Manager",
+    "Operations Lead",
+    "Strategy and Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/adgt0ll62z09boiquaoj4qgcv7pi",
+   "leave": "",
+   "addedAt": "2026-12-31T03:06:07Z"
+  },
+  {
+   "id": "himalayas-conduent-quality-assurance-manager-pharmacy-benefit-management-pbm",
+   "title": "Quality Assurance Manager - Pharmacy Benefit Management (PBM)",
+   "company": "Conduent",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/conduent/jobs/quality-assurance-manager-pharmacy-benefit-management-pbm",
+   "posted": "2026-12-30T22:36:33Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 67760,
+   "payMax": 88000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "QA Manager",
+    "Healthcare Quality Manager",
+    "Compliance Audit Manager",
+    "PBM Quality Assurance Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ze095i2pohr5js9x770tdv5bfktu",
+   "leave": "",
+   "addedAt": "2026-12-31T03:06:07Z"
+  },
   {
    "id": "himalayas-atlantic-health-strategies-senior-compliance-specialist-remote",
    "title": "Senior Compliance Specialist - Remote",
@@ -199,6 +271,31 @@
    "logo": "",
    "leave": "",
    "addedAt": "2026-12-30T21:56:51Z"
+  },
+  {
+   "id": "himalayas-activeprospect-senior-gtm-strategy-market-intelligence",
+   "title": "Senior GTM Strategy & Market Intelligence",
+   "company": "ActiveProspect",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/activeprospect/jobs/senior-gtm-strategy-market-intelligence",
+   "posted": "2026-12-30T17:56:50Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "GTM Strategy Manager",
+    "Marketing Strategy Manager",
+    "Market Intelligence Analyst",
+    "Revenue Operations Analyst",
+    "Marketing Operations Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4tm4prl6xhcoymrtngtqwlsnc6pb",
+   "leave": "",
+   "addedAt": "2026-12-31T03:06:07Z"
   },
   {
    "id": "himalayas-salesforce-chief-of-staff",
