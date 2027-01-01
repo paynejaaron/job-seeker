@@ -1,11 +1,156 @@
 {
- "lastRefresh": "2026-12-31T21:26:16Z",
+ "lastRefresh": "2027-01-01T02:49:20Z",
  "sources": {
-  "Himalayas": 8,
+  "Himalayas": 6,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-transperfect-technical-program-manager-loc-ops-i18n",
+   "title": "Technical Program Manager (Loc Ops, i18n)",
+   "company": "TransPerfect",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/transperfect/jobs/technical-program-manager-loc-ops-i18n",
+   "posted": "2027-01-01T01:20:25Z",
+   "family": "pm",
+   "type": "contract",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Technical Program Manager",
+    "Localization Program Manager",
+    "Localization Operations Manager",
+    "Internationalization Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/ajo5i9rif4b5o85fv5k9mcd8pr0p",
+   "leave": "",
+   "addedAt": "2027-01-01T02:49:20Z"
+  },
+  {
+   "id": "himalayas-clera-technical-program-manager-product-and-research",
+   "title": "Technical Program Manager, Product and Research",
+   "company": "Clera",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/clera/jobs/technical-program-manager-product-and-research-3187015196",
+   "posted": "2027-01-01T00:17:59Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 250000,
+   "payMax": 500000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Product and Technology Program Manager",
+    "Technical Program Manager",
+    "Product Program Manager",
+    "Technical Program Lead",
+    "Manager Of Technical Programs",
+    "Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/z11c895bz8deyorqazb0txl3dgfp",
+   "leave": "",
+   "addedAt": "2027-01-01T02:49:20Z"
+  },
+  {
+   "id": "himalayas-boston-medical-center-wellsense-compliance-officer",
+   "title": "WellSense Compliance Officer",
+   "company": "Boston Medical Center",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/boston-medical-center/jobs/wellsense-compliance-officer",
+   "posted": "2026-12-31T23:43:37Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 153000,
+   "payMax": 222000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Compliance Officer",
+    "Healthcare Compliance Officer",
+    "Regulatory Compliance Officer",
+    "Compliance Program Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/cwdxxdmaqsy3phs1aya4hv4tm6wz",
+   "leave": "",
+   "addedAt": "2027-01-01T02:49:20Z"
+  },
+  {
+   "id": "himalayas-zayo-group-project-manager-netcracker",
+   "title": "Project Manager - Netcracker",
+   "company": "Zayo Group",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/zayo-group/jobs/project-manager-netcracker",
+   "posted": "2026-12-31T22:57:40Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 77100,
+   "payMax": 118600,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Telecommunications Project Manager",
+    "Technical Project Manager",
+    "OSS Support"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/c7yz6jwzpjyqrzhewdqjumuexb6i",
+   "leave": "Paid parental leave",
+   "addedAt": "2027-01-01T02:49:20Z"
+  },
+  {
+   "id": "himalayas-quicken-loans-manager-partner-program",
+   "title": "Manager, Partner Program",
+   "company": "Quicken Loans",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/quicken-loans/jobs/manager-partner-program",
+   "posted": "2026-12-31T20:55:51Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 89400,
+   "payMax": 133000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Partner Program Manager",
+    "Account Management Manager",
+    "Sales Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/dectnap3xm75ou7pv1pdamfnaxkn",
+   "leave": "",
+   "addedAt": "2027-01-01T02:49:20Z"
+  },
+  {
+   "id": "himalayas-reactivate-project-manager",
+   "title": "Project Manager",
+   "company": "Reactivate",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/reactivate/jobs/project-manager",
+   "posted": "2026-12-31T20:20:37Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 120266,
+   "payMax": 120266,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Renewable Energy Project Manager",
+    "Solar Construction Project Manager",
+    "Construction Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/i875qv7v817kms96eui5gbts1dmd",
+   "leave": "",
+   "addedAt": "2027-01-01T02:49:20Z"
+  },
   {
    "id": "himalayas-exodigo-program-manager-engineering-services",
    "title": "Program Manager, Engineering Services",
@@ -51,7 +196,7 @@
     "Mortgage Operations"
    ],
    "excerpt": "",
-   "logo": "",
+   "logo": "https://cdn-images.himalayas.app/fpslaufzbweq5va8unor5ychfjxc",
    "leave": "",
    "addedAt": "2026-12-31T21:26:16Z"
   },
