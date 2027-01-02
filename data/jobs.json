@@ -1,11 +1,106 @@
 {
- "lastRefresh": "2027-01-01T19:57:55Z",
+ "lastRefresh": "2027-01-02T01:15:10Z",
  "sources": {
-  "Himalayas": 5,
+  "Himalayas": 4,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-velera-risk-intelligence-program-manager",
+   "title": "Risk Intelligence Program Manager",
+   "company": "Velera",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/velera/jobs/risk-intelligence-program-manager",
+   "posted": "2027-01-02T00:01:37Z",
+   "family": "grc",
+   "type": "full-time",
+   "payMin": 84900,
+   "payMax": 108200,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Risk Management",
+    "AI Program Management",
+    "AI Governance",
+    "Business Analysis"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/7vqq10r39xo6xj500cyti1ksan5z",
+   "leave": "",
+   "addedAt": "2027-01-02T01:15:10Z"
+  },
+  {
+   "id": "himalayas-idera-inc-chief-of-staff",
+   "title": "Chief of Staff",
+   "company": "Idera, Inc.",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/idera-inc/jobs/chief-of-staff",
+   "posted": "2027-01-01T21:39:51Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Chief of Staff",
+    "Business Operations Director",
+    "Operations Strategy Consultant"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/jr2xzxr2lerwtjvw38vcu7ycb6i4",
+   "leave": "",
+   "addedAt": "2027-01-02T01:15:10Z"
+  },
+  {
+   "id": "himalayas-ntt-data-sr-healthcare-architect-and-transformation-leader-dallas-tx-us",
+   "title": "Sr. Healthcare Architect and Transformation Leader (Dallas, TX, US)",
+   "company": "NTT DATA",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/nttdata/jobs/sr-healthcare-architect-and-transformation-leader-dallas-tx-us",
+   "posted": "2027-01-01T19:44:15Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 153158,
+   "payMax": 340000,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Healthcare Architecture",
+    "Technology Transformation",
+    "Enterprise Architect",
+    "Healthcare IT Director",
+    "Chief Technology Officer"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/to0griyuq0frod5n5b7505ono0z4",
+   "leave": "",
+   "addedAt": "2027-01-02T01:15:10Z"
+  },
+  {
+   "id": "himalayas-centurylink-senior-operations-analyst-remote-us",
+   "title": "Senior Operations Analyst (Remote, US)",
+   "company": "CenturyLink",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/centurylink/jobs/senior-operations-analyst-remote-us",
+   "posted": "2027-01-01T19:42:48Z",
+   "family": "ops",
+   "type": "full-time",
+   "payMin": 67703,
+   "payMax": 99297,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Operations Analyst",
+    "Performance Analyst",
+    "Business Operations Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/osqrrufwljt595myhntnoip8puic",
+   "leave": "",
+   "addedAt": "2027-01-02T01:15:10Z"
+  },
   {
    "id": "himalayas-welbe-health-home-services-operations-manager",
    "title": "Home Services Operations Manager",
