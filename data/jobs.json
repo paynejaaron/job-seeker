@@ -1,11 +1,36 @@
 {
- "lastRefresh": "2027-01-02T01:15:10Z",
+ "lastRefresh": "2027-01-02T07:52:25Z",
  "sources": {
-  "Himalayas": 4,
+  "Himalayas": 2,
   "Remotive": 0,
   "USAJobs.gov": 1
  },
  "jobs": [
+  {
+   "id": "himalayas-symetra-project-manager-i",
+   "title": "Project Manager I",
+   "company": "Symetra",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/symetra/jobs/project-manager-i",
+   "posted": "2027-01-02T02:41:05Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 72700,
+   "payMax": 121100,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Manager",
+    "Operations Project Manager",
+    "Process Improvement Manager",
+    "Business Analyst",
+    "Operations Analyst"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/11qf9os3w9b9nb31aq09x7f0zuut",
+   "leave": "",
+   "addedAt": "2027-01-02T07:52:25Z"
+  },
   {
    "id": "himalayas-velera-risk-intelligence-program-manager",
    "title": "Risk Intelligence Program Manager",
@@ -29,6 +54,31 @@
    "logo": "https://cdn-images.himalayas.app/7vqq10r39xo6xj500cyti1ksan5z",
    "leave": "",
    "addedAt": "2027-01-02T01:15:10Z"
+  },
+  {
+   "id": "himalayas-activeprospect-project-management-manager",
+   "title": "Project Management Manager",
+   "company": "ActiveProspect",
+   "source": "Himalayas",
+   "url": "https://himalayas.app/companies/activeprospect/jobs/project-management-manager",
+   "posted": "2027-01-01T21:49:12Z",
+   "family": "pm",
+   "type": "full-time",
+   "payMin": 0,
+   "payMax": 0,
+   "payUnit": "year",
+   "remoteScope": "Remote (US)",
+   "tags": [
+    "Project Management",
+    "Project Management Director",
+    "Program Manager",
+    "Project Management Office Manager",
+    "Project Manager"
+   ],
+   "excerpt": "",
+   "logo": "https://cdn-images.himalayas.app/4tm4prl6xhcoymrtngtqwlsnc6pb",
+   "leave": "",
+   "addedAt": "2027-01-02T07:52:25Z"
   },
   {
    "id": "himalayas-idera-inc-chief-of-staff",
